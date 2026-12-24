@@ -1,87 +1,79 @@
 {
   "tv": {
-    "versionCode": 9,
-    "versionName": "1.0.2",
+    "versionCode": 10,
+    "versionName": "1.0.3",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Fenêtres plus fiables à la télécommande",
-      "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
+      "Nouvelle case « Serveur et codes » dans les Paramètres : change d'URL ou de codes sans tout retaper",
+      "Comptes et serveurs enregistrés : un clic pour changer"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Fenêtres plus fiables à la télécommande"
+          "Nouvelle case « Serveur et codes » dans les Paramètres : change d'URL ou de codes sans tout retaper",
+          "Comptes et serveurs enregistrés : un clic pour changer"
         ],
-        "fixes": [
-          "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "More reliable windows with the remote"
+          "New “Server and codes” option in Settings: change URL or codes without retyping everything",
+          "Saved accounts and servers: one click to switch"
         ],
-        "fixes": [
-          "The PIN code window (parental control) now responds to the remote"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Janelas mais fiáveis com o comando"
+          "Nova opção « Servidor e códigos » nas Definições: muda de URL ou de códigos sem escrever tudo de novo",
+          "Contas e servidores guardados: um clique para mudar"
         ],
-        "fixes": [
-          "A janela do código PIN (controlo parental) agora responde ao comando"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Ventanas más fiables con el mando"
+          "Nueva opción « Servidor y códigos » en Ajustes: cambia de URL o de códigos sin volver a escribirlo todo",
+          "Cuentas y servidores guardados: un clic para cambiar"
         ],
-        "fixes": [
-          "La ventana del código PIN (control parental) ahora responde al mando"
-        ]
+        "fixes": []
       }
     }
   },
   "films": {
-    "versionCode": 9,
-    "versionName": "1.0.2",
+    "versionCode": 10,
+    "versionName": "1.0.3",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Fenêtres plus fiables à la télécommande",
-      "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
+      "Nouvelle case « Serveur et codes » dans les Paramètres : change d'URL ou de codes sans tout retaper",
+      "Comptes et serveurs enregistrés : un clic pour changer"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Fenêtres plus fiables à la télécommande"
+          "Nouvelle case « Serveur et codes » dans les Paramètres : change d'URL ou de codes sans tout retaper",
+          "Comptes et serveurs enregistrés : un clic pour changer"
         ],
-        "fixes": [
-          "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "More reliable windows with the remote"
+          "New “Server and codes” option in Settings: change URL or codes without retyping everything",
+          "Saved accounts and servers: one click to switch"
         ],
-        "fixes": [
-          "The PIN code window (parental control) now responds to the remote"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Janelas mais fiáveis com o comando"
+          "Nova opção « Servidor e códigos » nas Definições: muda de URL ou de códigos sem escrever tudo de novo",
+          "Contas e servidores guardados: um clique para mudar"
         ],
-        "fixes": [
-          "A janela do código PIN (controlo parental) agora responde ao comando"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Ventanas más fiables con el mando"
+          "Nueva opción « Servidor y códigos » en Ajustes: cambia de URL o de códigos sin volver a escribirlo todo",
+          "Cuentas y servidores guardados: un clic para cambiar"
         ],
-        "fixes": [
-          "La ventana del código PIN (control parental) ahora responde al mando"
-        ]
+        "fixes": []
       }
     }
   }
