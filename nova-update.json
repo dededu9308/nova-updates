@@ -4,46 +4,32 @@
     "versionName": "1.0.4",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Paramètres adaptés au téléphone : le panneau défile, toutes les cases sont visibles",
-      "Bouton ✕ et appui à côté pour fermer les Paramètres sur téléphone",
-      "Case « Serveur et codes » : change d'URL ou de codes sans tout retaper"
+      "Paramètres adaptés au téléphone"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Case « Serveur et codes » : change d'URL ou de codes sans tout retaper"
+          "Paramètres adaptés au téléphone"
         ],
-        "fixes": [
-          "Paramètres adaptés au téléphone : le panneau défile, toutes les cases sont visibles",
-          "Bouton ✕ et appui à côté pour fermer les Paramètres sur téléphone"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "“Server and codes” option: change URL or codes without retyping"
+          "Settings adapted to phones"
         ],
-        "fixes": [
-          "Settings adapted to phones: the panel scrolls, every option is visible",
-          "✕ button and tap outside to close Settings on phones"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Opção « Servidor e códigos »: muda de URL ou de códigos sem escrever tudo"
+          "Definições adaptadas ao telemóvel"
         ],
-        "fixes": [
-          "Definições adaptadas ao telemóvel: o painel desliza, todas as opções ficam visíveis",
-          "Botão ✕ e toque ao lado para fechar as Definições no telemóvel"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Opción « Servidor y códigos »: cambia de URL o de códigos sin reescribir"
+          "Ajustes adaptados al móvil"
         ],
-        "fixes": [
-          "Ajustes adaptados al móvil: el panel se desplaza, todas las opciones son visibles",
-          "Botón ✕ y toque fuera para cerrar los Ajustes en el móvil"
-        ]
+        "fixes": []
       }
     }
   },
@@ -52,46 +38,32 @@
     "versionName": "1.0.4",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Paramètres adaptés au téléphone : le panneau défile, toutes les cases sont visibles",
-      "Bouton ✕ et appui à côté pour fermer les Paramètres sur téléphone",
-      "Case « Serveur et codes » : change d'URL ou de codes sans tout retaper"
+      "Paramètres adaptés au téléphone"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Case « Serveur et codes » : change d'URL ou de codes sans tout retaper"
+          "Paramètres adaptés au téléphone"
         ],
-        "fixes": [
-          "Paramètres adaptés au téléphone : le panneau défile, toutes les cases sont visibles",
-          "Bouton ✕ et appui à côté pour fermer les Paramètres sur téléphone"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "“Server and codes” option: change URL or codes without retyping"
+          "Settings adapted to phones"
         ],
-        "fixes": [
-          "Settings adapted to phones: the panel scrolls, every option is visible",
-          "✕ button and tap outside to close Settings on phones"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Opção « Servidor e códigos »: muda de URL ou de códigos sem escrever tudo"
+          "Definições adaptadas ao telemóvel"
         ],
-        "fixes": [
-          "Definições adaptadas ao telemóvel: o painel desliza, todas as opções ficam visíveis",
-          "Botão ✕ e toque ao lado para fechar as Definições no telemóvel"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Opción « Servidor y códigos »: cambia de URL o de códigos sin reescribir"
+          "Ajustes adaptados al móvil"
         ],
-        "fixes": [
-          "Ajustes adaptados al móvil: el panel se desplaza, todas las opciones son visibles",
-          "Botón ✕ y toque fuera para cerrar los Ajustes en el móvil"
-        ]
+        "fixes": []
       }
     }
   }
