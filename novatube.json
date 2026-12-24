@@ -1,0 +1,13 @@
+{
+  "package": {
+    "downloadUrl": "https://github.com/dededu9308/nova-updates/releases/download/novatube/NovaTubePremium.apk"
+  },
+  "1.0": {
+    "versionCode": 2493,
+    "changelog": ["Première version de Nova Tube Premium", "Mise à jour automatique intégrée"],
+    "changelog_fr": ["Première version de Nova Tube Premium", "Mise à jour automatique intégrée"],
+    "changelog_en": ["First version of Nova Tube Premium", "Built-in automatic updates"],
+    "changelog_pt": ["Primeira versão do Nova Tube Premium", "Atualização automática integrada"],
+    "changelog_es": ["Primera versión de Nova Tube Premium", "Actualización automática integrada"]
+  }
+}
