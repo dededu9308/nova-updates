@@ -2,12 +2,16 @@
   "package": {
     "downloadUrl": "https://github.com/dededu9308/nova-updates/releases/download/novatube/NovaTubePremium.apk"
   },
+  "1.0.1": {
+    "versionCode": 2494,
+    "changelog": ["Nouvel onglet Paramètres, plus moderne", "Case « Mise à jour » dans les Paramètres", "Fenêtre de mise à jour au démarrage"],
+    "changelog_fr": ["Nouvel onglet Paramètres, plus moderne", "Case « Mise à jour » dans les Paramètres", "Fenêtre de mise à jour au démarrage"],
+    "changelog_en": ["New, more modern Settings tab", "« Updates » tile in Settings", "Update window at startup"],
+    "changelog_pt": ["Novo separador Definições, mais moderno", "Botão « Atualização » nas Definições", "Janela de atualização ao iniciar"],
+    "changelog_es": ["Nueva pestaña Ajustes, más moderna", "Botón « Actualización » en Ajustes", "Ventana de actualización al iniciar"]
+  },
   "1.0": {
     "versionCode": 2493,
-    "changelog": ["Première version de Nova Tube Premium", "Mise à jour automatique intégrée"],
-    "changelog_fr": ["Première version de Nova Tube Premium", "Mise à jour automatique intégrée"],
-    "changelog_en": ["First version of Nova Tube Premium", "Built-in automatic updates"],
-    "changelog_pt": ["Primeira versão do Nova Tube Premium", "Atualização automática integrada"],
-    "changelog_es": ["Primera versión de Nova Tube Premium", "Actualización automática integrada"]
+    "changelog": ["Première version de Nova Tube Premium", "Mise à jour automatique intégrée"]
   }
 }
