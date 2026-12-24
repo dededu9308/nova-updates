@@ -1,67 +1,67 @@
 {
   "tv": {
-    "versionCode": 11,
-    "versionName": "1.0.4",
+    "versionCode": 12,
+    "versionName": "1.0.5",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Paramètres adaptés au téléphone"
+      "Affichage corrigé sur téléphone"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres adaptés au téléphone"
+          "Affichage corrigé sur téléphone"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Settings adapted to phones"
+          "Display fixed on phones"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Definições adaptadas ao telemóvel"
+          "Ecrã corrigido no telemóvel"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Ajustes adaptados al móvil"
+          "Pantalla corregida en el móvil"
         ],
         "fixes": []
       }
     }
   },
   "films": {
-    "versionCode": 11,
-    "versionName": "1.0.4",
+    "versionCode": 12,
+    "versionName": "1.0.5",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Paramètres adaptés au téléphone"
+      "Affichage corrigé sur téléphone"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres adaptés au téléphone"
+          "Affichage corrigé sur téléphone"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Settings adapted to phones"
+          "Display fixed on phones"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Definições adaptadas ao telemóvel"
+          "Ecrã corrigido no telemóvel"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Ajustes adaptados al móvil"
+          "Pantalla corregida en el móvil"
         ],
         "fixes": []
       }
