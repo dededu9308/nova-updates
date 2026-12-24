@@ -1,90 +1,86 @@
 {
   "tv": {
-    "versionCode": 6,
-    "versionName": "1.0.1",
+    "versionCode": 9,
+    "versionName": "1.0.2",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Mise à jour intégrée",
-      "La fenêtre de mise à jour répond maintenant à la télécommande"
+      "Fenêtres plus fiables à la télécommande",
+      "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Description des mises à jour dans la langue de l'appareil"
+          "Fenêtres plus fiables à la télécommande"
         ],
         "fixes": [
-          "La fenêtre de mise à jour répond maintenant à la télécommande"
+          "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
         ]
       },
       "en": {
         "new": [
-          "Update notes in your device's language"
+          "More reliable windows with the remote"
         ],
         "fixes": [
-          "The update window now responds to the remote"
+          "The PIN code window (parental control) now responds to the remote"
         ]
       },
       "pt": {
         "new": [
-          "Notas de atualização no idioma do aparelho"
+          "Janelas mais fiáveis com o comando"
         ],
         "fixes": [
-          "A janela de atualização agora responde ao comando"
+          "A janela do código PIN (controlo parental) agora responde ao comando"
         ]
       },
       "es": {
         "new": [
-          "Notas de actualización en el idioma del dispositivo"
+          "Ventanas más fiables con el mando"
         ],
         "fixes": [
-          "La ventana de actualización ahora responde al mando"
+          "La ventana del código PIN (control parental) ahora responde al mando"
         ]
       }
     }
   },
   "films": {
-    "versionCode": 6,
-    "versionName": "1.0.1",
+    "versionCode": 9,
+    "versionName": "1.0.2",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Mise à jour intégrée",
-      "La fenêtre de mise à jour répond maintenant à la télécommande"
+      "Fenêtres plus fiables à la télécommande",
+      "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Description des mises à jour dans la langue de l'appareil"
+          "Fenêtres plus fiables à la télécommande"
         ],
         "fixes": [
-          "La fenêtre de mise à jour répond maintenant à la télécommande",
-          "Les titres des recommandations sont nettoyés"
+          "La fenêtre du code PIN (contrôle parental) répond maintenant à la télécommande"
         ]
       },
       "en": {
         "new": [
-          "Update notes in your device's language"
+          "More reliable windows with the remote"
         ],
         "fixes": [
-          "The update window now responds to the remote",
-          "Cleaner titles in recommendations"
+          "The PIN code window (parental control) now responds to the remote"
         ]
       },
       "pt": {
         "new": [
-          "Notas de atualização no idioma do aparelho"
+          "Janelas mais fiáveis com o comando"
         ],
         "fixes": [
-          "A janela de atualização agora responde ao comando",
-          "Títulos das recomendações mais limpos"
+          "A janela do código PIN (controlo parental) agora responde ao comando"
         ]
       },
       "es": {
         "new": [
-          "Notas de actualización en el idioma del dispositivo"
+          "Ventanas más fiables con el mando"
         ],
         "fixes": [
-          "La ventana de actualización ahora responde al mando",
-          "Títulos de las recomendaciones más limpios"
+          "La ventana del código PIN (control parental) ahora responde al mando"
         ]
       }
     }
