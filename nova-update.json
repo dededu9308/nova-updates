@@ -1,20 +1,22 @@
 {
   "tv": {
-    "versionCode": 4,
-    "versionName": "1.3",
+    "versionCode": 5,
+    "versionName": "1.0",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Mise à jour intégrée : les nouvelles versions s'installent depuis l'app"
+      "Première version officielle de Nova TV",
+      "Mise à jour intégrée : les nouvelles versions arrivent directement dans l'app"
     ]
   },
   "films": {
-    "versionCode": 4,
-    "versionName": "1.3",
+    "versionCode": 5,
+    "versionName": "1.0",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
+      "Première version officielle de Nova Films",
       "Menu des catégories avec la flèche de gauche",
-      "Recommandations « Ça va vous plaire » sur la page d'un film",
-      "Avance rapide façon Netflix (+10 s, +1 min 10…)",
+      "Recommandations « Ça va vous plaire »",
+      "Avance rapide façon Netflix",
       "Mise à jour intégrée"
     ]
   }
