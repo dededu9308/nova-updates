@@ -1,38 +1,76 @@
 {
   "tv": {
-    "versionCode": 15,
-    "versionName": "1.0.8",
+    "versionCode": 16,
+    "versionName": "1.0.9",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Nouveau lecteur sur téléphone + cast vers la TV"
+      "Affichage vertical corrigé sur téléphone et tablette"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouveau lecteur sur téléphone + cast vers la TV"
+          "Affichage vertical corrigé sur téléphone et tablette"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "New phone player + cast to TV"
+          "Fixed portrait layout on phones and tablets"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Novo leitor no telemóvel + cast para a TV"
+          "Modo vertical corrigido no telemóvel e tablet"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Nuevo reproductor en el móvil + cast a la TV"
+          "Modo vertical corregido en móvil y tablet"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 16,
+        "versionName": "1.0.9",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : le fond défile avec les films de la rangée en cours"
+            ],
+            "fixes": [
+              "Accueil, Catégories et barre d'onglets corrigés à la verticale"
+            ]
+          },
+          "en": {
+            "new": [
+              "Phone: background cycles through the current row's films"
+            ],
+            "fixes": [
+              "Home, Categories and tab bar fixed in portrait"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: o fundo percorre os filmes da fila atual"
+            ],
+            "fixes": [
+              "Início, Categorias e barra de separadores corrigidos na vertical"
+            ]
+          },
+          "es": {
+            "new": [
+              "Móvil: el fondo recorre las películas de la fila actual"
+            ],
+            "fixes": [
+              "Inicio, Categorías y barra de pestañas corregidos en vertical"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 15,
         "versionName": "1.0.8",
@@ -262,39 +300,77 @@
     ]
   },
   "films": {
-    "versionCode": 15,
-    "versionName": "1.0.8",
+    "versionCode": 16,
+    "versionName": "1.0.9",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Nouveau lecteur sur téléphone + cast vers la TV"
+      "Affichage vertical corrigé sur téléphone et tablette"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouveau lecteur sur téléphone + cast vers la TV"
+          "Affichage vertical corrigé sur téléphone et tablette"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "New phone player + cast to TV"
+          "Fixed portrait layout on phones and tablets"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Novo leitor no telemóvel + cast para a TV"
+          "Modo vertical corrigido no telemóvel e tablet"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Nuevo reproductor en el móvil + cast a la TV"
+          "Modo vertical corregido en móvil y tablet"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 16,
+        "versionName": "1.0.9",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : le fond défile avec les films de la rangée en cours"
+            ],
+            "fixes": [
+              "Accueil, Catégories et barre d'onglets corrigés à la verticale"
+            ]
+          },
+          "en": {
+            "new": [
+              "Phone: background cycles through the current row's films"
+            ],
+            "fixes": [
+              "Home, Categories and tab bar fixed in portrait"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: o fundo percorre os filmes da fila atual"
+            ],
+            "fixes": [
+              "Início, Categorias e barra de separadores corrigidos na vertical"
+            ]
+          },
+          "es": {
+            "new": [
+              "Móvil: el fondo recorre las películas de la fila actual"
+            ],
+            "fixes": [
+              "Inicio, Categorías y barra de pestañas corregidos en vertical"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 15,
         "versionName": "1.0.8",
