@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 36,
-    "versionName": "1.0.10.17",
+    "versionCode": 37,
+    "versionName": "1.0.10.18",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Onglet Favoris beaucoup plus rapide : plus de long gel ni de fermeture à l'ouverture"
+      "Nouvelle icône ronde, nette sur Google TV"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "Onglet Favoris beaucoup plus rapide : plus de long gel ni de fermeture à l'ouverture"
-        ]
+        "new": [
+          "Nouvelle icône ronde, nette sur Google TV"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "Favorites tab much faster: no more long freeze or closing when opening it"
-        ]
+        "new": [
+          "New round icon, clean on Google TV"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "Separador Favoritos muito mais rápido: sem bloqueio longo nem fecho ao abrir"
-        ]
+        "new": [
+          "Novo ícone redondo, nítido no Google TV"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "Pestaña Favoritos mucho más rápida: sin bloqueo largo ni cierre al abrirla"
-        ]
+        "new": [
+          "Nuevo icono redondo, nítido en Google TV"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 37,
+        "versionName": "1.0.10.18",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelle icône ronde, nette sur Google TV"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "New round icon, clean on Google TV"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Novo ícone redondo, nítido no Google TV"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Nuevo icono redondo, nítido en Google TV"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 36,
         "versionName": "1.0.10.17",
@@ -976,39 +1006,69 @@
     ]
   },
   "films": {
-    "versionCode": 27,
-    "versionName": "1.0.10.5",
+    "versionCode": 28,
+    "versionName": "1.0.10.6",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Dégradé doux sous le résumé en haut de l'accueil (téléphone)"
+      "Nouvelle icône ronde, nette sur Google TV"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Dégradé doux entre le résumé du haut et les jaquettes (téléphone)"
+          "Nouvelle icône ronde, nette sur Google TV"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Smooth fade between the top summary and the posters (phone)"
+          "New round icon, clean on Google TV"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Degradê suave entre o resumo do topo e as capas (telemóvel)"
+          "Novo ícone redondo, nítido no Google TV"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Degradado suave entre el resumen superior y las carátulas (móvil)"
+          "Nuevo icono redondo, nítido en Google TV"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 28,
+        "versionName": "1.0.10.6",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelle icône ronde, nette sur Google TV"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "New round icon, clean on Google TV"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Novo ícone redondo, nítido no Google TV"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Nuevo icono redondo, nítido en Google TV"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 27,
         "versionName": "1.0.10.5",
