@@ -1068,39 +1068,69 @@
     ]
   },
   "films": {
-    "versionCode": 30,
-    "versionName": "1.0.10.8",
+    "versionCode": 31,
+    "versionName": "1.0.10.9",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Sur télé aussi, les jaquettes s'effacent en dégradé sous le résumé du film"
+      "Séries : bouton « Passer le générique », calé sur le vrai générique"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Sur télé aussi, les jaquettes s'effacent en dégradé sous le résumé du film"
+          "Séries : bouton « Passer le générique », calé sur le vrai début et la vraie fin de chaque épisode"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "On TV too, posters fade smoothly under the movie summary"
+          "Series: “Skip intro” button, set to the real start and end of each episode's intro"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Na TV também, as capas desvanecem suavemente sob o resumo do filme"
+          "Séries: botão « Passer le générique » para saltar o genérico, com o início e o fim reais de cada episódio"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "En la tele también, las carátulas se difuminan bajo el resumen de la película"
+          "Series: botón « Passer le générique » para saltar la intro, con el inicio y el final reales de cada episodio"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 31,
+        "versionName": "1.0.10.9",
+        "changes": {
+          "fr": {
+            "new": [
+              "Séries : bouton « Passer le générique », calé sur le vrai début et la vraie fin de chaque épisode"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Series: “Skip intro” button, set to the real start and end of each episode's intro"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Séries: botão « Passer le générique » para saltar o genérico, com o início e o fim reais de cada episódio"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Series: botón « Passer le générique » para saltar la intro, con el inicio y el final reales de cada episodio"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 30,
         "versionName": "1.0.10.8",
