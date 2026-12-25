@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 29,
-    "versionName": "1.0.10.10",
+    "versionCode": 30,
+    "versionName": "1.0.10.11",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "La liste des chaînes se ferme toute seule après 8 secondes sans action"
+      "Regroupement des chaînes par pays : un « beIN » sans « FR » n'est plus mélangé avec la version française"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "La liste des chaînes se ferme toute seule après 8 secondes sans action"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Regroupement des chaînes par pays : un « beIN » sans « FR » n'est plus mélangé avec la version française"
+        ]
       },
       "en": {
-        "new": [
-          "The channel list closes by itself after 8 seconds without action"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Channels are grouped per country: a « beIN » without « FR » is no longer mixed with the French one"
+        ]
       },
       "pt": {
-        "new": [
-          "A lista de canais fecha sozinha após 8 segundos sem ação"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Canais agrupados por país: um « beIN » sem « FR » já não se mistura com a versão francesa"
+        ]
       },
       "es": {
-        "new": [
-          "La lista de canales se cierra sola tras 8 segundos sin acción"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Canales agrupados por país: un « beIN » sin « FR » ya no se mezcla con la versión francesa"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 30,
+        "versionName": "1.0.10.11",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Regroupement des chaînes par pays : un « beIN » sans « FR » n'est plus mélangé avec la version française"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Channels are grouped per country: a « beIN » without « FR » is no longer mixed with the French one"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Canais agrupados por país: um « beIN » sem « FR » já não se mistura com a versão francesa"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Canales agrupados por país: un « beIN » sin « FR » ya no se mezcla con la versión francesa"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 29,
         "versionName": "1.0.10.10",
