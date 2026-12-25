@@ -1,42 +1,68 @@
 {
   "tv": {
-    "versionCode": 32,
-    "versionName": "1.0.10.13",
+    "versionCode": 33,
+    "versionName": "1.0.10.14",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Image figée détectée automatiquement : autre source, sinon le même lien est rechargé (jusqu'à 5 fois)"
+      "Image figée mieux détectée (même quand la lecture semble continuer) : la chaîne est rechargée toute seule"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Image figée détectée automatiquement : autre source, sinon le même lien est rechargé (jusqu'à 5 fois)",
-          "Après 5 rechargements sans succès : message « Lien inaccessible »"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Image figée mieux détectée (même quand la lecture semble continuer) : la chaîne est rechargée toute seule"
+        ]
       },
       "en": {
-        "new": [
-          "Frozen picture detected automatically: another source, otherwise the same link is reloaded (up to 5 times)",
-          "After 5 failed reloads: « Link unavailable » message"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Frozen picture better detected (even when playback seems to go on): the channel reloads by itself"
+        ]
       },
       "pt": {
-        "new": [
-          "Imagem congelada detetada automaticamente: outra fonte, senão o mesmo link é recarregado (até 5 vezes)",
-          "Após 5 recarregamentos sem sucesso: mensagem « Link inacessível »"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Imagem congelada melhor detetada (mesmo quando a reprodução parece continuar): o canal recarrega sozinho"
+        ]
       },
       "es": {
-        "new": [
-          "Imagen congelada detectada automáticamente: otra fuente, si no el mismo enlace se recarga (hasta 5 veces)",
-          "Tras 5 recargas sin éxito: mensaje « Enlace inaccesible »"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Imagen congelada mejor detectada (aunque la reproducción parezca seguir): el canal se recarga solo"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 33,
+        "versionName": "1.0.10.14",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Image figée mieux détectée (même quand la lecture semble continuer) : la chaîne est rechargée toute seule"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Frozen picture better detected (even when playback seems to go on): the channel reloads by itself"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Imagem congelada melhor detetada (mesmo quando a reprodução parece continuar): o canal recarrega sozinho"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Imagen congelada mejor detectada (aunque la reproducción parezca seguir): el canal se recarga solo"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 32,
         "versionName": "1.0.10.13",
