@@ -1,54 +1,68 @@
 {
   "tv": {
-    "versionCode": 38,
-    "versionName": "1.0.10.19",
+    "versionCode": 39,
+    "versionName": "1.0.10.20",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone : nouvel écran, plein écran centré et zoom en pinçant l'image"
+      "Chaînes en double regroupées (beIN Sports, BFM TV, L'Équipe…)"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Téléphone : nouvel écran, avec la vidéo en haut et le menu en bas",
-          "Touche une chaîne pour la lancer, touche la vidéo pour le plein écran",
-          "Pince l'image pour remplir l'écran"
-        ],
+        "new": [],
         "fixes": [
-          "Téléphone : image centrée malgré l'encoche, barres du téléphone visibles dans le menu"
+          "Chaînes en double regroupées (beIN Sports, BFM TV, L'Équipe…)"
         ]
       },
       "en": {
-        "new": [
-          "Phone: new layout with the video on top and the menu at the bottom",
-          "Tap a channel to play it, tap the video for full screen",
-          "Pinch the picture to fill the screen"
-        ],
+        "new": [],
         "fixes": [
-          "Phone: picture centered despite the notch, system bars visible in the menu"
+          "Duplicate channels merged (beIN Sports, BFM TV, L'Équipe…)"
         ]
       },
       "pt": {
-        "new": [
-          "Telemóvel: novo ecrã, com o vídeo em cima e o menu em baixo",
-          "Toca num canal para o ver, toca no vídeo para ecrã inteiro",
-          "Belisca a imagem para preencher o ecrã"
-        ],
+        "new": [],
         "fixes": [
-          "Telemóvel: imagem centrada apesar do entalhe, barras do sistema visíveis no menu"
+          "Canais duplicados agrupados (beIN Sports, BFM TV, L'Équipe…)"
         ]
       },
       "es": {
-        "new": [
-          "Móvil: nueva pantalla, con el vídeo arriba y el menú abajo",
-          "Toca un canal para verlo, toca el vídeo para pantalla completa",
-          "Pellizca la imagen para llenar la pantalla"
-        ],
+        "new": [],
         "fixes": [
-          "Móvil: imagen centrada a pesar de la muesca, barras del sistema visibles en el menú"
+          "Canales duplicados agrupados (beIN Sports, BFM TV, L'Équipe…)"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 39,
+        "versionName": "1.0.10.20",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Chaînes en double regroupées (beIN Sports, BFM TV, L'Équipe…)"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Duplicate channels merged (beIN Sports, BFM TV, L'Équipe…)"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Canais duplicados agrupados (beIN Sports, BFM TV, L'Équipe…)"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Canales duplicados agrupados (beIN Sports, BFM TV, L'Équipe…)"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 38,
         "versionName": "1.0.10.19",
