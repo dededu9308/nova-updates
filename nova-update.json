@@ -1068,44 +1068,69 @@
     ]
   },
   "films": {
-    "versionCode": 29,
-    "versionName": "1.0.10.7",
+    "versionCode": 30,
+    "versionName": "1.0.10.8",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Les épisodes affichent de nouveau une image (celle de la série si l'épisode n'en a pas)",
-      "Une série en favori n'apparaît plus en double"
+      "Sur télé aussi, les jaquettes s'effacent en dégradé sous le résumé du film"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "Les épisodes affichent de nouveau une image (celle de la série si l'épisode n'en a pas)",
-          "Une série en favori n'apparaît plus en double"
-        ]
+        "new": [
+          "Sur télé aussi, les jaquettes s'effacent en dégradé sous le résumé du film"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "Episodes show an image again (the series one if the episode has none)",
-          "A favorite series no longer appears twice"
-        ]
+        "new": [
+          "On TV too, posters fade smoothly under the movie summary"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "Os episódios voltam a mostrar uma imagem (a da série se o episódio não tiver)",
-          "Uma série favorita já não aparece duplicada"
-        ]
+        "new": [
+          "Na TV também, as capas desvanecem suavemente sob o resumo do filme"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "Los episodios vuelven a mostrar una imagen (la de la serie si el episodio no tiene)",
-          "Una serie favorita ya no aparece duplicada"
-        ]
+        "new": [
+          "En la tele también, las carátulas se difuminan bajo el resumen de la película"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 30,
+        "versionName": "1.0.10.8",
+        "changes": {
+          "fr": {
+            "new": [
+              "Sur télé aussi, les jaquettes s'effacent en dégradé sous le résumé du film"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "On TV too, posters fade smoothly under the movie summary"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Na TV também, as capas desvanecem suavemente sob o resumo do filme"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "En la tele también, las carátulas se difuminan bajo el resumen de la película"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 29,
         "versionName": "1.0.10.7",
