@@ -1,38 +1,72 @@
 {
   "tv": {
-    "versionCode": 27,
-    "versionName": "1.0.10.8",
+    "versionCode": 28,
+    "versionName": "1.0.10.9",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Regroupement des chaînes amélioré (beIN Sports [H265]…)"
+      "Programme en cours sous chaque chaîne"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "Regroupement des chaînes amélioré (beIN Sports [H265]…)"
-        ]
+        "new": [
+          "Programme en cours sous chaque chaîne"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "Better channel grouping (beIN Sports [H265]…)"
-        ]
+        "new": [
+          "Current program under each channel"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "Agrupamento de canais melhorado (beIN Sports [H265]…)"
-        ]
+        "new": [
+          "Programa atual por baixo de cada canal"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "Mejor agrupamiento de canales (beIN Sports [H265]…)"
-        ]
+        "new": [
+          "Programa actual bajo cada canal"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 28,
+        "versionName": "1.0.10.9",
+        "changes": {
+          "fr": {
+            "new": [
+              "Le programme en cours s'affiche en petit sous chaque chaîne (accueil et liste du lecteur)",
+              "À l'accueil, les infos suivent la chaîne survolée"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "The current program shows in small under each channel (home and player list)",
+              "On the home screen, the info follows the highlighted channel"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "O programa atual aparece em pequeno por baixo de cada canal (início e lista do leitor)",
+              "No início, as informações seguem o canal selecionado"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "El programa actual aparece en pequeño bajo cada canal (inicio y lista del reproductor)",
+              "En el inicio, la información sigue al canal seleccionado"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 27,
         "versionName": "1.0.10.8",
