@@ -1,38 +1,76 @@
 {
   "tv": {
-    "versionCode": 30,
-    "versionName": "1.0.10.11",
+    "versionCode": 31,
+    "versionName": "1.0.10.12",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Regroupement des chaînes par pays : un « beIN » sans « FR » n'est plus mélangé avec la version française"
+      "Téléphone / tablette : la liste des chaînes reste en vertical"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "Regroupement des chaînes par pays : un « beIN » sans « FR » n'est plus mélangé avec la version française"
-        ]
+        "new": [
+          "Téléphone / tablette : la liste des chaînes reste en vertical",
+          "Tourner le téléphone à l'horizontale pour regarder, le remettre droit pour revenir à la liste"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "Channels are grouped per country: a « beIN » without « FR » is no longer mixed with the French one"
-        ]
+        "new": [
+          "Phone / tablet: the channel list stays in portrait",
+          "Turn the phone sideways to watch, turn it back upright to return to the list"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "Canais agrupados por país: um « beIN » sem « FR » já não se mistura com a versão francesa"
-        ]
+        "new": [
+          "Telemóvel / tablet: a lista de canais fica na vertical",
+          "Rodar o telemóvel na horizontal para ver, voltar à vertical para regressar à lista"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "Canales agrupados por país: un « beIN » sin « FR » ya no se mezcla con la versión francesa"
-        ]
+        "new": [
+          "Móvil / tableta: la lista de canales se queda en vertical",
+          "Gira el móvil en horizontal para ver, vuélvelo a vertical para volver a la lista"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 31,
+        "versionName": "1.0.10.12",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone / tablette : la liste des chaînes reste en vertical",
+              "Tourner le téléphone à l'horizontale pour regarder, le remettre droit pour revenir à la liste"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone / tablet: the channel list stays in portrait",
+              "Turn the phone sideways to watch, turn it back upright to return to the list"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel / tablet: a lista de canais fica na vertical",
+              "Rodar o telemóvel na horizontal para ver, voltar à vertical para regressar à lista"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil / tableta: la lista de canales se queda en vertical",
+              "Gira el móvil en horizontal para ver, vuélvelo a vertical para volver a la lista"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 30,
         "versionName": "1.0.10.11",
