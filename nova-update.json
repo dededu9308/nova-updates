@@ -1,38 +1,72 @@
 {
   "tv": {
-    "versionCode": 22,
-    "versionName": "1.0.10.3",
+    "versionCode": 23,
+    "versionName": "1.0.10.4",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Nouveau choix « Arabe » dans les pays"
+      "Favoris de tous les pays + aperçu qui ne change qu'avec OK"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouveau choix « Arabe » dans les pays"
+          "Favoris de tous les pays + aperçu qui ne change qu'avec OK"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "New “Arabic” choice in countries"
+          "Favorites from all countries + preview changes only with OK"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Nova escolha « Árabe » nos países"
+          "Favoritos de todos os países + pré-visualização só muda com OK"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Nueva opción « Árabe » en los países"
+          "Favoritos de todos los países + vista previa solo cambia con OK"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 23,
+        "versionName": "1.0.10.4",
+        "changes": {
+          "fr": {
+            "new": [
+              "Les favoris mélangent les chaînes de tous les pays",
+              "Survoler la liste ne change plus la chaîne : OK pour y entrer"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Favorites mix channels from every country",
+              "Hovering the list no longer changes channel: press OK to enter"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Os favoritos juntam canais de todos os países",
+              "Passar pela lista já não muda o canal: OK para entrar"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Los favoritos mezclan canales de todos los países",
+              "Pasar por la lista ya no cambia el canal: OK para entrar"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 22,
         "versionName": "1.0.10.3",
@@ -508,39 +542,73 @@
     ]
   },
   "films": {
-    "versionCode": 20,
-    "versionName": "1.0.10.1",
+    "versionCode": 23,
+    "versionName": "1.0.10.2",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Flux en panne : nouvelles tentatives + message clair"
+      "Connexion automatique à un profil"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Flux en panne : nouvelles tentatives + message clair"
+          "Connexion automatique à un profil"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Broken streams: automatic retries + clear message"
+          "Automatic sign-in to a profile"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Fluxo com falha: novas tentativas + mensagem clara"
+          "Entrada automática num perfil"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Flujo caído: reintentos automáticos + mensaje claro"
+          "Entrada automática en un perfil"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 23,
+        "versionName": "1.0.10.2",
+        "changes": {
+          "fr": {
+            "new": [
+              "Connexion automatique : un profil peut s'ouvrir directement au démarrage",
+              "Bouton « Quitter le compte » retiré (Paramètres › Serveur et codes)"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Automatic sign-in: a profile can open directly at startup",
+              "“Leave account” button removed (Settings › Server and codes)"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Entrada automática: um perfil pode abrir diretamente no arranque",
+              "Botão « Sair da conta » removido (Definições › Servidor e códigos)"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Entrada automática: un perfil puede abrirse directamente al inicio",
+              "Botón « Salir de la cuenta » retirado (Ajustes › Servidor y códigos)"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 20,
         "versionName": "1.0.10.1",
