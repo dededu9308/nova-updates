@@ -1,70 +1,382 @@
 {
   "tv": {
-    "versionCode": 12,
-    "versionName": "1.0.5",
+    "versionCode": 13,
+    "versionName": "1.0.6",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Affichage corrigé sur téléphone"
+      "Écran de fin de film + historique des nouveautés"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Affichage corrigé sur téléphone"
+          "Écran de fin de film + historique des nouveautés"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Display fixed on phones"
+          "Movie end screen + full changelog"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Ecrã corrigido no telemóvel"
+          "Ecrã de fim de filme + histórico de novidades"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Pantalla corregida en el móvil"
+          "Pantalla final de película + historial de novedades"
         ],
         "fixes": []
       }
-    }
+    },
+    "history": [
+      {
+        "versionCode": 13,
+        "versionName": "1.0.6",
+        "changes": {
+          "fr": {
+            "new": [
+              "Écran de fin après un film : Revoir, Retour, films du même genre",
+              "La mise à jour montre toutes les nouveautés depuis ta version"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "End screen after a movie: Replay, Back, similar movies",
+              "Updates now list everything new since your version"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Ecrã de fim após um filme: Rever, Voltar, filmes do mesmo género",
+              "A atualização mostra todas as novidades desde a tua versão"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Pantalla final tras una película: Volver a ver, Volver, películas similares",
+              "La actualización muestra todas las novedades desde tu versión"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 12,
+        "versionName": "1.0.5",
+        "changes": {
+          "fr": {
+            "new": [
+              "Fenêtre de mise à jour adaptée au téléphone"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Update window fits phones"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Janela de atualização adaptada ao telemóvel"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Ventana de actualización adaptada al móvil"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 11,
+        "versionName": "1.0.4",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres adaptés au téléphone"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Settings adapted to phones"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Definições adaptadas ao telemóvel"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Ajustes adaptados al móvil"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 10,
+        "versionName": "1.0.3",
+        "changes": {
+          "fr": {
+            "new": [
+              "Changer rapidement de serveur ou de codes (Paramètres › Serveur et codes)"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Quickly switch server or login (Settings › Server and login)"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Mudar rapidamente de servidor ou códigos (Definições › Servidor e códigos)"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Cambiar rápido de servidor o códigos (Ajustes › Servidor y códigos)"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 9,
+        "versionName": "1.0.2",
+        "changes": {
+          "fr": {
+            "new": [
+              "Code parental corrigé"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Parental PIN fixed"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Código parental corrigido"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "PIN parental corregido"
+            ],
+            "fixes": []
+          }
+        }
+      }
+    ]
   },
   "films": {
-    "versionCode": 12,
-    "versionName": "1.0.5",
+    "versionCode": 13,
+    "versionName": "1.0.6",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Affichage corrigé sur téléphone"
+      "Écran de fin de film + historique des nouveautés"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Affichage corrigé sur téléphone"
+          "Écran de fin de film + historique des nouveautés"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Display fixed on phones"
+          "Movie end screen + full changelog"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Ecrã corrigido no telemóvel"
+          "Ecrã de fim de filme + histórico de novidades"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Pantalla corregida en el móvil"
+          "Pantalla final de película + historial de novedades"
         ],
         "fixes": []
       }
-    }
+    },
+    "history": [
+      {
+        "versionCode": 13,
+        "versionName": "1.0.6",
+        "changes": {
+          "fr": {
+            "new": [
+              "Écran de fin après un film : Revoir, Retour, films du même genre",
+              "La mise à jour montre toutes les nouveautés depuis ta version"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "End screen after a movie: Replay, Back, similar movies",
+              "Updates now list everything new since your version"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Ecrã de fim após um filme: Rever, Voltar, filmes do mesmo género",
+              "A atualização mostra todas as novidades desde a tua versão"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Pantalla final tras una película: Volver a ver, Volver, películas similares",
+              "La actualización muestra todas las novedades desde tu versión"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 12,
+        "versionName": "1.0.5",
+        "changes": {
+          "fr": {
+            "new": [
+              "Fenêtre de mise à jour adaptée au téléphone"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Update window fits phones"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Janela de atualização adaptada ao telemóvel"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Ventana de actualización adaptada al móvil"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 11,
+        "versionName": "1.0.4",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres adaptés au téléphone"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Settings adapted to phones"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Definições adaptadas ao telemóvel"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Ajustes adaptados al móvil"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 10,
+        "versionName": "1.0.3",
+        "changes": {
+          "fr": {
+            "new": [
+              "Changer rapidement de serveur ou de codes (Paramètres › Serveur et codes)"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Quickly switch server or login (Settings › Server and login)"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Mudar rapidamente de servidor ou códigos (Definições › Servidor e códigos)"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Cambiar rápido de servidor o códigos (Ajustes › Servidor y códigos)"
+            ],
+            "fixes": []
+          }
+        }
+      },
+      {
+        "versionCode": 9,
+        "versionName": "1.0.2",
+        "changes": {
+          "fr": {
+            "new": [
+              "Code parental corrigé"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Parental PIN fixed"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Código parental corrigido"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "PIN parental corregido"
+            ],
+            "fixes": []
+          }
+        }
+      }
+    ]
   }
 }
