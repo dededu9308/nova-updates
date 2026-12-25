@@ -1,38 +1,100 @@
 {
   "tv": {
-    "versionCode": 37,
-    "versionName": "1.0.10.18",
+    "versionCode": 38,
+    "versionName": "1.0.10.19",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Nouvelle icône ronde, nette sur Google TV"
+      "Téléphone : nouvel écran, plein écran centré et zoom en pinçant l'image"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouvelle icône ronde, nette sur Google TV"
+          "Téléphone : nouvel écran, avec la vidéo en haut et le menu en bas",
+          "Touche une chaîne pour la lancer, touche la vidéo pour le plein écran",
+          "Pince l'image pour remplir l'écran"
         ],
-        "fixes": []
+        "fixes": [
+          "Téléphone : image centrée malgré l'encoche, barres du téléphone visibles dans le menu"
+        ]
       },
       "en": {
         "new": [
-          "New round icon, clean on Google TV"
+          "Phone: new layout with the video on top and the menu at the bottom",
+          "Tap a channel to play it, tap the video for full screen",
+          "Pinch the picture to fill the screen"
         ],
-        "fixes": []
+        "fixes": [
+          "Phone: picture centered despite the notch, system bars visible in the menu"
+        ]
       },
       "pt": {
         "new": [
-          "Novo ícone redondo, nítido no Google TV"
+          "Telemóvel: novo ecrã, com o vídeo em cima e o menu em baixo",
+          "Toca num canal para o ver, toca no vídeo para ecrã inteiro",
+          "Belisca a imagem para preencher o ecrã"
         ],
-        "fixes": []
+        "fixes": [
+          "Telemóvel: imagem centrada apesar do entalhe, barras do sistema visíveis no menu"
+        ]
       },
       "es": {
         "new": [
-          "Nuevo icono redondo, nítido en Google TV"
+          "Móvil: nueva pantalla, con el vídeo arriba y el menú abajo",
+          "Toca un canal para verlo, toca el vídeo para pantalla completa",
+          "Pellizca la imagen para llenar la pantalla"
         ],
-        "fixes": []
+        "fixes": [
+          "Móvil: imagen centrada a pesar de la muesca, barras del sistema visibles en el menú"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 38,
+        "versionName": "1.0.10.19",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : nouvel écran, avec la vidéo en haut et le menu en bas",
+              "Touche une chaîne pour la lancer, touche la vidéo pour le plein écran",
+              "Pince l'image pour remplir l'écran"
+            ],
+            "fixes": [
+              "Téléphone : image centrée malgré l'encoche, barres du téléphone visibles dans le menu"
+            ]
+          },
+          "en": {
+            "new": [
+              "Phone: new layout with the video on top and the menu at the bottom",
+              "Tap a channel to play it, tap the video for full screen",
+              "Pinch the picture to fill the screen"
+            ],
+            "fixes": [
+              "Phone: picture centered despite the notch, system bars visible in the menu"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: novo ecrã, com o vídeo em cima e o menu em baixo",
+              "Toca num canal para o ver, toca no vídeo para ecrã inteiro",
+              "Belisca a imagem para preencher o ecrã"
+            ],
+            "fixes": [
+              "Telemóvel: imagem centrada apesar do entalhe, barras do sistema visíveis no menu"
+            ]
+          },
+          "es": {
+            "new": [
+              "Móvil: nueva pantalla, con el vídeo arriba y el menú abajo",
+              "Toca un canal para verlo, toca el vídeo para pantalla completa",
+              "Pellizca la imagen para llenar la pantalla"
+            ],
+            "fixes": [
+              "Móvil: imagen centrada a pesar de la muesca, barras del sistema visibles en el menú"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 37,
         "versionName": "1.0.10.18",
