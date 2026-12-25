@@ -1,38 +1,72 @@
 {
   "tv": {
-    "versionCode": 24,
-    "versionName": "1.0.10.5",
+    "versionCode": 25,
+    "versionName": "1.0.10.6",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Chaînes regroupées + choix de la source + bascule si ça coupe"
+      "Paramètres avancés + chaînes regroupées dans l'accueil"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Chaînes regroupées + choix de la source + bascule si ça coupe"
+          "Paramètres avancés + chaînes regroupées dans l'accueil"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Grouped channels + source choice + switch when it stutters"
+          "Advanced settings + grouped channels on the home screen"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Canais agrupados + escolha da fonte + troca se falhar"
+          "Definições avançadas + canais agrupados no início"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Canales agrupados + elección de fuente + cambio si se corta"
+          "Ajustes avanzados + canales agrupados en el inicio"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 25,
+        "versionName": "1.0.10.6",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres › Paramètres avancés : activer ou non le regroupement, le changement de source, les tentatives, les favoris de tous les pays et l'aperçu au survol",
+              "La liste de l'accueil regroupe aussi les chaînes ; ▶ pour choisir la source"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Settings › Advanced settings: turn grouping, source switching, retries, all-country favorites and hover preview on or off",
+              "The home list also groups channels; ▶ to pick the source"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Definições › Definições avançadas: ativar ou não o agrupamento, a troca de fonte, as tentativas, os favoritos de todos os países e a pré-visualização",
+              "A lista do início também agrupa os canais; ▶ para escolher a fonte"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Ajustes › Ajustes avanzados: activar o no el agrupamiento, el cambio de fuente, los reintentos, los favoritos de todos los países y la vista previa",
+              "La lista del inicio también agrupa los canales; ▶ para elegir la fuente"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 24,
         "versionName": "1.0.10.5",
@@ -580,39 +614,69 @@
     ]
   },
   "films": {
-    "versionCode": 23,
-    "versionName": "1.0.10.2",
+    "versionCode": 25,
+    "versionName": "1.0.10.3",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Connexion automatique à un profil"
+      "Paramètres avancés"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Connexion automatique à un profil"
+          "Paramètres avancés"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Automatic sign-in to a profile"
+          "Advanced settings"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Entrada automática num perfil"
+          "Definições avançadas"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Entrada automática en un perfil"
+          "Ajustes avanzados"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 25,
+        "versionName": "1.0.10.3",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres › Paramètres avancés : nombre de tentatives et changement de source"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Settings › Advanced settings: number of retries and source switching"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Definições › Definições avançadas: número de tentativas e troca de fonte"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Ajustes › Ajustes avanzados: número de reintentos y cambio de fuente"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 23,
         "versionName": "1.0.10.2",
