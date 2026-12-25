@@ -1,38 +1,72 @@
 {
   "tv": {
-    "versionCode": 16,
-    "versionName": "1.0.9",
+    "versionCode": 17,
+    "versionName": "1.0.9.1",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Affichage vertical corrigé sur téléphone et tablette"
+      "Démarrage en vertical sur téléphone + fond corrigé"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Affichage vertical corrigé sur téléphone et tablette"
+          "Démarrage en vertical sur téléphone + fond corrigé"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Fixed portrait layout on phones and tablets"
+          "Portrait at startup on phones + backdrop fix"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Modo vertical corrigido no telemóvel e tablet"
+          "Arranque na vertical no telemóvel + fundo corrigido"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Modo vertical corregido en móvil y tablet"
+          "Inicio en vertical en el móvil + fondo corregido"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 17,
+        "versionName": "1.0.9.1",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "L'app démarre directement en vertical sur téléphone et tablette",
+              "Le fond défile avec les films de la première rangée affichée"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "The app starts in portrait on phones and tablets",
+              "Backdrop cycles through the first visible row"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "A app arranca na vertical no telemóvel e tablet",
+              "O fundo percorre a primeira fila visível"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "La app arranca en vertical en móvil y tablet",
+              "El fondo recorre la primera fila visible"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 16,
         "versionName": "1.0.9",
@@ -300,39 +334,73 @@
     ]
   },
   "films": {
-    "versionCode": 16,
-    "versionName": "1.0.9",
+    "versionCode": 17,
+    "versionName": "1.0.9.1",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Affichage vertical corrigé sur téléphone et tablette"
+      "Démarrage en vertical sur téléphone + fond corrigé"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Affichage vertical corrigé sur téléphone et tablette"
+          "Démarrage en vertical sur téléphone + fond corrigé"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Fixed portrait layout on phones and tablets"
+          "Portrait at startup on phones + backdrop fix"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Modo vertical corrigido no telemóvel e tablet"
+          "Arranque na vertical no telemóvel + fundo corrigido"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Modo vertical corregido en móvil y tablet"
+          "Inicio en vertical en el móvil + fondo corregido"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 17,
+        "versionName": "1.0.9.1",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "L'app démarre directement en vertical sur téléphone et tablette",
+              "Le fond défile avec les films de la première rangée affichée"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "The app starts in portrait on phones and tablets",
+              "Backdrop cycles through the first visible row"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "A app arranca na vertical no telemóvel e tablet",
+              "O fundo percorre a primeira fila visível"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "La app arranca en vertical en móvil y tablet",
+              "El fondo recorre la primera fila visible"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 16,
         "versionName": "1.0.9",
