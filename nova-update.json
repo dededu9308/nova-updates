@@ -1172,39 +1172,113 @@
     ]
   },
   "films": {
-    "versionCode": 35,
-    "versionName": "1.0.10.13",
+    "versionCode": 36,
+    "versionName": "1.0.10.14",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Téléphone : barre du haut transparente, le fond de l'app va jusqu'en haut de l'écran"
+      "Télé : même accueil que sur téléphone (tendances, derniers ajouts, nouveautés, mieux notés), puis toutes les catégories en dessous",
+      "Aperçu quand on avance ou recule : fonctionne aussi avec les films 4K",
+      "Le temps de l'aperçu s'affiche sans fond",
+      "Les affiches ne sont plus coupées à gauche et à droite",
+      "Télé : en redescendant du menu, on revient sur l'affiche où l'on était"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone : barre du haut transparente, le fond de l'app va jusqu'en haut de l'écran"
+          "Télé : même accueil que sur téléphone (tendances, derniers ajouts, nouveautés, mieux notés), puis toutes les catégories en dessous"
         ],
-        "fixes": []
+        "fixes": [
+          "Aperçu quand on avance ou recule : fonctionne aussi avec les films 4K",
+          "Le temps de l'aperçu s'affiche sans fond",
+          "Les affiches ne sont plus coupées à gauche et à droite",
+          "Télé : en redescendant du menu, on revient sur l'affiche où l'on était"
+        ]
       },
       "en": {
         "new": [
-          "Phone: transparent status bar, the app background reaches the top of the screen"
+          "TV: same home as on the phone (trending, latest additions, new releases, top rated), then every category below"
         ],
-        "fixes": []
+        "fixes": [
+          "Preview while seeking now also works with 4K movies",
+          "The preview time is shown without a background",
+          "Posters are no longer cut off on the left and right",
+          "TV: going back down from the menu returns to the poster you were on"
+        ]
       },
       "pt": {
         "new": [
-          "Telemóvel: barra superior transparente, o fundo da app vai até ao topo do ecrã"
+          "TV: o mesmo início que no telemóvel (tendências, últimas adições, novidades, mais bem avaliados), e todas as categorias por baixo"
         ],
-        "fixes": []
+        "fixes": [
+          "A pré-visualização ao avançar ou recuar também funciona com filmes 4K",
+          "O tempo da pré-visualização aparece sem fundo",
+          "Os cartazes já não ficam cortados à esquerda e à direita",
+          "TV: ao descer do menu, volta ao cartaz onde estavas"
+        ]
       },
       "es": {
         "new": [
-          "Móvil: barra superior transparente, el fondo de la app llega hasta arriba"
+          "TV: el mismo inicio que en el móvil (tendencias, últimos añadidos, novedades, mejor valorados) y todas las categorías debajo"
         ],
-        "fixes": []
+        "fixes": [
+          "La vista previa al avanzar o retroceder también funciona con películas 4K",
+          "El tiempo de la vista previa se muestra sin fondo",
+          "Los carteles ya no se cortan a la izquierda y a la derecha",
+          "TV: al bajar del menú, vuelves al cartel donde estabas"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 36,
+        "versionName": "1.0.10.14",
+        "changes": {
+          "fr": {
+            "new": [
+              "Télé : même accueil que sur téléphone (tendances, derniers ajouts, nouveautés, mieux notés), puis toutes les catégories en dessous"
+            ],
+            "fixes": [
+              "Aperçu quand on avance ou recule : fonctionne aussi avec les films 4K",
+              "Le temps de l'aperçu s'affiche sans fond",
+              "Les affiches ne sont plus coupées à gauche et à droite",
+              "Télé : en redescendant du menu, on revient sur l'affiche où l'on était"
+            ]
+          },
+          "en": {
+            "new": [
+              "TV: same home as on the phone (trending, latest additions, new releases, top rated), then every category below"
+            ],
+            "fixes": [
+              "Preview while seeking now also works with 4K movies",
+              "The preview time is shown without a background",
+              "Posters are no longer cut off on the left and right",
+              "TV: going back down from the menu returns to the poster you were on"
+            ]
+          },
+          "pt": {
+            "new": [
+              "TV: o mesmo início que no telemóvel (tendências, últimas adições, novidades, mais bem avaliados), e todas as categorias por baixo"
+            ],
+            "fixes": [
+              "A pré-visualização ao avançar ou recuar também funciona com filmes 4K",
+              "O tempo da pré-visualização aparece sem fundo",
+              "Os cartazes já não ficam cortados à esquerda e à direita",
+              "TV: ao descer do menu, volta ao cartaz onde estavas"
+            ]
+          },
+          "es": {
+            "new": [
+              "TV: el mismo inicio que en el móvil (tendencias, últimos añadidos, novedades, mejor valorados) y todas las categorías debajo"
+            ],
+            "fixes": [
+              "La vista previa al avanzar o retroceder también funciona con películas 4K",
+              "El tiempo de la vista previa se muestra sin fondo",
+              "Los carteles ya no se cortan a la izquierda y a la derecha",
+              "TV: al bajar del menú, vuelves al cartel donde estabas"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 35,
         "versionName": "1.0.10.13",
