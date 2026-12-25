@@ -1,38 +1,80 @@
 {
   "tv": {
-    "versionCode": 19,
-    "versionName": "1.0.10",
+    "versionCode": 20,
+    "versionName": "1.0.10.1",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Android TV : affichage horizontal verrouillé"
+      "Flux en panne : nouvelles tentatives + message clair"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Android TV : affichage horizontal verrouillé"
+          "Flux en panne : nouvelles tentatives + message clair"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Android TV: landscape locked"
+          "Broken streams: automatic retries + clear message"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Android TV: horizontal bloqueado"
+          "Fluxo com falha: novas tentativas + mensagem clara"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Android TV: horizontal bloqueado"
+          "Flujo caído: reintentos automáticos + mensaje claro"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 20,
+        "versionName": "1.0.10.1",
+        "changes": {
+          "fr": {
+            "new": [
+              "Quand un flux ne marche pas, l'app réessaie toute seule jusqu'à 5 fois",
+              "Bouton « Réessayer » (OK sur la télécommande)"
+            ],
+            "fixes": [
+              "Message d'erreur qui explique la cause (accès refusé, serveur hors ligne, contenu introuvable…)"
+            ]
+          },
+          "en": {
+            "new": [
+              "When a stream fails, the app retries on its own up to 5 times",
+              "“Retry” button (OK on the remote)"
+            ],
+            "fixes": [
+              "Error message explains the cause (access denied, server offline, content not found…)"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Quando um fluxo falha, a app tenta de novo sozinha até 5 vezes",
+              "Botão « Tentar de novo » (OK no comando)"
+            ],
+            "fixes": [
+              "Mensagem de erro explica a causa (acesso recusado, servidor offline, conteúdo não encontrado…)"
+            ]
+          },
+          "es": {
+            "new": [
+              "Cuando un flujo falla, la app lo reintenta sola hasta 5 veces",
+              "Botón « Reintentar » (OK en el mando)"
+            ],
+            "fixes": [
+              "El mensaje de error explica la causa (acceso denegado, servidor caído, contenido no encontrado…)"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 19,
         "versionName": "1.0.10",
@@ -406,39 +448,81 @@
     ]
   },
   "films": {
-    "versionCode": 19,
-    "versionName": "1.0.10",
+    "versionCode": 20,
+    "versionName": "1.0.10.1",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Android TV : affichage horizontal verrouillé"
+      "Flux en panne : nouvelles tentatives + message clair"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Android TV : affichage horizontal verrouillé"
+          "Flux en panne : nouvelles tentatives + message clair"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Android TV: landscape locked"
+          "Broken streams: automatic retries + clear message"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Android TV: horizontal bloqueado"
+          "Fluxo com falha: novas tentativas + mensagem clara"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Android TV: horizontal bloqueado"
+          "Flujo caído: reintentos automáticos + mensaje claro"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 20,
+        "versionName": "1.0.10.1",
+        "changes": {
+          "fr": {
+            "new": [
+              "Quand un flux ne marche pas, l'app réessaie toute seule jusqu'à 5 fois",
+              "Bouton « Réessayer » (OK sur la télécommande)"
+            ],
+            "fixes": [
+              "Message d'erreur qui explique la cause (accès refusé, serveur hors ligne, contenu introuvable…)"
+            ]
+          },
+          "en": {
+            "new": [
+              "When a stream fails, the app retries on its own up to 5 times",
+              "“Retry” button (OK on the remote)"
+            ],
+            "fixes": [
+              "Error message explains the cause (access denied, server offline, content not found…)"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Quando um fluxo falha, a app tenta de novo sozinha até 5 vezes",
+              "Botão « Tentar de novo » (OK no comando)"
+            ],
+            "fixes": [
+              "Mensagem de erro explica a causa (acesso recusado, servidor offline, conteúdo não encontrado…)"
+            ]
+          },
+          "es": {
+            "new": [
+              "Cuando un flujo falla, la app lo reintenta sola hasta 5 veces",
+              "Botón « Reintentar » (OK en el mando)"
+            ],
+            "fixes": [
+              "El mensaje de error explica la causa (acceso denegado, servidor caído, contenido no encontrado…)"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 19,
         "versionName": "1.0.10",
