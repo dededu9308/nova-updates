@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 39,
-    "versionName": "1.0.10.20",
+    "versionCode": 40,
+    "versionName": "1.0.10.21",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Chaînes en double regroupées (beIN Sports, BFM TV, L'Équipe…)"
+      "beIN Sports 1, 2 et 3 : une seule ligne par chaîne"
     ],
     "changes": {
       "fr": {
         "new": [],
         "fixes": [
-          "Chaînes en double regroupées (beIN Sports, BFM TV, L'Équipe…)"
+          "beIN Sports 1, 2 et 3 : une seule ligne par chaîne, avec toutes ses sources"
         ]
       },
       "en": {
         "new": [],
         "fixes": [
-          "Duplicate channels merged (beIN Sports, BFM TV, L'Équipe…)"
+          "beIN Sports 1, 2 and 3: a single row per channel, with all its sources"
         ]
       },
       "pt": {
         "new": [],
         "fixes": [
-          "Canais duplicados agrupados (beIN Sports, BFM TV, L'Équipe…)"
+          "beIN Sports 1, 2 e 3: uma só linha por canal, com todas as fontes"
         ]
       },
       "es": {
         "new": [],
         "fixes": [
-          "Canales duplicados agrupados (beIN Sports, BFM TV, L'Équipe…)"
+          "beIN Sports 1, 2 y 3: una sola línea por canal, con todas sus fuentes"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 40,
+        "versionName": "1.0.10.21",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "beIN Sports 1, 2 et 3 : une seule ligne par chaîne, avec toutes ses sources"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "beIN Sports 1, 2 and 3: a single row per channel, with all its sources"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "beIN Sports 1, 2 e 3: uma só linha por canal, com todas as fontes"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "beIN Sports 1, 2 y 3: una sola línea por canal, con todas sus fuentes"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 39,
         "versionName": "1.0.10.20",
@@ -1082,48 +1112,101 @@
     ]
   },
   "films": {
-    "versionCode": 33,
-    "versionName": "1.0.10.11",
+    "versionCode": 34,
+    "versionName": "1.0.10.12",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Avance ou recule dans un film ou un épisode : une image montre le moment choisi avant de lancer la lecture",
-      "Favoris vides : le fond et le titre du dernier film ne restent plus affichés"
+      "Téléphone : accueil regroupé (tendances, derniers ajouts, nouveautés) et séries par plateforme"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Avance ou recule dans un film ou un épisode : une image montre le moment choisi avant de lancer la lecture"
+          "Téléphone : accueil regroupé (tendances, derniers ajouts, nouveautés, mieux notés)",
+          "Téléphone : séries par plateforme (Netflix, Disney+, HBO Max…)"
         ],
         "fixes": [
-          "Favoris vides : le fond et le titre du dernier film ne restent plus affichés"
+          "Téléphone : moins de titres étrangers à l'accueil",
+          "Téléphone : barres du haut et du bas visibles hors vidéo"
         ]
       },
       "en": {
         "new": [
-          "Move forward or back in a film or episode: a picture shows the chosen moment before it plays"
+          "Phone: grouped home (trending, latest additions, new releases, top rated)",
+          "Phone: series by platform (Netflix, Disney+, HBO Max…)"
         ],
         "fixes": [
-          "Empty favourites: the last film's background and title no longer stay on screen"
+          "Phone: fewer foreign titles on the home screen",
+          "Phone: system bars visible outside videos"
         ]
       },
       "pt": {
         "new": [
-          "Avança ou recua num filme ou episódio: uma imagem mostra o momento escolhido antes de reproduzir"
+          "Telemóvel: início agrupado (tendências, últimas adições, novidades, mais bem avaliados)",
+          "Telemóvel: séries por plataforma (Netflix, Disney+, HBO Max…)"
         ],
         "fixes": [
-          "Favoritos vazios: o fundo e o título do último filme já não ficam no ecrã"
+          "Telemóvel: menos títulos estrangeiros no início",
+          "Telemóvel: barras do sistema visíveis fora dos vídeos"
         ]
       },
       "es": {
         "new": [
-          "Avanza o retrocede en una película o episodio: una imagen muestra el momento elegido antes de reproducir"
+          "Móvil: inicio agrupado (tendencias, últimos añadidos, novedades, mejor valorados)",
+          "Móvil: series por plataforma (Netflix, Disney+, HBO Max…)"
         ],
         "fixes": [
-          "Favoritos vacíos: el fondo y el título de la última película ya no se quedan en pantalla"
+          "Móvil: menos títulos extranjeros en el inicio",
+          "Móvil: barras del sistema visibles fuera de los vídeos"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 34,
+        "versionName": "1.0.10.12",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : accueil regroupé (tendances, derniers ajouts, nouveautés, mieux notés)",
+              "Téléphone : séries par plateforme (Netflix, Disney+, HBO Max…)"
+            ],
+            "fixes": [
+              "Téléphone : moins de titres étrangers à l'accueil",
+              "Téléphone : barres du haut et du bas visibles hors vidéo"
+            ]
+          },
+          "en": {
+            "new": [
+              "Phone: grouped home (trending, latest additions, new releases, top rated)",
+              "Phone: series by platform (Netflix, Disney+, HBO Max…)"
+            ],
+            "fixes": [
+              "Phone: fewer foreign titles on the home screen",
+              "Phone: system bars visible outside videos"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: início agrupado (tendências, últimas adições, novidades, mais bem avaliados)",
+              "Telemóvel: séries por plataforma (Netflix, Disney+, HBO Max…)"
+            ],
+            "fixes": [
+              "Telemóvel: menos títulos estrangeiros no início",
+              "Telemóvel: barras do sistema visíveis fora dos vídeos"
+            ]
+          },
+          "es": {
+            "new": [
+              "Móvil: inicio agrupado (tendencias, últimos añadidos, novedades, mejor valorados)",
+              "Móvil: series por plataforma (Netflix, Disney+, HBO Max…)"
+            ],
+            "fixes": [
+              "Móvil: menos títulos extranjeros en el inicio",
+              "Móvil: barras del sistema visibles fuera de los vídeos"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 33,
         "versionName": "1.0.10.11",
