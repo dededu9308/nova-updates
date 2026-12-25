@@ -1082,39 +1082,78 @@
     ]
   },
   "films": {
-    "versionCode": 31,
-    "versionName": "1.0.10.9",
+    "versionCode": 32,
+    "versionName": "1.0.10.10",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Séries : bouton « Passer le générique », calé sur le vrai générique"
+      "Téléphone et tablette : le menu passe en bas, sous le pouce",
+      "Téléphone et tablette : la vidéo occupe tout l'écran, pince l'image pour l'agrandir ou la réduire"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Séries : bouton « Passer le générique », calé sur le vrai début et la vraie fin de chaque épisode"
+          "Téléphone et tablette : le menu passe en bas, sous le pouce",
+          "Téléphone et tablette : la vidéo occupe tout l'écran, pince l'image pour l'agrandir ou la réduire"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Series: “Skip intro” button, set to the real start and end of each episode's intro"
+          "Phone and tablet: the menu is now at the bottom, within thumb reach",
+          "Phone and tablet: video uses the whole screen, pinch the picture to enlarge or shrink it"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Séries: botão « Passer le générique » para saltar o genérico, com o início e o fim reais de cada episódio"
+          "Telemóvel e tablet: o menu passa para baixo, ao alcance do polegar",
+          "Telemóvel e tablet: o vídeo ocupa todo o ecrã, belisca a imagem para a aumentar ou reduzir"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Series: botón « Passer le générique » para saltar la intro, con el inicio y el final reales de cada episodio"
+          "Móvil y tableta: el menú pasa abajo, al alcance del pulgar",
+          "Móvil y tableta: el vídeo ocupa toda la pantalla, pellizca la imagen para ampliarla o reducirla"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 32,
+        "versionName": "1.0.10.10",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone et tablette : le menu passe en bas, sous le pouce",
+              "Téléphone et tablette : la vidéo occupe tout l'écran, pince l'image pour l'agrandir ou la réduire"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone and tablet: the menu is now at the bottom, within thumb reach",
+              "Phone and tablet: video uses the whole screen, pinch the picture to enlarge or shrink it"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel e tablet: o menu passa para baixo, ao alcance do polegar",
+              "Telemóvel e tablet: o vídeo ocupa todo o ecrã, belisca a imagem para a aumentar ou reduzir"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil y tableta: el menú pasa abajo, al alcance del pulgar",
+              "Móvil y tableta: el vídeo ocupa toda la pantalla, pellizca la imagen para ampliarla o reducirla"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 31,
         "versionName": "1.0.10.9",
