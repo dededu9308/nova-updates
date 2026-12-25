@@ -1,38 +1,76 @@
 {
   "tv": {
-    "versionCode": 14,
-    "versionName": "1.0.7",
+    "versionCode": 15,
+    "versionName": "1.0.8",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Mode vertical sur téléphone + détection auto de l'appareil"
+      "Nouveau lecteur sur téléphone + cast vers la TV"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Mode vertical sur téléphone + détection auto de l'appareil"
+          "Nouveau lecteur sur téléphone + cast vers la TV"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Portrait mode on phones + automatic device detection"
+          "New phone player + cast to TV"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Modo vertical no telemóvel + deteção automática do aparelho"
+          "Novo leitor no telemóvel + cast para a TV"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Modo vertical en el móvil + detección automática del dispositivo"
+          "Nuevo reproductor en el móvil + cast a la TV"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 15,
+        "versionName": "1.0.8",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouveau lecteur sur téléphone et tablette : grande barre, gros boutons",
+              "Caster sur un Chromecast ou une TV compatible",
+              "Choix de l'audio et des sous-titres"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "New player on phones and tablets: big bar and buttons",
+              "Cast to a Chromecast or compatible TV",
+              "Choose audio and subtitles"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Novo leitor no telemóvel e tablet: barra e botões grandes",
+              "Fazer cast para um Chromecast ou TV compatível",
+              "Escolha do áudio e das legendas"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Nuevo reproductor en móvil y tablet: barra y botones grandes",
+              "Enviar a un Chromecast o TV compatible",
+              "Elegir audio y subtítulos"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 14,
         "versionName": "1.0.7",
@@ -224,39 +262,77 @@
     ]
   },
   "films": {
-    "versionCode": 14,
-    "versionName": "1.0.7",
+    "versionCode": 15,
+    "versionName": "1.0.8",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Mode vertical sur téléphone + détection auto de l'appareil"
+      "Nouveau lecteur sur téléphone + cast vers la TV"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Mode vertical sur téléphone + détection auto de l'appareil"
+          "Nouveau lecteur sur téléphone + cast vers la TV"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Portrait mode on phones + automatic device detection"
+          "New phone player + cast to TV"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Modo vertical no telemóvel + deteção automática do aparelho"
+          "Novo leitor no telemóvel + cast para a TV"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Modo vertical en el móvil + detección automática del dispositivo"
+          "Nuevo reproductor en el móvil + cast a la TV"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 15,
+        "versionName": "1.0.8",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouveau lecteur sur téléphone et tablette : grande barre, gros boutons",
+              "Caster sur un Chromecast ou une TV compatible",
+              "Choix de l'audio et des sous-titres"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "New player on phones and tablets: big bar and buttons",
+              "Cast to a Chromecast or compatible TV",
+              "Choose audio and subtitles"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Novo leitor no telemóvel e tablet: barra e botões grandes",
+              "Fazer cast para um Chromecast ou TV compatível",
+              "Escolha do áudio e das legendas"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Nuevo reproductor en móvil y tablet: barra y botones grandes",
+              "Enviar a un Chromecast o TV compatible",
+              "Elegir audio y subtítulos"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 14,
         "versionName": "1.0.7",
