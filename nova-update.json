@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 20,
-    "versionName": "1.0.10.1",
+    "versionCode": 21,
+    "versionName": "1.0.10.2",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Flux en panne : nouvelles tentatives + message clair"
+      "Liban ajouté aux pays"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Flux en panne : nouvelles tentatives + message clair"
+          "Liban ajouté aux pays"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Broken streams: automatic retries + clear message"
+          "Lebanon added to countries"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Fluxo com falha: novas tentativas + mensagem clara"
+          "Líbano adicionado aos países"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Flujo caído: reintentos automáticos + mensaje claro"
+          "Líbano añadido a los países"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 21,
+        "versionName": "1.0.10.2",
+        "changes": {
+          "fr": {
+            "new": [
+              "Liban ajouté à la liste des pays, avec son drapeau"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Lebanon added to the country list, with its flag"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Líbano adicionado à lista de países, com a sua bandeira"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Líbano añadido a la lista de países, con su bandera"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 20,
         "versionName": "1.0.10.1",
