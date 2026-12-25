@@ -1,42 +1,76 @@
 {
   "tv": {
-    "versionCode": 31,
-    "versionName": "1.0.10.12",
+    "versionCode": 32,
+    "versionName": "1.0.10.13",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone / tablette : la liste des chaînes reste en vertical"
+      "Image figée détectée automatiquement : autre source, sinon le même lien est rechargé (jusqu'à 5 fois)"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone / tablette : la liste des chaînes reste en vertical",
-          "Tourner le téléphone à l'horizontale pour regarder, le remettre droit pour revenir à la liste"
+          "Image figée détectée automatiquement : autre source, sinon le même lien est rechargé (jusqu'à 5 fois)",
+          "Après 5 rechargements sans succès : message « Lien inaccessible »"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Phone / tablet: the channel list stays in portrait",
-          "Turn the phone sideways to watch, turn it back upright to return to the list"
+          "Frozen picture detected automatically: another source, otherwise the same link is reloaded (up to 5 times)",
+          "After 5 failed reloads: « Link unavailable » message"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Telemóvel / tablet: a lista de canais fica na vertical",
-          "Rodar o telemóvel na horizontal para ver, voltar à vertical para regressar à lista"
+          "Imagem congelada detetada automaticamente: outra fonte, senão o mesmo link é recarregado (até 5 vezes)",
+          "Após 5 recarregamentos sem sucesso: mensagem « Link inacessível »"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Móvil / tableta: la lista de canales se queda en vertical",
-          "Gira el móvil en horizontal para ver, vuélvelo a vertical para volver a la lista"
+          "Imagen congelada detectada automáticamente: otra fuente, si no el mismo enlace se recarga (hasta 5 veces)",
+          "Tras 5 recargas sin éxito: mensaje « Enlace inaccesible »"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 32,
+        "versionName": "1.0.10.13",
+        "changes": {
+          "fr": {
+            "new": [
+              "Image figée détectée automatiquement : autre source, sinon le même lien est rechargé (jusqu'à 5 fois)",
+              "Après 5 rechargements sans succès : message « Lien inaccessible »"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Frozen picture detected automatically: another source, otherwise the same link is reloaded (up to 5 times)",
+              "After 5 failed reloads: « Link unavailable » message"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Imagem congelada detetada automaticamente: outra fonte, senão o mesmo link é recarregado (até 5 vezes)",
+              "Após 5 recarregamentos sem sucesso: mensagem « Link inacessível »"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Imagen congelada detectada automáticamente: otra fuente, si no el mismo enlace se recarga (hasta 5 veces)",
+              "Tras 5 recargas sin éxito: mensaje « Enlace inaccesible »"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 31,
         "versionName": "1.0.10.12",
