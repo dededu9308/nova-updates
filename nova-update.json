@@ -1,38 +1,80 @@
 {
   "tv": {
-    "versionCode": 17,
-    "versionName": "1.0.9.1",
+    "versionCode": 18,
+    "versionName": "1.0.9.2",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Démarrage en vertical sur téléphone + fond corrigé"
+      "Nova TV : vertical plus propre + bandeau des chaînes"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Démarrage en vertical sur téléphone + fond corrigé"
+          "Nova TV : vertical plus propre + bandeau des chaînes"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Portrait at startup on phones + backdrop fix"
+          "Nova TV: cleaner portrait + channel strip"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Arranque na vertical no telemóvel + fundo corrigido"
+          "Nova TV: vertical mais limpo + faixa de canais"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Inicio en vertical en el móvil + fondo corregido"
+          "Nova TV: vertical más limpio + banda de canales"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 18,
+        "versionName": "1.0.9.2",
+        "changes": {
+          "fr": {
+            "new": [
+              "Toucher l'aperçu en direct l'agrandit en plein écran",
+              "En plein écran, bandeau des chaînes en bas (téléphone et tablette)"
+            ],
+            "fixes": [
+              "Choix du pays corrigé à la verticale"
+            ]
+          },
+          "en": {
+            "new": [
+              "Tap the live preview to go full screen",
+              "Full screen: channel strip at the bottom (phone and tablet)"
+            ],
+            "fixes": [
+              "Country picker fixed in portrait"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Tocar na pré-visualização em direto abre em ecrã inteiro",
+              "Em ecrã inteiro, faixa de canais em baixo (telemóvel e tablet)"
+            ],
+            "fixes": [
+              "Escolha do país corrigida na vertical"
+            ]
+          },
+          "es": {
+            "new": [
+              "Tocar la vista previa en directo la abre a pantalla completa",
+              "A pantalla completa, banda de canales abajo (móvil y tablet)"
+            ],
+            "fixes": [
+              "Selección de país corregida en vertical"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 17,
         "versionName": "1.0.9.1",
