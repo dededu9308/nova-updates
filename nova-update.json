@@ -1,58 +1,68 @@
 {
   "tv": {
-    "versionCode": 34,
-    "versionName": "1.0.10.15",
+    "versionCode": 35,
+    "versionName": "1.0.10.16",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Favoris : ordre modifiable et numéros pour la télécommande"
+      "Les nouvelles versions sont détectées toutes les 30 minutes (au lieu de 6 h), même si la télé reste allumée sur une chaîne"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Favoris : appui long sur une chaîne → « Changer l'ordre » (haut / bas, puis OK)",
-          "Favoris numérotés 1, 2, 3… dans l'ordre choisi : tape le numéro sur la télécommande",
-          "Mises à jour : plus de fenêtre automatique, une pastille orange sur « Paramètres » ; installation depuis Paramètres › Mise à jour"
-        ],
+        "new": [],
         "fixes": [
-          "Favoris plus rapides (cause probable des fermetures de l'app)",
-          "Si l'app se ferme, la cause s'affiche au démarrage suivant"
+          "Les nouvelles versions sont détectées toutes les 30 minutes (au lieu de 6 h), même si la télé reste allumée sur une chaîne"
         ]
       },
       "en": {
-        "new": [
-          "Favorites: long press a channel → « Change order » (up / down, then OK)",
-          "Favorites numbered 1, 2, 3… in your order: type the number on the remote",
-          "Updates: no more automatic window, an orange dot on « Settings »; install from Settings › Update"
-        ],
+        "new": [],
         "fixes": [
-          "Faster favorites (likely cause of the app closing)",
-          "If the app closes, the cause is shown at the next start"
+          "New versions are detected every 30 minutes (instead of 6 h), even if the TV stays on a channel"
         ]
       },
       "pt": {
-        "new": [
-          "Favoritos: toque longo num canal → « Mudar a ordem » (cima / baixo, depois OK)",
-          "Favoritos numerados 1, 2, 3… pela ordem escolhida: escreve o número no comando",
-          "Atualizações: sem janela automática, um ponto laranja em « Definições »; instalar em Definições › Atualização"
-        ],
+        "new": [],
         "fixes": [
-          "Favoritos mais rápidos (causa provável dos fechos da app)",
-          "Se a app fechar, a causa aparece no arranque seguinte"
+          "Novas versões detetadas a cada 30 minutos (em vez de 6 h), mesmo com a TV ligada num canal"
         ]
       },
       "es": {
-        "new": [
-          "Favoritos: pulsación larga en un canal → « Cambiar el orden » (arriba / abajo, luego OK)",
-          "Favoritos numerados 1, 2, 3… en tu orden: marca el número en el mando",
-          "Actualizaciones: sin ventana automática, un punto naranja en « Ajustes »; instalar desde Ajustes › Actualización"
-        ],
+        "new": [],
         "fixes": [
-          "Favoritos más rápidos (causa probable de los cierres de la app)",
-          "Si la app se cierra, la causa se muestra al siguiente inicio"
+          "Las nuevas versiones se detectan cada 30 minutos (en vez de 6 h), aunque la tele siga en un canal"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 35,
+        "versionName": "1.0.10.16",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Les nouvelles versions sont détectées toutes les 30 minutes (au lieu de 6 h), même si la télé reste allumée sur une chaîne"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "New versions are detected every 30 minutes (instead of 6 h), even if the TV stays on a channel"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Novas versões detetadas a cada 30 minutos (em vez de 6 h), mesmo com a TV ligada num canal"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Las nuevas versiones se detectan cada 30 minutos (en vez de 6 h), aunque la tele siga en un canal"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 34,
         "versionName": "1.0.10.15",
