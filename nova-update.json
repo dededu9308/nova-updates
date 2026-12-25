@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 25,
-    "versionName": "1.0.10.6",
+    "versionCode": 26,
+    "versionName": "1.0.10.7",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Paramètres avancés + chaînes regroupées dans l'accueil"
+      "Changer de chaîne avec les chiffres de la télécommande"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres avancés + chaînes regroupées dans l'accueil"
+          "Changer de chaîne avec les chiffres de la télécommande"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Advanced settings + grouped channels on the home screen"
+          "Change channel with the remote's number keys"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Definições avançadas + canais agrupados no início"
+          "Mudar de canal com os números do comando"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Ajustes avanzados + canales agrupados en el inicio"
+          "Cambiar de canal con los números del mando"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 26,
+        "versionName": "1.0.10.7",
+        "changes": {
+          "fr": {
+            "new": [
+              "En plein écran, tape le numéro sur la télécommande (ex. 1 puis 2 = chaîne 12)"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "In full screen, type the number on the remote (e.g. 1 then 2 = channel 12)"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Em ecrã inteiro, escreve o número no comando (ex. 1 e 2 = canal 12)"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "A pantalla completa, marca el número en el mando (ej. 1 y 2 = canal 12)"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 25,
         "versionName": "1.0.10.6",
