@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 41,
-    "versionName": "1.0.10.22",
+    "versionCode": 42,
+    "versionName": "1.0.10.23",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone : caste une chaîne sur ta TV (Chromecast), depuis le menu ou le plein écran"
+      "Téléphone : barre du haut transparente, aux couleurs de la vidéo"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone : caste une chaîne sur ta TV (Chromecast), depuis le menu ou le plein écran"
+          "Téléphone : barre du haut transparente, aux couleurs de la vidéo"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Phone: cast a channel to your TV (Chromecast), from the menu or full screen"
+          "Phone: transparent status bar that takes the colors of the video"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Telemóvel: transmite um canal para a TV (Chromecast), no menu ou em ecrã inteiro"
+          "Telemóvel: barra superior transparente, com as cores do vídeo"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Móvil: envía un canal a tu TV (Chromecast), desde el menú o a pantalla completa"
+          "Móvil: barra superior transparente, con los colores del vídeo"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 42,
+        "versionName": "1.0.10.23",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : barre du haut transparente, aux couleurs de la vidéo"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone: transparent status bar that takes the colors of the video"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: barra superior transparente, com as cores do vídeo"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil: barra superior transparente, con los colores del vídeo"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 41,
         "versionName": "1.0.10.22",
@@ -1142,55 +1172,69 @@
     ]
   },
   "films": {
-    "versionCode": 34,
-    "versionName": "1.0.10.12",
+    "versionCode": 35,
+    "versionName": "1.0.10.13",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Téléphone : accueil regroupé (tendances, derniers ajouts, nouveautés) et séries par plateforme"
+      "Téléphone : barre du haut transparente, le fond de l'app va jusqu'en haut de l'écran"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone : accueil regroupé (tendances, derniers ajouts, nouveautés, mieux notés)",
-          "Téléphone : séries par plateforme (Netflix, Disney+, HBO Max…)"
+          "Téléphone : barre du haut transparente, le fond de l'app va jusqu'en haut de l'écran"
         ],
-        "fixes": [
-          "Téléphone : moins de titres étrangers à l'accueil",
-          "Téléphone : barres du haut et du bas visibles hors vidéo"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Phone: grouped home (trending, latest additions, new releases, top rated)",
-          "Phone: series by platform (Netflix, Disney+, HBO Max…)"
+          "Phone: transparent status bar, the app background reaches the top of the screen"
         ],
-        "fixes": [
-          "Phone: fewer foreign titles on the home screen",
-          "Phone: system bars visible outside videos"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Telemóvel: início agrupado (tendências, últimas adições, novidades, mais bem avaliados)",
-          "Telemóvel: séries por plataforma (Netflix, Disney+, HBO Max…)"
+          "Telemóvel: barra superior transparente, o fundo da app vai até ao topo do ecrã"
         ],
-        "fixes": [
-          "Telemóvel: menos títulos estrangeiros no início",
-          "Telemóvel: barras do sistema visíveis fora dos vídeos"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Móvil: inicio agrupado (tendencias, últimos añadidos, novedades, mejor valorados)",
-          "Móvil: series por plataforma (Netflix, Disney+, HBO Max…)"
+          "Móvil: barra superior transparente, el fondo de la app llega hasta arriba"
         ],
-        "fixes": [
-          "Móvil: menos títulos extranjeros en el inicio",
-          "Móvil: barras del sistema visibles fuera de los vídeos"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 35,
+        "versionName": "1.0.10.13",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : barre du haut transparente, le fond de l'app va jusqu'en haut de l'écran"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone: transparent status bar, the app background reaches the top of the screen"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: barra superior transparente, o fundo da app vai até ao topo do ecrã"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil: barra superior transparente, el fondo de la app llega hasta arriba"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 34,
         "versionName": "1.0.10.12",
