@@ -1,38 +1,108 @@
 {
   "tv": {
-    "versionCode": 33,
-    "versionName": "1.0.10.14",
+    "versionCode": 34,
+    "versionName": "1.0.10.15",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Image figée mieux détectée (même quand la lecture semble continuer) : la chaîne est rechargée toute seule"
+      "Favoris : ordre modifiable et numéros pour la télécommande"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Favoris : appui long sur une chaîne → « Changer l'ordre » (haut / bas, puis OK)",
+          "Favoris numérotés 1, 2, 3… dans l'ordre choisi : tape le numéro sur la télécommande",
+          "Mises à jour : plus de fenêtre automatique, une pastille orange sur « Paramètres » ; installation depuis Paramètres › Mise à jour"
+        ],
         "fixes": [
-          "Image figée mieux détectée (même quand la lecture semble continuer) : la chaîne est rechargée toute seule"
+          "Favoris plus rapides (cause probable des fermetures de l'app)",
+          "Si l'app se ferme, la cause s'affiche au démarrage suivant"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "Favorites: long press a channel → « Change order » (up / down, then OK)",
+          "Favorites numbered 1, 2, 3… in your order: type the number on the remote",
+          "Updates: no more automatic window, an orange dot on « Settings »; install from Settings › Update"
+        ],
         "fixes": [
-          "Frozen picture better detected (even when playback seems to go on): the channel reloads by itself"
+          "Faster favorites (likely cause of the app closing)",
+          "If the app closes, the cause is shown at the next start"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Favoritos: toque longo num canal → « Mudar a ordem » (cima / baixo, depois OK)",
+          "Favoritos numerados 1, 2, 3… pela ordem escolhida: escreve o número no comando",
+          "Atualizações: sem janela automática, um ponto laranja em « Definições »; instalar em Definições › Atualização"
+        ],
         "fixes": [
-          "Imagem congelada melhor detetada (mesmo quando a reprodução parece continuar): o canal recarrega sozinho"
+          "Favoritos mais rápidos (causa provável dos fechos da app)",
+          "Se a app fechar, a causa aparece no arranque seguinte"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Favoritos: pulsación larga en un canal → « Cambiar el orden » (arriba / abajo, luego OK)",
+          "Favoritos numerados 1, 2, 3… en tu orden: marca el número en el mando",
+          "Actualizaciones: sin ventana automática, un punto naranja en « Ajustes »; instalar desde Ajustes › Actualización"
+        ],
         "fixes": [
-          "Imagen congelada mejor detectada (aunque la reproducción parezca seguir): el canal se recarga solo"
+          "Favoritos más rápidos (causa probable de los cierres de la app)",
+          "Si la app se cierra, la causa se muestra al siguiente inicio"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 34,
+        "versionName": "1.0.10.15",
+        "changes": {
+          "fr": {
+            "new": [
+              "Favoris : appui long sur une chaîne → « Changer l'ordre » (haut / bas, puis OK)",
+              "Favoris numérotés 1, 2, 3… dans l'ordre choisi : tape le numéro sur la télécommande",
+              "Mises à jour : plus de fenêtre automatique, une pastille orange sur « Paramètres » ; installation depuis Paramètres › Mise à jour"
+            ],
+            "fixes": [
+              "Favoris plus rapides (cause probable des fermetures de l'app)",
+              "Si l'app se ferme, la cause s'affiche au démarrage suivant"
+            ]
+          },
+          "en": {
+            "new": [
+              "Favorites: long press a channel → « Change order » (up / down, then OK)",
+              "Favorites numbered 1, 2, 3… in your order: type the number on the remote",
+              "Updates: no more automatic window, an orange dot on « Settings »; install from Settings › Update"
+            ],
+            "fixes": [
+              "Faster favorites (likely cause of the app closing)",
+              "If the app closes, the cause is shown at the next start"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Favoritos: toque longo num canal → « Mudar a ordem » (cima / baixo, depois OK)",
+              "Favoritos numerados 1, 2, 3… pela ordem escolhida: escreve o número no comando",
+              "Atualizações: sem janela automática, um ponto laranja em « Definições »; instalar em Definições › Atualização"
+            ],
+            "fixes": [
+              "Favoritos mais rápidos (causa provável dos fechos da app)",
+              "Se a app fechar, a causa aparece no arranque seguinte"
+            ]
+          },
+          "es": {
+            "new": [
+              "Favoritos: pulsación larga en un canal → « Cambiar el orden » (arriba / abajo, luego OK)",
+              "Favoritos numerados 1, 2, 3… en tu orden: marca el número en el mando",
+              "Actualizaciones: sin ventana automática, un punto naranja en « Ajustes »; instalar desde Ajustes › Actualización"
+            ],
+            "fixes": [
+              "Favoritos más rápidos (causa probable de los cierres de la app)",
+              "Si la app se cierra, la causa se muestra al siguiente inicio"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 33,
         "versionName": "1.0.10.14",
@@ -866,39 +936,85 @@
     ]
   },
   "films": {
-    "versionCode": 25,
-    "versionName": "1.0.10.3",
+    "versionCode": 26,
+    "versionName": "1.0.10.4",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Paramètres avancés"
+      "Mises à jour : plus de fenêtre automatique, une pastille orange sur « Paramètres » ; installation depuis Paramètres › Mise à jour"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres avancés"
+          "Mises à jour : plus de fenêtre automatique, une pastille orange sur « Paramètres » ; installation depuis Paramètres › Mise à jour"
         ],
-        "fixes": []
+        "fixes": [
+          "Si l'app se ferme, la cause s'affiche au démarrage suivant"
+        ]
       },
       "en": {
         "new": [
-          "Advanced settings"
+          "Updates: no more automatic window, an orange dot on « Settings »; install from Settings › Update"
         ],
-        "fixes": []
+        "fixes": [
+          "If the app closes, the cause is shown at the next start"
+        ]
       },
       "pt": {
         "new": [
-          "Definições avançadas"
+          "Atualizações: sem janela automática, um ponto laranja em « Definições »; instalar em Definições › Atualização"
         ],
-        "fixes": []
+        "fixes": [
+          "Se a app fechar, a causa aparece no arranque seguinte"
+        ]
       },
       "es": {
         "new": [
-          "Ajustes avanzados"
+          "Actualizaciones: sin ventana automática, un punto naranja en « Ajustes »; instalar desde Ajustes › Actualización"
         ],
-        "fixes": []
+        "fixes": [
+          "Si la app se cierra, la causa se muestra al siguiente inicio"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 26,
+        "versionName": "1.0.10.4",
+        "changes": {
+          "fr": {
+            "new": [
+              "Mises à jour : plus de fenêtre automatique, une pastille orange sur « Paramètres » ; installation depuis Paramètres › Mise à jour"
+            ],
+            "fixes": [
+              "Si l'app se ferme, la cause s'affiche au démarrage suivant"
+            ]
+          },
+          "en": {
+            "new": [
+              "Updates: no more automatic window, an orange dot on « Settings »; install from Settings › Update"
+            ],
+            "fixes": [
+              "If the app closes, the cause is shown at the next start"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Atualizações: sem janela automática, um ponto laranja em « Definições »; instalar em Definições › Atualização"
+            ],
+            "fixes": [
+              "Se a app fechar, a causa aparece no arranque seguinte"
+            ]
+          },
+          "es": {
+            "new": [
+              "Actualizaciones: sin ventana automática, un punto naranja en « Ajustes »; instalar desde Ajustes › Actualización"
+            ],
+            "fixes": [
+              "Si la app se cierra, la causa se muestra al siguiente inicio"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 25,
         "versionName": "1.0.10.3",
