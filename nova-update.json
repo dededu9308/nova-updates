@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 28,
-    "versionName": "1.0.10.9",
+    "versionCode": 29,
+    "versionName": "1.0.10.10",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Programme en cours sous chaque chaîne"
+      "La liste des chaînes se ferme toute seule après 8 secondes sans action"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Programme en cours sous chaque chaîne"
+          "La liste des chaînes se ferme toute seule après 8 secondes sans action"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Current program under each channel"
+          "The channel list closes by itself after 8 seconds without action"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Programa atual por baixo de cada canal"
+          "A lista de canais fecha sozinha após 8 segundos sem ação"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Programa actual bajo cada canal"
+          "La lista de canales se cierra sola tras 8 segundos sin acción"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 29,
+        "versionName": "1.0.10.10",
+        "changes": {
+          "fr": {
+            "new": [
+              "La liste des chaînes se ferme toute seule après 8 secondes sans action"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "The channel list closes by itself after 8 seconds without action"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "A lista de canais fecha sozinha após 8 segundos sem ação"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "La lista de canales se cierra sola tras 8 segundos sin acción"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 28,
         "versionName": "1.0.10.9",
