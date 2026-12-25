@@ -1,38 +1,76 @@
 {
   "tv": {
-    "versionCode": 23,
-    "versionName": "1.0.10.4",
+    "versionCode": 24,
+    "versionName": "1.0.10.5",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Favoris de tous les pays + aperçu qui ne change qu'avec OK"
+      "Chaînes regroupées + choix de la source + bascule si ça coupe"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Favoris de tous les pays + aperçu qui ne change qu'avec OK"
+          "Chaînes regroupées + choix de la source + bascule si ça coupe"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Favorites from all countries + preview changes only with OK"
+          "Grouped channels + source choice + switch when it stutters"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Favoritos de todos os países + pré-visualização só muda com OK"
+          "Canais agrupados + escolha da fonte + troca se falhar"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Favoritos de todos los países + vista previa solo cambia con OK"
+          "Canales agrupados + elección de fuente + cambio si se corta"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 24,
+        "versionName": "1.0.10.5",
+        "changes": {
+          "fr": {
+            "new": [
+              "Dans la liste du lecteur, toutes les catégories du pays sont réunies et chaque chaîne n'apparaît qu'une fois",
+              "Une chaîne en plusieurs versions démarre en meilleure qualité (4K, puis Full HD…) ; ▶ pour choisir la source",
+              "Si une source coupe souvent ou reste bloquée, passage automatique à la suivante"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "In the player list, all the country's categories are merged and each channel appears once",
+              "A channel with several versions starts in the best quality (4K, then Full HD…); ▶ to pick the source",
+              "If a source keeps cutting out or freezes, it switches to the next one automatically"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Na lista do leitor, todas as categorias do país são juntadas e cada canal aparece uma vez",
+              "Um canal com várias versões começa na melhor qualidade (4K, depois Full HD…); ▶ para escolher a fonte",
+              "Se uma fonte falha muitas vezes ou bloqueia, passa automaticamente à seguinte"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "En la lista del reproductor, todas las categorías del país se unen y cada canal aparece una vez",
+              "Un canal con varias versiones empieza en la mejor calidad (4K, luego Full HD…); ▶ para elegir la fuente",
+              "Si una fuente se corta a menudo o se bloquea, pasa sola a la siguiente"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 23,
         "versionName": "1.0.10.4",
