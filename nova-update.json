@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 18,
-    "versionName": "1.0.9.2",
+    "versionCode": 19,
+    "versionName": "1.0.10",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Nova TV : vertical plus propre + bandeau des chaînes"
+      "Android TV : affichage horizontal verrouillé"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nova TV : vertical plus propre + bandeau des chaînes"
+          "Android TV : affichage horizontal verrouillé"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Nova TV: cleaner portrait + channel strip"
+          "Android TV: landscape locked"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Nova TV: vertical mais limpo + faixa de canais"
+          "Android TV: horizontal bloqueado"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Nova TV: vertical más limpio + banda de canales"
+          "Android TV: horizontal bloqueado"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 19,
+        "versionName": "1.0.10",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Sur Android TV, l'affichage reste toujours à l'horizontale"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "On Android TV, the display always stays in landscape"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Na Android TV, o ecrã fica sempre na horizontal"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "En Android TV, la pantalla siempre queda en horizontal"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 18,
         "versionName": "1.0.9.2",
@@ -376,39 +406,69 @@
     ]
   },
   "films": {
-    "versionCode": 17,
-    "versionName": "1.0.9.1",
+    "versionCode": 19,
+    "versionName": "1.0.10",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Démarrage en vertical sur téléphone + fond corrigé"
+      "Android TV : affichage horizontal verrouillé"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Démarrage en vertical sur téléphone + fond corrigé"
+          "Android TV : affichage horizontal verrouillé"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Portrait at startup on phones + backdrop fix"
+          "Android TV: landscape locked"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Arranque na vertical no telemóvel + fundo corrigido"
+          "Android TV: horizontal bloqueado"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Inicio en vertical en el móvil + fondo corregido"
+          "Android TV: horizontal bloqueado"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 19,
+        "versionName": "1.0.10",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Sur Android TV, l'affichage reste toujours à l'horizontale"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "On Android TV, the display always stays in landscape"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Na Android TV, o ecrã fica sempre na horizontal"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "En Android TV, la pantalla siempre queda en horizontal"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 17,
         "versionName": "1.0.9.1",
