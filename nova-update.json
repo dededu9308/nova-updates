@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 21,
-    "versionName": "1.0.10.2",
+    "versionCode": 22,
+    "versionName": "1.0.10.3",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Liban ajouté aux pays"
+      "Nouveau choix « Arabe » dans les pays"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Liban ajouté aux pays"
+          "Nouveau choix « Arabe » dans les pays"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Lebanon added to countries"
+          "New “Arabic” choice in countries"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Líbano adicionado aos países"
+          "Nova escolha « Árabe » nos países"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Líbano añadido a los países"
+          "Nueva opción « Árabe » en los países"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 22,
+        "versionName": "1.0.10.3",
+        "changes": {
+          "fr": {
+            "new": [
+              "Choix « Arabe » : regroupe toutes les catégories Arabic du fournisseur"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "“Arabic” choice: groups all the provider's Arabic categories"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Escolha « Árabe »: junta todas as categorias Arabic do fornecedor"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Opción « Árabe »: agrupa todas las categorías Arabic del proveedor"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 21,
         "versionName": "1.0.10.2",
