@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 26,
-    "versionName": "1.0.10.7",
+    "versionCode": 27,
+    "versionName": "1.0.10.8",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Changer de chaîne avec les chiffres de la télécommande"
+      "Regroupement des chaînes amélioré (beIN Sports [H265]…)"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Changer de chaîne avec les chiffres de la télécommande"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Regroupement des chaînes amélioré (beIN Sports [H265]…)"
+        ]
       },
       "en": {
-        "new": [
-          "Change channel with the remote's number keys"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Better channel grouping (beIN Sports [H265]…)"
+        ]
       },
       "pt": {
-        "new": [
-          "Mudar de canal com os números do comando"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Agrupamento de canais melhorado (beIN Sports [H265]…)"
+        ]
       },
       "es": {
-        "new": [
-          "Cambiar de canal con los números del mando"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Mejor agrupamiento de canales (beIN Sports [H265]…)"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 27,
+        "versionName": "1.0.10.8",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Les versions marquées [H264], [H265], (HEVC)… sont regroupées avec la même chaîne"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Versions tagged [H264], [H265], (HEVC)… are grouped with the same channel"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "As versões marcadas [H264], [H265], (HEVC)… são agrupadas com o mesmo canal"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Las versiones marcadas [H264], [H265], (HEVC)… se agrupan con el mismo canal"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 26,
         "versionName": "1.0.10.7",
