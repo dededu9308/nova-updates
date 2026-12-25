@@ -1,6 +1,29 @@
 {
   "package": {
-    "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTubePremium.apk"
+    "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
+  },
+  "1.0.8": {
+    "versionCode": 2501,
+    "changelog": [
+      "Téléphone et tablette : double appui à droite ou à gauche pour avancer ou reculer de 10 secondes, et chaque appui de plus s'ajoute",
+      "Pastille orange quand une mise à jour est disponible"
+    ],
+    "changelog_fr": [
+      "Téléphone et tablette : double appui à droite ou à gauche pour avancer ou reculer de 10 secondes, et chaque appui de plus s'ajoute",
+      "Pastille orange quand une mise à jour est disponible"
+    ],
+    "changelog_en": [
+      "Phone and tablet: double tap right or left to skip 10 seconds forward or back, and each extra tap adds up",
+      "Orange dot when an update is available"
+    ],
+    "changelog_pt": [
+      "Telemóvel e tablet: toque duplo à direita ou à esquerda para avançar ou recuar 10 segundos, e cada toque extra soma",
+      "Ponto laranja quando há uma atualização disponível"
+    ],
+    "changelog_es": [
+      "Móvil y tableta: doble toque a la derecha o a la izquierda para avanzar o retroceder 10 segundos, y cada toque extra se suma",
+      "Punto naranja cuando hay una actualización disponible"
+    ]
   },
   "1.0.7": {
     "versionCode": 2500,
