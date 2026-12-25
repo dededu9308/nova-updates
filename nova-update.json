@@ -1006,39 +1006,78 @@
     ]
   },
   "films": {
-    "versionCode": 28,
-    "versionName": "1.0.10.6",
+    "versionCode": 29,
+    "versionName": "1.0.10.7",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Nouvelle icône ronde, nette sur Google TV"
+      "Les épisodes affichent de nouveau une image (celle de la série si l'épisode n'en a pas)",
+      "Une série en favori n'apparaît plus en double"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Nouvelle icône ronde, nette sur Google TV"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Les épisodes affichent de nouveau une image (celle de la série si l'épisode n'en a pas)",
+          "Une série en favori n'apparaît plus en double"
+        ]
       },
       "en": {
-        "new": [
-          "New round icon, clean on Google TV"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Episodes show an image again (the series one if the episode has none)",
+          "A favorite series no longer appears twice"
+        ]
       },
       "pt": {
-        "new": [
-          "Novo ícone redondo, nítido no Google TV"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Os episódios voltam a mostrar uma imagem (a da série se o episódio não tiver)",
+          "Uma série favorita já não aparece duplicada"
+        ]
       },
       "es": {
-        "new": [
-          "Nuevo icono redondo, nítido en Google TV"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Los episodios vuelven a mostrar una imagen (la de la serie si el episodio no tiene)",
+          "Una serie favorita ya no aparece duplicada"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 29,
+        "versionName": "1.0.10.7",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Les épisodes affichent de nouveau une image (celle de la série si l'épisode n'en a pas)",
+              "Une série en favori n'apparaît plus en double"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Episodes show an image again (the series one if the episode has none)",
+              "A favorite series no longer appears twice"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Os episódios voltam a mostrar uma imagem (a da série se o episódio não tiver)",
+              "Uma série favorita já não aparece duplicada"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Los episodios vuelven a mostrar una imagen (la de la serie si el episodio no tiene)",
+              "Una serie favorita ya no aparece duplicada"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 28,
         "versionName": "1.0.10.6",
