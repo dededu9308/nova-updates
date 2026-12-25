@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 40,
-    "versionName": "1.0.10.21",
+    "versionCode": 41,
+    "versionName": "1.0.10.22",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "beIN Sports 1, 2 et 3 : une seule ligne par chaîne"
+      "Téléphone : caste une chaîne sur ta TV (Chromecast), depuis le menu ou le plein écran"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "beIN Sports 1, 2 et 3 : une seule ligne par chaîne, avec toutes ses sources"
-        ]
+        "new": [
+          "Téléphone : caste une chaîne sur ta TV (Chromecast), depuis le menu ou le plein écran"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "beIN Sports 1, 2 and 3: a single row per channel, with all its sources"
-        ]
+        "new": [
+          "Phone: cast a channel to your TV (Chromecast), from the menu or full screen"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "beIN Sports 1, 2 e 3: uma só linha por canal, com todas as fontes"
-        ]
+        "new": [
+          "Telemóvel: transmite um canal para a TV (Chromecast), no menu ou em ecrã inteiro"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "beIN Sports 1, 2 y 3: una sola línea por canal, con todas sus fuentes"
-        ]
+        "new": [
+          "Móvil: envía un canal a tu TV (Chromecast), desde el menú o a pantalla completa"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 41,
+        "versionName": "1.0.10.22",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : caste une chaîne sur ta TV (Chromecast), depuis le menu ou le plein écran"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone: cast a channel to your TV (Chromecast), from the menu or full screen"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: transmite um canal para a TV (Chromecast), no menu ou em ecrã inteiro"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil: envía un canal a tu TV (Chromecast), desde el menú o a pantalla completa"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 40,
         "versionName": "1.0.10.21",
