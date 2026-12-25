@@ -1,38 +1,72 @@
 {
   "tv": {
-    "versionCode": 13,
-    "versionName": "1.0.6",
+    "versionCode": 14,
+    "versionName": "1.0.7",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Écran de fin de film + historique des nouveautés"
+      "Mode vertical sur téléphone + détection auto de l'appareil"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Écran de fin de film + historique des nouveautés"
+          "Mode vertical sur téléphone + détection auto de l'appareil"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Movie end screen + full changelog"
+          "Portrait mode on phones + automatic device detection"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Ecrã de fim de filme + histórico de novidades"
+          "Modo vertical no telemóvel + deteção automática do aparelho"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Pantalla final de película + historial de novedades"
+          "Modo vertical en el móvil + detección automática del dispositivo"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 14,
+        "versionName": "1.0.7",
+        "changes": {
+          "fr": {
+            "new": [
+              "Menus utilisables à la verticale sur téléphone et tablette",
+              "Détection automatique : TV, téléphone ou tablette"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Menus work in portrait on phones and tablets",
+              "Automatic detection: TV, phone or tablet"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Menus utilizáveis na vertical no telemóvel e tablet",
+              "Deteção automática: TV, telemóvel ou tablet"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Menús utilizables en vertical en móvil y tablet",
+              "Detección automática: TV, móvil o tablet"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 13,
         "versionName": "1.0.6",
@@ -190,39 +224,77 @@
     ]
   },
   "films": {
-    "versionCode": 13,
-    "versionName": "1.0.6",
+    "versionCode": 14,
+    "versionName": "1.0.7",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Écran de fin de film + historique des nouveautés"
+      "Mode vertical sur téléphone + détection auto de l'appareil"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Écran de fin de film + historique des nouveautés"
+          "Mode vertical sur téléphone + détection auto de l'appareil"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Movie end screen + full changelog"
+          "Portrait mode on phones + automatic device detection"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Ecrã de fim de filme + histórico de novidades"
+          "Modo vertical no telemóvel + deteção automática do aparelho"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Pantalla final de película + historial de novedades"
+          "Modo vertical en el móvil + detección automática del dispositivo"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 14,
+        "versionName": "1.0.7",
+        "changes": {
+          "fr": {
+            "new": [
+              "Double appui à droite/gauche pour avancer/reculer de 10 s",
+              "Menus utilisables à la verticale sur téléphone et tablette",
+              "Détection automatique : TV, téléphone ou tablette"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Double tap right/left to skip ±10 s",
+              "Menus work in portrait on phones and tablets",
+              "Automatic detection: TV, phone or tablet"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Toque duplo à direita/esquerda para avançar/recuar 10 s",
+              "Menus utilizáveis na vertical no telemóvel e tablet",
+              "Deteção automática: TV, telemóvel ou tablet"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Doble toque derecha/izquierda para avanzar/retroceder 10 s",
+              "Menús utilizables en vertical en móvil y tablet",
+              "Detección automática: TV, móvil o tablet"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 13,
         "versionName": "1.0.6",
