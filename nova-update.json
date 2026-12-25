@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 35,
-    "versionName": "1.0.10.16",
+    "versionCode": 36,
+    "versionName": "1.0.10.17",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Les nouvelles versions sont détectées toutes les 30 minutes (au lieu de 6 h), même si la télé reste allumée sur une chaîne"
+      "Onglet Favoris beaucoup plus rapide : plus de long gel ni de fermeture à l'ouverture"
     ],
     "changes": {
       "fr": {
         "new": [],
         "fixes": [
-          "Les nouvelles versions sont détectées toutes les 30 minutes (au lieu de 6 h), même si la télé reste allumée sur une chaîne"
+          "Onglet Favoris beaucoup plus rapide : plus de long gel ni de fermeture à l'ouverture"
         ]
       },
       "en": {
         "new": [],
         "fixes": [
-          "New versions are detected every 30 minutes (instead of 6 h), even if the TV stays on a channel"
+          "Favorites tab much faster: no more long freeze or closing when opening it"
         ]
       },
       "pt": {
         "new": [],
         "fixes": [
-          "Novas versões detetadas a cada 30 minutos (em vez de 6 h), mesmo com a TV ligada num canal"
+          "Separador Favoritos muito mais rápido: sem bloqueio longo nem fecho ao abrir"
         ]
       },
       "es": {
         "new": [],
         "fixes": [
-          "Las nuevas versiones se detectan cada 30 minutos (en vez de 6 h), aunque la tele siga en un canal"
+          "Pestaña Favoritos mucho más rápida: sin bloqueo largo ni cierre al abrirla"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 36,
+        "versionName": "1.0.10.17",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Onglet Favoris beaucoup plus rapide : plus de long gel ni de fermeture à l'ouverture"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Favorites tab much faster: no more long freeze or closing when opening it"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Separador Favoritos muito mais rápido: sem bloqueio longo nem fecho ao abrir"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Pestaña Favoritos mucho más rápida: sin bloqueo largo ni cierre al abrirla"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 35,
         "versionName": "1.0.10.16",
