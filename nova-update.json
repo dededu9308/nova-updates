@@ -1082,44 +1082,86 @@
     ]
   },
   "films": {
-    "versionCode": 32,
-    "versionName": "1.0.10.10",
+    "versionCode": 33,
+    "versionName": "1.0.10.11",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Téléphone et tablette : le menu passe en bas, sous le pouce",
-      "Téléphone et tablette : la vidéo occupe tout l'écran, pince l'image pour l'agrandir ou la réduire"
+      "Avance ou recule dans un film ou un épisode : une image montre le moment choisi avant de lancer la lecture",
+      "Favoris vides : le fond et le titre du dernier film ne restent plus affichés"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone et tablette : le menu passe en bas, sous le pouce",
-          "Téléphone et tablette : la vidéo occupe tout l'écran, pince l'image pour l'agrandir ou la réduire"
+          "Avance ou recule dans un film ou un épisode : une image montre le moment choisi avant de lancer la lecture"
         ],
-        "fixes": []
+        "fixes": [
+          "Favoris vides : le fond et le titre du dernier film ne restent plus affichés"
+        ]
       },
       "en": {
         "new": [
-          "Phone and tablet: the menu is now at the bottom, within thumb reach",
-          "Phone and tablet: video uses the whole screen, pinch the picture to enlarge or shrink it"
+          "Move forward or back in a film or episode: a picture shows the chosen moment before it plays"
         ],
-        "fixes": []
+        "fixes": [
+          "Empty favourites: the last film's background and title no longer stay on screen"
+        ]
       },
       "pt": {
         "new": [
-          "Telemóvel e tablet: o menu passa para baixo, ao alcance do polegar",
-          "Telemóvel e tablet: o vídeo ocupa todo o ecrã, belisca a imagem para a aumentar ou reduzir"
+          "Avança ou recua num filme ou episódio: uma imagem mostra o momento escolhido antes de reproduzir"
         ],
-        "fixes": []
+        "fixes": [
+          "Favoritos vazios: o fundo e o título do último filme já não ficam no ecrã"
+        ]
       },
       "es": {
         "new": [
-          "Móvil y tableta: el menú pasa abajo, al alcance del pulgar",
-          "Móvil y tableta: el vídeo ocupa toda la pantalla, pellizca la imagen para ampliarla o reducirla"
+          "Avanza o retrocede en una película o episodio: una imagen muestra el momento elegido antes de reproducir"
         ],
-        "fixes": []
+        "fixes": [
+          "Favoritos vacíos: el fondo y el título de la última película ya no se quedan en pantalla"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 33,
+        "versionName": "1.0.10.11",
+        "changes": {
+          "fr": {
+            "new": [
+              "Avance ou recule dans un film ou un épisode : une image montre le moment choisi avant de lancer la lecture"
+            ],
+            "fixes": [
+              "Favoris vides : le fond et le titre du dernier film ne restent plus affichés"
+            ]
+          },
+          "en": {
+            "new": [
+              "Move forward or back in a film or episode: a picture shows the chosen moment before it plays"
+            ],
+            "fixes": [
+              "Empty favourites: the last film's background and title no longer stay on screen"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Avança ou recua num filme ou episódio: uma imagem mostra o momento escolhido antes de reproduzir"
+            ],
+            "fixes": [
+              "Favoritos vazios: o fundo e o título do último filme já não ficam no ecrã"
+            ]
+          },
+          "es": {
+            "new": [
+              "Avanza o retrocede en una película o episodio: una imagen muestra el momento elegido antes de reproducir"
+            ],
+            "fixes": [
+              "Favoritos vacíos: el fondo y el título de la última película ya no se quedan en pantalla"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 32,
         "versionName": "1.0.10.10",
