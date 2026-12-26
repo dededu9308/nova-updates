@@ -1,46 +1,100 @@
 {
   "tv": {
-    "versionCode": 59,
-    "versionName": "1.0.10.40",
+    "versionCode": 60,
+    "versionName": "1.0.10.41",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Plantages corrigés sur Mi Box, page Match beaucoup plus légère"
+      "Nouvelle barre du haut avec curseur animé"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Nouvelle barre du haut : profil à gauche, heure et paramètres à droite",
+          "Le curseur glisse d'un onglet à l'autre et la page s'ouvre toute seule",
+          "Le nom de chaque bouton s'affiche quand on passe dessus"
+        ],
         "fixes": [
-          "Plus de fermeture en appuyant sur OK juste après l'ouverture",
-          "Le passage au plein écran ne fait plus planter certaines box (Mi Box)",
-          "La page Match utilise beaucoup moins de mémoire"
+          "La recherche garde bien le curseur"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "New top bar: profile on the left, clock and settings on the right",
+          "The cursor slides between tabs and the page opens by itself",
+          "Each button shows its name when highlighted"
+        ],
         "fixes": [
-          "No more crash when pressing OK right after opening",
-          "Going full screen no longer crashes some boxes (Mi Box)",
-          "The Match page uses far less memory"
+          "Search keeps the cursor"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Nova barra superior: perfil à esquerda, hora e definições à direita",
+          "O cursor desliza entre separadores e a página abre sozinha",
+          "O nome de cada botão aparece ao passar por cima"
+        ],
         "fixes": [
-          "Já não se fecha ao carregar em OK logo após abrir",
-          "Passar a ecrã inteiro já não bloqueia algumas boxes (Mi Box)",
-          "A página Jogos usa muito menos memória"
+          "A pesquisa mantém o cursor"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Nueva barra superior: perfil a la izquierda, hora y ajustes a la derecha",
+          "El cursor se desliza entre pestañas y la página se abre sola",
+          "El nombre de cada botón aparece al pasar por encima"
+        ],
         "fixes": [
-          "Ya no se cierra al pulsar OK justo después de abrir",
-          "Pasar a pantalla completa ya no bloquea algunas box (Mi Box)",
-          "La página Partidos usa mucha menos memoria"
+          "La búsqueda mantiene el cursor"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 60,
+        "versionName": "1.0.10.41",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelle barre du haut : profil à gauche, heure et paramètres à droite",
+              "Le curseur glisse d'un onglet à l'autre et la page s'ouvre toute seule",
+              "Le nom de chaque bouton s'affiche quand on passe dessus"
+            ],
+            "fixes": [
+              "La recherche garde bien le curseur"
+            ]
+          },
+          "en": {
+            "new": [
+              "New top bar: profile on the left, clock and settings on the right",
+              "The cursor slides between tabs and the page opens by itself",
+              "Each button shows its name when highlighted"
+            ],
+            "fixes": [
+              "Search keeps the cursor"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Nova barra superior: perfil à esquerda, hora e definições à direita",
+              "O cursor desliza entre separadores e a página abre sozinha",
+              "O nome de cada botão aparece ao passar por cima"
+            ],
+            "fixes": [
+              "A pesquisa mantém o cursor"
+            ]
+          },
+          "es": {
+            "new": [
+              "Nueva barra superior: perfil a la izquierda, hora y ajustes a la derecha",
+              "El cursor se desliza entre pestañas y la página se abre sola",
+              "El nombre de cada botón aparece al pasar por encima"
+            ],
+            "fixes": [
+              "La búsqueda mantiene el cursor"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 59,
         "versionName": "1.0.10.40",
@@ -1842,8 +1896,8 @@
     ]
   },
   "films": {
-    "versionCode": 49,
-    "versionName": "1.0.10.27",
+    "versionCode": 50,
+    "versionName": "1.0.10.28",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
       "Nouvelle barre du haut avec curseur animé"
@@ -1857,7 +1911,8 @@
           "« Catégories » est une page comme les autres sur télé"
         ],
         "fixes": [
-          "La recherche garde bien le curseur"
+          "La recherche garde bien le curseur",
+          "Lecture plus stable sur Mi Box"
         ]
       },
       "en": {
@@ -1868,7 +1923,8 @@
           "Categories is now a regular page on TV"
         ],
         "fixes": [
-          "Search keeps the cursor"
+          "Search keeps the cursor",
+          "More stable playback on Mi Box"
         ]
       },
       "pt": {
@@ -1879,7 +1935,8 @@
           "Categorias é agora uma página normal na TV"
         ],
         "fixes": [
-          "A pesquisa mantém o cursor"
+          "A pesquisa mantém o cursor",
+          "Reprodução mais estável na Mi Box"
         ]
       },
       "es": {
@@ -1890,11 +1947,66 @@
           "Categorías es ahora una página normal en la TV"
         ],
         "fixes": [
-          "La búsqueda mantiene el cursor"
+          "La búsqueda mantiene el cursor",
+          "Reproducción más estable en Mi Box"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 50,
+        "versionName": "1.0.10.28",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelle barre du haut : profil à gauche, heure et paramètres à droite",
+              "Le curseur glisse d'un onglet à l'autre et la page s'ouvre toute seule",
+              "Le nom de chaque bouton s'affiche quand on passe dessus",
+              "« Catégories » est une page comme les autres sur télé"
+            ],
+            "fixes": [
+              "La recherche garde bien le curseur",
+              "Lecture plus stable sur Mi Box"
+            ]
+          },
+          "en": {
+            "new": [
+              "New top bar: profile on the left, clock and settings on the right",
+              "The cursor slides between tabs and the page opens by itself",
+              "Each button shows its name when highlighted",
+              "Categories is now a regular page on TV"
+            ],
+            "fixes": [
+              "Search keeps the cursor",
+              "More stable playback on Mi Box"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Nova barra superior: perfil à esquerda, hora e definições à direita",
+              "O cursor desliza entre separadores e a página abre sozinha",
+              "O nome de cada botão aparece ao passar por cima",
+              "Categorias é agora uma página normal na TV"
+            ],
+            "fixes": [
+              "A pesquisa mantém o cursor",
+              "Reprodução mais estável na Mi Box"
+            ]
+          },
+          "es": {
+            "new": [
+              "Nueva barra superior: perfil a la izquierda, hora y ajustes a la derecha",
+              "El cursor se desliza entre pestañas y la página se abre sola",
+              "El nombre de cada botón aparece al pasar por encima",
+              "Categorías es ahora una página normal en la TV"
+            ],
+            "fixes": [
+              "La búsqueda mantiene el cursor",
+              "Reproducción más estable en Mi Box"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 49,
         "versionName": "1.0.10.27",
