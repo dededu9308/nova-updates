@@ -1,62 +1,80 @@
 {
   "tv": {
-    "versionCode": 53,
-    "versionName": "1.0.10.34",
+    "versionCode": 54,
+    "versionName": "1.0.10.35",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Liste des chaînes gardée en mémoire, actualisation réglable, menu du profil"
+      "Match : suis tes compétitions (Ligue des Champions, Ligue 1…)"
     ],
     "changes": {
       "fr": {
         "new": [
-          "La liste des chaînes est gardée sur l'appareil : démarrage plus rapide",
-          "Actualisation automatique au choix : 24 heures, 3 jours, 1 semaine ou à la main",
-          "Bouton Actualiser en haut à droite",
-          "Paramètres : dans le menu qui s'ouvre en cliquant sur le profil",
-          "Android TV : au démarrage, première chaîne en plein écran ou menu, au choix"
+          "Match : « Mes compétitions », pour suivre la Ligue des Champions, la Ligue Europa, la Ligue 1… en entier",
+          "Une pastille par compétition pour n'afficher que ses matchs"
         ],
         "fixes": [
-          "Android TV : image plus fluide au retour du plein écran"
+          "Noms des compétitions en français"
         ]
       },
       "en": {
         "new": [
-          "The channel list is kept on the device: faster start",
-          "Automatic refresh: 24 hours, 3 days, 1 week or manual",
-          "Refresh button at the top right",
-          "Settings: in the menu that opens from the profile",
-          "Android TV: start on the first channel in full screen or on the menu"
+          "Matches: \"My competitions\", to follow the Champions League, Europa League, Ligue 1… in full",
+          "One tag per competition to show only its matches"
         ],
-        "fixes": [
-          "Android TV: smoother picture when leaving full screen"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "A lista de canais fica guardada no aparelho: início mais rápido",
-          "Atualização automática: 24 horas, 3 dias, 1 semana ou manual",
-          "Botão Atualizar no canto superior direito",
-          "Definições: no menu que abre ao clicar no perfil",
-          "Android TV: iniciar no primeiro canal em ecrã inteiro ou no menu"
+          "Jogos: \"As minhas competições\", para seguir a Liga dos Campeões, a Liga Europa, a Liga Portugal… por inteiro",
+          "Uma etiqueta por competição para ver só os seus jogos"
         ],
-        "fixes": [
-          "Android TV: imagem mais fluida ao sair do ecrã inteiro"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "La lista de canales se guarda en el dispositivo: inicio más rápido",
-          "Actualización automática: 24 horas, 3 días, 1 semana o manual",
-          "Botón Actualizar arriba a la derecha",
-          "Ajustes: en el menú que se abre al pulsar el perfil",
-          "Android TV: iniciar en el primer canal a pantalla completa o en el menú"
+          "Partidos: \"Mis competiciones\", para seguir la Champions, la Europa League, la Liga… al completo",
+          "Una etiqueta por competición para ver solo sus partidos"
         ],
-        "fixes": [
-          "Android TV: imagen más fluida al salir de pantalla completa"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 54,
+        "versionName": "1.0.10.35",
+        "changes": {
+          "fr": {
+            "new": [
+              "Match : « Mes compétitions », pour suivre la Ligue des Champions, la Ligue Europa, la Ligue 1… en entier",
+              "Une pastille par compétition pour n'afficher que ses matchs"
+            ],
+            "fixes": [
+              "Noms des compétitions en français"
+            ]
+          },
+          "en": {
+            "new": [
+              "Matches: \"My competitions\", to follow the Champions League, Europa League, Ligue 1… in full",
+              "One tag per competition to show only its matches"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Jogos: \"As minhas competições\", para seguir a Liga dos Campeões, a Liga Europa, a Liga Portugal… por inteiro",
+              "Uma etiqueta por competição para ver só os seus jogos"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Partidos: \"Mis competiciones\", para seguir la Champions, la Europa League, la Liga… al completo",
+              "Una etiqueta por competición para ver solo sus partidos"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 53,
         "versionName": "1.0.10.34",
