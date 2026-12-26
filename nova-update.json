@@ -1,46 +1,84 @@
 {
   "tv": {
-    "versionCode": 46,
-    "versionName": "1.0.10.27",
+    "versionCode": 47,
+    "versionName": "1.0.10.28",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Android TV : nouveau design, menu en haut ; choix de la chaîne pour un match"
+      "Téléphone : nouveau design, dans le style de Nova Films"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Android TV : nouveau design, avec le menu en haut comme dans Nova Films",
-          "Android TV : ◀ depuis la liste ramène au menu",
-          "Match : choisis la chaîne quand un match passe sur plusieurs"
+          "Téléphone : nouveau design, dans le style de Nova Films",
+          "Téléphone : le fond prend les couleurs de la vidéo en cours",
+          "Téléphone : le pays et les réglages sont maintenant en haut à droite"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Android TV: new design, with the menu at the top like in Nova Films",
-          "Android TV: ◀ from the list goes back to the menu",
-          "Match: pick the channel when a match is on several"
+          "Phone: new design, in the style of Nova Films",
+          "Phone: the background takes the colors of the current video",
+          "Phone: country and settings are now at the top right"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Android TV: novo design, com o menu em cima como no Nova Films",
-          "Android TV: ◀ na lista volta ao menu",
-          "Match: escolhe o canal quando um jogo dá em vários"
+          "Telemóvel: novo design, no estilo do Nova Films",
+          "Telemóvel: o fundo fica com as cores do vídeo",
+          "Telemóvel: o país e as definições estão agora em cima à direita"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Android TV: nuevo diseño, con el menú arriba como en Nova Films",
-          "Android TV: ◀ desde la lista vuelve al menú",
-          "Match: elige el canal cuando un partido se emite en varios"
+          "Móvil: nuevo diseño, al estilo de Nova Films",
+          "Móvil: el fondo toma los colores del vídeo",
+          "Móvil: el país y los ajustes están ahora arriba a la derecha"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 47,
+        "versionName": "1.0.10.28",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : nouveau design, dans le style de Nova Films",
+              "Téléphone : le fond prend les couleurs de la vidéo en cours",
+              "Téléphone : le pays et les réglages sont maintenant en haut à droite"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone: new design, in the style of Nova Films",
+              "Phone: the background takes the colors of the current video",
+              "Phone: country and settings are now at the top right"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: novo design, no estilo do Nova Films",
+              "Telemóvel: o fundo fica com as cores do vídeo",
+              "Telemóvel: o país e as definições estão agora em cima à direita"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil: nuevo diseño, al estilo de Nova Films",
+              "Móvil: el fondo toma los colores del vídeo",
+              "Móvil: el país y los ajustes están ahora arriba a la derecha"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 46,
         "versionName": "1.0.10.27",
