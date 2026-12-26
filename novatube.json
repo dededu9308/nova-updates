@@ -2,6 +2,29 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.11": {
+    "versionCode": 2504,
+    "changelog": [
+      "Nouvelle animation à l'ouverture, pendant que l'accueil se charge",
+      "Télé : l'image de l'app porte maintenant le nom NovaTube"
+    ],
+    "changelog_fr": [
+      "Nouvelle animation à l'ouverture, pendant que l'accueil se charge",
+      "Télé : l'image de l'app porte maintenant le nom NovaTube"
+    ],
+    "changelog_en": [
+      "New opening animation while the home page loads",
+      "TV: the app's banner now shows the NovaTube name"
+    ],
+    "changelog_pt": [
+      "Nova animação de abertura enquanto o início carrega",
+      "TV: a imagem da app já mostra o nome NovaTube"
+    ],
+    "changelog_es": [
+      "Nueva animación de apertura mientras se carga el inicio",
+      "TV: la imagen de la app ya muestra el nombre NovaTube"
+    ]
+  },
   "1.0.9": {
     "versionCode": 2502,
     "changelog": [
