@@ -1,54 +1,100 @@
 {
   "tv": {
-    "versionCode": 60,
-    "versionName": "1.0.10.41",
+    "versionCode": 61,
+    "versionName": "1.0.10.42",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Nouvelle barre du haut avec curseur animé"
+      "Pages qui glissent, vidéo et source avec la flèche droite, logos blancs lisibles"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouvelle barre du haut : profil à gauche, heure et paramètres à droite",
-          "Le curseur glisse d'un onglet à l'autre et la page s'ouvre toute seule",
-          "Le nom de chaque bouton s'affiche quand on passe dessus"
+          "Onglets : la page change aussitôt, en glissant dans le sens où l'on va",
+          "Un seul curseur : sur le profil ou les paramètres, plus aucun onglet n'est marqué",
+          "Flèche droite : la petite vidéo (OK pour le plein écran), puis le descriptif en dessous pour changer de source",
+          "Nouvelle fenêtre pour choisir la source",
+          "Ombre légère autour des logos : les logos blancs ressortent"
         ],
-        "fixes": [
-          "La recherche garde bien le curseur"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "New top bar: profile on the left, clock and settings on the right",
-          "The cursor slides between tabs and the page opens by itself",
-          "Each button shows its name when highlighted"
+          "Tabs: the page changes at once, sliding the way you go",
+          "A single cursor: no tab stays marked while on the profile or settings",
+          "Right arrow: the small video (OK for full screen), then the info below to change source",
+          "New window to choose the source",
+          "Light shadow around logos so white ones stand out"
         ],
-        "fixes": [
-          "Search keeps the cursor"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Nova barra superior: perfil à esquerda, hora e definições à direita",
-          "O cursor desliza entre separadores e a página abre sozinha",
-          "O nome de cada botão aparece ao passar por cima"
+          "Separadores: a página muda logo, a deslizar no sentido em que se vai",
+          "Um só cursor: nenhum separador fica marcado no perfil ou nas definições",
+          "Seta direita: o pequeno vídeo (OK para ecrã inteiro), depois a descrição em baixo para mudar de fonte",
+          "Nova janela para escolher a fonte",
+          "Sombra leve à volta dos logótipos: os brancos destacam-se"
         ],
-        "fixes": [
-          "A pesquisa mantém o cursor"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Nueva barra superior: perfil a la izquierda, hora y ajustes a la derecha",
-          "El cursor se desliza entre pestañas y la página se abre sola",
-          "El nombre de cada botón aparece al pasar por encima"
+          "Pestañas: la página cambia al instante, deslizándose hacia donde vas",
+          "Un solo cursor: ninguna pestaña queda marcada en el perfil o los ajustes",
+          "Flecha derecha: el vídeo pequeño (OK para pantalla completa), luego la descripción de abajo para cambiar de fuente",
+          "Nueva ventana para elegir la fuente",
+          "Sombra ligera alrededor de los logos: los blancos destacan"
         ],
-        "fixes": [
-          "La búsqueda mantiene el cursor"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 61,
+        "versionName": "1.0.10.42",
+        "changes": {
+          "fr": {
+            "new": [
+              "Onglets : la page change aussitôt, en glissant dans le sens où l'on va",
+              "Un seul curseur : sur le profil ou les paramètres, plus aucun onglet n'est marqué",
+              "Flèche droite : la petite vidéo (OK pour le plein écran), puis le descriptif en dessous pour changer de source",
+              "Nouvelle fenêtre pour choisir la source",
+              "Ombre légère autour des logos : les logos blancs ressortent"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Tabs: the page changes at once, sliding the way you go",
+              "A single cursor: no tab stays marked while on the profile or settings",
+              "Right arrow: the small video (OK for full screen), then the info below to change source",
+              "New window to choose the source",
+              "Light shadow around logos so white ones stand out"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Separadores: a página muda logo, a deslizar no sentido em que se vai",
+              "Um só cursor: nenhum separador fica marcado no perfil ou nas definições",
+              "Seta direita: o pequeno vídeo (OK para ecrã inteiro), depois a descrição em baixo para mudar de fonte",
+              "Nova janela para escolher a fonte",
+              "Sombra leve à volta dos logótipos: os brancos destacam-se"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Pestañas: la página cambia al instante, deslizándose hacia donde vas",
+              "Un solo cursor: ninguna pestaña queda marcada en el perfil o los ajustes",
+              "Flecha derecha: el vídeo pequeño (OK para pantalla completa), luego la descripción de abajo para cambiar de fuente",
+              "Nueva ventana para elegir la fuente",
+              "Sombra ligera alrededor de los logos: los blancos destacan"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 60,
         "versionName": "1.0.10.41",
@@ -1896,63 +1942,77 @@
     ]
   },
   "films": {
-    "versionCode": 50,
-    "versionName": "1.0.10.28",
+    "versionCode": 51,
+    "versionName": "1.0.10.29",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Nouvelle barre du haut avec curseur animé"
+      "Changement d'onglet immédiat, avec une animation"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouvelle barre du haut : profil à gauche, heure et paramètres à droite",
-          "Le curseur glisse d'un onglet à l'autre et la page s'ouvre toute seule",
-          "Le nom de chaque bouton s'affiche quand on passe dessus",
-          "« Catégories » est une page comme les autres sur télé"
+          "Onglets : la page change aussitôt, en glissant dans le sens où l'on va",
+          "Un seul curseur : sur le profil ou les paramètres, plus aucun onglet n'est marqué"
         ],
-        "fixes": [
-          "La recherche garde bien le curseur",
-          "Lecture plus stable sur Mi Box"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "New top bar: profile on the left, clock and settings on the right",
-          "The cursor slides between tabs and the page opens by itself",
-          "Each button shows its name when highlighted",
-          "Categories is now a regular page on TV"
+          "Tabs: the page changes at once, sliding the way you go",
+          "A single cursor: no tab stays marked while on the profile or settings"
         ],
-        "fixes": [
-          "Search keeps the cursor",
-          "More stable playback on Mi Box"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Nova barra superior: perfil à esquerda, hora e definições à direita",
-          "O cursor desliza entre separadores e a página abre sozinha",
-          "O nome de cada botão aparece ao passar por cima",
-          "Categorias é agora uma página normal na TV"
+          "Separadores: a página muda logo, a deslizar no sentido em que se vai",
+          "Um só cursor: nenhum separador fica marcado no perfil ou nas definições"
         ],
-        "fixes": [
-          "A pesquisa mantém o cursor",
-          "Reprodução mais estável na Mi Box"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Nueva barra superior: perfil a la izquierda, hora y ajustes a la derecha",
-          "El cursor se desliza entre pestañas y la página se abre sola",
-          "El nombre de cada botón aparece al pasar por encima",
-          "Categorías es ahora una página normal en la TV"
+          "Pestañas: la página cambia al instante, deslizándose hacia donde vas",
+          "Un solo cursor: ninguna pestaña queda marcada en el perfil o los ajustes"
         ],
-        "fixes": [
-          "La búsqueda mantiene el cursor",
-          "Reproducción más estable en Mi Box"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 51,
+        "versionName": "1.0.10.29",
+        "changes": {
+          "fr": {
+            "new": [
+              "Onglets : la page change aussitôt, en glissant dans le sens où l'on va",
+              "Un seul curseur : sur le profil ou les paramètres, plus aucun onglet n'est marqué"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Tabs: the page changes at once, sliding the way you go",
+              "A single cursor: no tab stays marked while on the profile or settings"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Separadores: a página muda logo, a deslizar no sentido em que se vai",
+              "Um só cursor: nenhum separador fica marcado no perfil ou nas definições"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Pestañas: la página cambia al instante, deslizándose hacia donde vas",
+              "Un solo cursor: ninguna pestaña queda marcada en el perfil o los ajustes"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 50,
         "versionName": "1.0.10.28",
