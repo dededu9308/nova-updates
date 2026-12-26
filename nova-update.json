@@ -1,50 +1,68 @@
 {
   "tv": {
-    "versionCode": 62,
-    "versionName": "1.0.10.43",
+    "versionCode": 63,
+    "versionName": "1.0.10.44",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Onglets beaucoup plus fluides, 24 nouveaux avatars, ombre des logos plus douce"
+      "Écrans plus épurés, sans les explications des touches"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Changement d'onglet beaucoup plus fluide : les pages restent prêtes en mémoire",
-          "24 nouveaux avatars : foot, sport, musique, jeux…",
-          "Ombre des logos plus large et plus douce",
-          "Retour dans « Chaînes » à l'endroit où l'on était"
+          "Écrans plus épurés : explications des touches retirées"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Much smoother tab changes: pages stay ready in memory",
-          "24 new avatars: football, sport, music, games…",
-          "Wider, softer shadow around logos",
-          "Back to Channels where you left off"
+          "Cleaner screens: button hints removed"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Mudança de separador muito mais fluida: as páginas ficam prontas em memória",
-          "24 novos avatares: futebol, desporto, música, jogos…",
-          "Sombra dos logótipos mais larga e suave",
-          "Volta a Canais onde se estava"
+          "Ecrãs mais limpos: explicações das teclas removidas"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Cambio de pestaña mucho más fluido: las páginas quedan listas en memoria",
-          "24 avatares nuevos: fútbol, deporte, música, juegos…",
-          "Sombra de los logos más amplia y suave",
-          "Vuelta a Canales donde estabas"
+          "Pantallas más limpias: sin explicaciones de teclas"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 63,
+        "versionName": "1.0.10.44",
+        "changes": {
+          "fr": {
+            "new": [
+              "Écrans plus épurés : explications des touches retirées"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Cleaner screens: button hints removed"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Ecrãs mais limpos: explicações das teclas removidas"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Pantallas más limpias: sin explicaciones de teclas"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 62,
         "versionName": "1.0.10.43",
@@ -1980,43 +1998,69 @@
     ]
   },
   "films": {
-    "versionCode": 52,
-    "versionName": "1.0.10.30",
+    "versionCode": 53,
+    "versionName": "1.0.10.31",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Onglets beaucoup plus fluides, 24 nouveaux avatars"
+      "Écrans plus épurés, sans les explications des touches"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Changement d'onglet beaucoup plus fluide : les pages restent prêtes en mémoire",
-          "24 nouveaux avatars : foot, sport, musique, jeux…"
+          "Écrans plus épurés : explications des touches retirées"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Much smoother tab changes: pages stay ready in memory",
-          "24 new avatars: football, sport, music, games…"
+          "Cleaner screens: button hints removed"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Mudança de separador muito mais fluida: as páginas ficam prontas em memória",
-          "24 novos avatares: futebol, desporto, música, jogos…"
+          "Ecrãs mais limpos: explicações das teclas removidas"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Cambio de pestaña mucho más fluido: las páginas quedan listas en memoria",
-          "24 avatares nuevos: fútbol, deporte, música, juegos…"
+          "Pantallas más limpias: sin explicaciones de teclas"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 53,
+        "versionName": "1.0.10.31",
+        "changes": {
+          "fr": {
+            "new": [
+              "Écrans plus épurés : explications des touches retirées"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Cleaner screens: button hints removed"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Ecrãs mais limpos: explicações das teclas removidas"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Pantallas más limpias: sin explicaciones de teclas"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 52,
         "versionName": "1.0.10.30",
