@@ -1172,39 +1172,86 @@
     ]
   },
   "films": {
-    "versionCode": 38,
-    "versionName": "1.0.10.16",
+    "versionCode": 39,
+    "versionName": "1.0.10.17",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul"
+      "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul",
+      "Télé : la ligne sous le titre des films n'est plus coupée"
     ],
     "changes": {
       "fr": {
         "new": [
           "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul"
         ],
-        "fixes": []
+        "fixes": [
+          "Télé : la ligne sous le titre des films n'est plus coupée"
+        ]
       },
       "en": {
         "new": [
           "Phone: slightly larger preview while seeking"
         ],
-        "fixes": []
+        "fixes": [
+          "TV: the line under movie titles is no longer cut off"
+        ]
       },
       "pt": {
         "new": [
           "Telemóvel: pré-visualização um pouco maior ao avançar ou recuar"
         ],
-        "fixes": []
+        "fixes": [
+          "TV: a linha por baixo do título dos filmes já não aparece cortada"
+        ]
       },
       "es": {
         "new": [
           "Teléfono: vista previa un poco más grande al avanzar o retroceder"
         ],
-        "fixes": []
+        "fixes": [
+          "TV: la línea bajo el título de las películas ya no se corta"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 39,
+        "versionName": "1.0.10.17",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul"
+            ],
+            "fixes": [
+              "Télé : la ligne sous le titre des films n'est plus coupée"
+            ]
+          },
+          "en": {
+            "new": [
+              "Phone: slightly larger preview while seeking"
+            ],
+            "fixes": [
+              "TV: the line under movie titles is no longer cut off"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: pré-visualização um pouco maior ao avançar ou recuar"
+            ],
+            "fixes": [
+              "TV: a linha por baixo do título dos filmes já não aparece cortada"
+            ]
+          },
+          "es": {
+            "new": [
+              "Teléfono: vista previa un poco más grande al avanzar o retroceder"
+            ],
+            "fixes": [
+              "TV: la línea bajo el título de las películas ya no se corta"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 38,
         "versionName": "1.0.10.16",
