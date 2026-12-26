@@ -1,42 +1,84 @@
 {
   "tv": {
-    "versionCode": 57,
-    "versionName": "1.0.10.38",
+    "versionCode": 59,
+    "versionName": "1.0.10.40",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Plus de fermeture pendant un match, beaucoup moins de mémoire utilisée"
+      "Plantages corrigés sur Mi Box, page Match beaucoup plus légère"
     ],
     "changes": {
       "fr": {
         "new": [],
         "fixes": [
-          "L'app ne se ferme plus pendant un match : elle utilise beaucoup moins de mémoire",
-          "Correction d'une fermeture possible à l'ouverture"
+          "Plus de fermeture en appuyant sur OK juste après l'ouverture",
+          "Le passage au plein écran ne fait plus planter certaines box (Mi Box)",
+          "La page Match utilise beaucoup moins de mémoire"
         ]
       },
       "en": {
         "new": [],
         "fixes": [
-          "The app no longer closes during a match: it uses far less memory",
-          "Fixed a possible crash when opening the app"
+          "No more crash when pressing OK right after opening",
+          "Going full screen no longer crashes some boxes (Mi Box)",
+          "The Match page uses far less memory"
         ]
       },
       "pt": {
         "new": [],
         "fixes": [
-          "A app já não se fecha durante um jogo: usa muito menos memória",
-          "Corrigido um possível fecho ao abrir a app"
+          "Já não se fecha ao carregar em OK logo após abrir",
+          "Passar a ecrã inteiro já não bloqueia algumas boxes (Mi Box)",
+          "A página Jogos usa muito menos memória"
         ]
       },
       "es": {
         "new": [],
         "fixes": [
-          "La app ya no se cierra durante un partido: usa mucha menos memoria",
-          "Corregido un posible cierre al abrir la app"
+          "Ya no se cierra al pulsar OK justo después de abrir",
+          "Pasar a pantalla completa ya no bloquea algunas box (Mi Box)",
+          "La página Partidos usa mucha menos memoria"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 59,
+        "versionName": "1.0.10.40",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Plus de fermeture en appuyant sur OK juste après l'ouverture",
+              "Le passage au plein écran ne fait plus planter certaines box (Mi Box)",
+              "La page Match utilise beaucoup moins de mémoire"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "No more crash when pressing OK right after opening",
+              "Going full screen no longer crashes some boxes (Mi Box)",
+              "The Match page uses far less memory"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Já não se fecha ao carregar em OK logo após abrir",
+              "Passar a ecrã inteiro já não bloqueia algumas boxes (Mi Box)",
+              "A página Jogos usa muito menos memória"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Ya no se cierra al pulsar OK justo después de abrir",
+              "Pasar a pantalla completa ya no bloquea algunas box (Mi Box)",
+              "La página Partidos usa mucha menos memoria"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 57,
         "versionName": "1.0.10.38",
