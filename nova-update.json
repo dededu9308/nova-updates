@@ -1684,39 +1684,109 @@
     ]
   },
   "films": {
-    "versionCode": 45,
-    "versionName": "1.0.10.23",
+    "versionCode": 46,
+    "versionName": "1.0.10.24",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "La touche Retour ferme bien la page Audio et sous-titres"
+      "Un seul film, toutes ses versions : qualité et langue au choix dans le lecteur"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Chaque film n'apparaît qu'une fois : SD, HD, Full HD, 4K et autres langues sont réunies",
+          "La meilleure qualité se lance toute seule ; les autres se choisissent dans le lecteur, avec l'audio et les sous-titres",
+          "Si une version ne marche pas, le lecteur passe à la suivante",
+          "Paramètres : dans le menu qui s'ouvre en cliquant sur le profil"
+        ],
         "fixes": [
-          "Android TV : la touche Retour ferme bien la page « Audio et sous-titres » du lecteur"
+          "Les rayons pour adultes ne sont plus affichés"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "Each movie appears only once: SD, HD, Full HD, 4K and other languages are grouped",
+          "The best quality plays by default; pick another one in the player, next to audio and subtitles",
+          "If a version fails, the player moves to the next one",
+          "Settings: in the menu that opens from the profile"
+        ],
         "fixes": [
-          "Android TV: the Back button now closes the player's “Audio and subtitles” page"
+          "Adult categories are no longer shown"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Cada filme aparece só uma vez: SD, HD, Full HD, 4K e outras línguas ficam juntos",
+          "A melhor qualidade arranca sozinha; as outras escolhem-se no leitor, com o áudio e as legendas",
+          "Se uma versão falhar, o leitor passa à seguinte",
+          "Definições: no menu que abre ao clicar no perfil"
+        ],
         "fixes": [
-          "Android TV: o botão Voltar já fecha a página « Áudio e legendas » do leitor"
+          "As categorias para adultos já não aparecem"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Cada película aparece una sola vez: SD, HD, Full HD, 4K y otros idiomas están juntos",
+          "La mejor calidad se reproduce sola; las demás se eligen en el reproductor, con el audio y los subtítulos",
+          "Si una versión falla, el reproductor pasa a la siguiente",
+          "Ajustes: en el menú que se abre al pulsar el perfil"
+        ],
         "fixes": [
-          "Android TV: el botón Atrás ya cierra la página « Audio y subtítulos » del reproductor"
+          "Las categorías para adultos ya no se muestran"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 46,
+        "versionName": "1.0.10.24",
+        "changes": {
+          "fr": {
+            "new": [
+              "Chaque film n'apparaît qu'une fois : SD, HD, Full HD, 4K et autres langues sont réunies",
+              "La meilleure qualité se lance toute seule ; les autres se choisissent dans le lecteur, avec l'audio et les sous-titres",
+              "Si une version ne marche pas, le lecteur passe à la suivante",
+              "Paramètres : dans le menu qui s'ouvre en cliquant sur le profil"
+            ],
+            "fixes": [
+              "Les rayons pour adultes ne sont plus affichés"
+            ]
+          },
+          "en": {
+            "new": [
+              "Each movie appears only once: SD, HD, Full HD, 4K and other languages are grouped",
+              "The best quality plays by default; pick another one in the player, next to audio and subtitles",
+              "If a version fails, the player moves to the next one",
+              "Settings: in the menu that opens from the profile"
+            ],
+            "fixes": [
+              "Adult categories are no longer shown"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Cada filme aparece só uma vez: SD, HD, Full HD, 4K e outras línguas ficam juntos",
+              "A melhor qualidade arranca sozinha; as outras escolhem-se no leitor, com o áudio e as legendas",
+              "Se uma versão falhar, o leitor passa à seguinte",
+              "Definições: no menu que abre ao clicar no perfil"
+            ],
+            "fixes": [
+              "As categorias para adultos já não aparecem"
+            ]
+          },
+          "es": {
+            "new": [
+              "Cada película aparece una sola vez: SD, HD, Full HD, 4K y otros idiomas están juntos",
+              "La mejor calidad se reproduce sola; las demás se eligen en el reproductor, con el audio y los subtítulos",
+              "Si una versión falla, el reproductor pasa a la siguiente",
+              "Ajustes: en el menú que se abre al pulsar el perfil"
+            ],
+            "fixes": [
+              "Las categorías para adultos ya no se muestran"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 45,
         "versionName": "1.0.10.23",
