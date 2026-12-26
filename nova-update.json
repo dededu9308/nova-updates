@@ -1172,49 +1172,69 @@
     ]
   },
   "films": {
-    "versionCode": 40,
-    "versionName": "1.0.10.18",
+    "versionCode": 41,
+    "versionName": "1.0.10.19",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Télé : le nom de la catégorie suivante se voit en entier en bas de l'accueil",
-      "Télé : la fiche d'un film remonte tout en haut sur les boutons et descend tout en bas sur « Ça va vous plaire »",
-      "Télé : bouton Bande-annonce lisible"
+      "Téléphone et tablette : le bouton Catégories est maintenant à côté du titre, dans Films et dans Séries"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "Télé : le nom de la catégorie suivante se voit en entier en bas de l'accueil",
-          "Télé : la fiche d'un film remonte tout en haut sur les boutons et descend tout en bas sur « Ça va vous plaire »",
-          "Télé : bouton Bande-annonce lisible"
-        ]
+        "new": [
+          "Téléphone et tablette : le bouton Catégories est maintenant à côté du titre, dans Films et dans Séries"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "TV: the next category name is fully visible at the bottom of the home screen",
-          "TV: a movie's page scrolls fully up on the buttons and fully down on the recommendations",
-          "TV: readable Trailer button"
-        ]
+        "new": [
+          "Phone and tablet: the Categories button is now next to the title, in Movies and in Series"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "TV: o nome da categoria seguinte vê-se por inteiro no fundo do início",
-          "TV: a ficha do filme sobe até ao topo nos botões e desce até ao fim nas recomendações",
-          "TV: botão do trailer legível"
-        ]
+        "new": [
+          "Telemóvel e tablet: o botão Categorias está agora ao lado do título, em Filmes e em Séries"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "TV: el nombre de la categoría siguiente se ve entero en la parte inferior del inicio",
-          "TV: la ficha de la película sube del todo en los botones y baja del todo en las recomendaciones",
-          "TV: botón del tráiler legible"
-        ]
+        "new": [
+          "Móvil y tableta: el botón Categorías está ahora junto al título, en Películas y en Series"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 41,
+        "versionName": "1.0.10.19",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone et tablette : le bouton Catégories est maintenant à côté du titre, dans Films et dans Séries"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone and tablet: the Categories button is now next to the title, in Movies and in Series"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel e tablet: o botão Categorias está agora ao lado do título, em Filmes e em Séries"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil y tableta: el botón Categorías está ahora junto al título, en Películas y en Series"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 40,
         "versionName": "1.0.10.18",
