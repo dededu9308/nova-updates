@@ -1172,48 +1172,87 @@
     ]
   },
   "films": {
-    "versionCode": 39,
-    "versionName": "1.0.10.17",
+    "versionCode": 40,
+    "versionName": "1.0.10.18",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul",
-      "Télé : la ligne sous le titre des films n'est plus coupée"
+      "Télé : le nom de la catégorie suivante se voit en entier en bas de l'accueil",
+      "Télé : la fiche d'un film remonte tout en haut sur les boutons et descend tout en bas sur « Ça va vous plaire »",
+      "Télé : bouton Bande-annonce lisible"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul"
-        ],
+        "new": [],
         "fixes": [
-          "Télé : la ligne sous le titre des films n'est plus coupée"
+          "Télé : le nom de la catégorie suivante se voit en entier en bas de l'accueil",
+          "Télé : la fiche d'un film remonte tout en haut sur les boutons et descend tout en bas sur « Ça va vous plaire »",
+          "Télé : bouton Bande-annonce lisible"
         ]
       },
       "en": {
-        "new": [
-          "Phone: slightly larger preview while seeking"
-        ],
+        "new": [],
         "fixes": [
-          "TV: the line under movie titles is no longer cut off"
+          "TV: the next category name is fully visible at the bottom of the home screen",
+          "TV: a movie's page scrolls fully up on the buttons and fully down on the recommendations",
+          "TV: readable Trailer button"
         ]
       },
       "pt": {
-        "new": [
-          "Telemóvel: pré-visualização um pouco maior ao avançar ou recuar"
-        ],
+        "new": [],
         "fixes": [
-          "TV: a linha por baixo do título dos filmes já não aparece cortada"
+          "TV: o nome da categoria seguinte vê-se por inteiro no fundo do início",
+          "TV: a ficha do filme sobe até ao topo nos botões e desce até ao fim nas recomendações",
+          "TV: botão do trailer legível"
         ]
       },
       "es": {
-        "new": [
-          "Teléfono: vista previa un poco más grande al avanzar o retroceder"
-        ],
+        "new": [],
         "fixes": [
-          "TV: la línea bajo el título de las películas ya no se corta"
+          "TV: el nombre de la categoría siguiente se ve entero en la parte inferior del inicio",
+          "TV: la ficha de la película sube del todo en los botones y baja del todo en las recomendaciones",
+          "TV: botón del tráiler legible"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 40,
+        "versionName": "1.0.10.18",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Télé : le nom de la catégorie suivante se voit en entier en bas de l'accueil",
+              "Télé : la fiche d'un film remonte tout en haut sur les boutons et descend tout en bas sur « Ça va vous plaire »",
+              "Télé : bouton Bande-annonce lisible"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "TV: the next category name is fully visible at the bottom of the home screen",
+              "TV: a movie's page scrolls fully up on the buttons and fully down on the recommendations",
+              "TV: readable Trailer button"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "TV: o nome da categoria seguinte vê-se por inteiro no fundo do início",
+              "TV: a ficha do filme sobe até ao topo nos botões e desce até ao fim nas recomendações",
+              "TV: botão do trailer legível"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "TV: el nombre de la categoría siguiente se ve entero en la parte inferior del inicio",
+              "TV: la ficha de la película sube del todo en los botones y baja del todo en las recomendaciones",
+              "TV: botón del tráiler legible"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 39,
         "versionName": "1.0.10.17",
