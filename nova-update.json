@@ -1842,59 +1842,109 @@
     ]
   },
   "films": {
-    "versionCode": 48,
-    "versionName": "1.0.10.26",
+    "versionCode": 49,
+    "versionName": "1.0.10.27",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Le catalogue reste en mémoire : plus de rechargement à chaque ouverture"
+      "Nouvelle barre du haut avec curseur animé"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Le catalogue est gardé sur l'appareil : l'app s'ouvre directement dessus",
-          "Paramètres : actualisation automatique toutes les 24 heures, 3 jours, semaine, ou seulement à la main",
-          "Pendant une actualisation, l'ancien catalogue reste affiché"
+          "Nouvelle barre du haut : profil à gauche, heure et paramètres à droite",
+          "Le curseur glisse d'un onglet à l'autre et la page s'ouvre toute seule",
+          "Le nom de chaque bouton s'affiche quand on passe dessus",
+          "« Catégories » est une page comme les autres sur télé"
         ],
         "fixes": [
-          "Tri des films moins gourmand en mémoire",
-          "Une panne du fournisseur ne vide plus le catalogue"
+          "La recherche garde bien le curseur"
         ]
       },
       "en": {
         "new": [
-          "The catalogue is kept on the device: the app opens straight away",
-          "Settings: automatic refresh every 24 hours, 3 days, week, or manual only",
-          "The previous catalogue stays on screen while refreshing"
+          "New top bar: profile on the left, clock and settings on the right",
+          "The cursor slides between tabs and the page opens by itself",
+          "Each button shows its name when highlighted",
+          "Categories is now a regular page on TV"
         ],
         "fixes": [
-          "Sorting uses less memory",
-          "A provider outage no longer empties the catalogue"
+          "Search keeps the cursor"
         ]
       },
       "pt": {
         "new": [
-          "O catálogo fica guardado no aparelho: a app abre logo",
-          "Definições: atualização automática a cada 24 horas, 3 dias, semana, ou só manual",
-          "O catálogo anterior continua visível durante a atualização"
+          "Nova barra superior: perfil à esquerda, hora e definições à direita",
+          "O cursor desliza entre separadores e a página abre sozinha",
+          "O nome de cada botão aparece ao passar por cima",
+          "Categorias é agora uma página normal na TV"
         ],
         "fixes": [
-          "Ordenação com menos memória",
-          "Uma falha do fornecedor já não esvazia o catálogo"
+          "A pesquisa mantém o cursor"
         ]
       },
       "es": {
         "new": [
-          "El catálogo se guarda en el dispositivo: la app se abre al momento",
-          "Ajustes: actualización automática cada 24 horas, 3 días, semana, o solo manual",
-          "El catálogo anterior sigue visible durante la actualización"
+          "Nueva barra superior: perfil a la izquierda, hora y ajustes a la derecha",
+          "El cursor se desliza entre pestañas y la página se abre sola",
+          "El nombre de cada botón aparece al pasar por encima",
+          "Categorías es ahora una página normal en la TV"
         ],
         "fixes": [
-          "Orden con menos memoria",
-          "Una avería del proveedor ya no vacía el catálogo"
+          "La búsqueda mantiene el cursor"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 49,
+        "versionName": "1.0.10.27",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelle barre du haut : profil à gauche, heure et paramètres à droite",
+              "Le curseur glisse d'un onglet à l'autre et la page s'ouvre toute seule",
+              "Le nom de chaque bouton s'affiche quand on passe dessus",
+              "« Catégories » est une page comme les autres sur télé"
+            ],
+            "fixes": [
+              "La recherche garde bien le curseur"
+            ]
+          },
+          "en": {
+            "new": [
+              "New top bar: profile on the left, clock and settings on the right",
+              "The cursor slides between tabs and the page opens by itself",
+              "Each button shows its name when highlighted",
+              "Categories is now a regular page on TV"
+            ],
+            "fixes": [
+              "Search keeps the cursor"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Nova barra superior: perfil à esquerda, hora e definições à direita",
+              "O cursor desliza entre separadores e a página abre sozinha",
+              "O nome de cada botão aparece ao passar por cima",
+              "Categorias é agora uma página normal na TV"
+            ],
+            "fixes": [
+              "A pesquisa mantém o cursor"
+            ]
+          },
+          "es": {
+            "new": [
+              "Nueva barra superior: perfil a la izquierda, hora y ajustes a la derecha",
+              "El cursor se desliza entre pestañas y la página se abre sola",
+              "El nombre de cada botón aparece al pasar por encima",
+              "Categorías es ahora una página normal en la TV"
+            ],
+            "fixes": [
+              "La búsqueda mantiene el cursor"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 48,
         "versionName": "1.0.10.26",
