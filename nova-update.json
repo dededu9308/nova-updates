@@ -1,54 +1,92 @@
 {
   "tv": {
-    "versionCode": 61,
-    "versionName": "1.0.10.42",
+    "versionCode": 62,
+    "versionName": "1.0.10.43",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Pages qui glissent, vidéo et source avec la flèche droite, logos blancs lisibles"
+      "Onglets beaucoup plus fluides, 24 nouveaux avatars, ombre des logos plus douce"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Onglets : la page change aussitôt, en glissant dans le sens où l'on va",
-          "Un seul curseur : sur le profil ou les paramètres, plus aucun onglet n'est marqué",
-          "Flèche droite : la petite vidéo (OK pour le plein écran), puis le descriptif en dessous pour changer de source",
-          "Nouvelle fenêtre pour choisir la source",
-          "Ombre légère autour des logos : les logos blancs ressortent"
+          "Changement d'onglet beaucoup plus fluide : les pages restent prêtes en mémoire",
+          "24 nouveaux avatars : foot, sport, musique, jeux…",
+          "Ombre des logos plus large et plus douce",
+          "Retour dans « Chaînes » à l'endroit où l'on était"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Tabs: the page changes at once, sliding the way you go",
-          "A single cursor: no tab stays marked while on the profile or settings",
-          "Right arrow: the small video (OK for full screen), then the info below to change source",
-          "New window to choose the source",
-          "Light shadow around logos so white ones stand out"
+          "Much smoother tab changes: pages stay ready in memory",
+          "24 new avatars: football, sport, music, games…",
+          "Wider, softer shadow around logos",
+          "Back to Channels where you left off"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Separadores: a página muda logo, a deslizar no sentido em que se vai",
-          "Um só cursor: nenhum separador fica marcado no perfil ou nas definições",
-          "Seta direita: o pequeno vídeo (OK para ecrã inteiro), depois a descrição em baixo para mudar de fonte",
-          "Nova janela para escolher a fonte",
-          "Sombra leve à volta dos logótipos: os brancos destacam-se"
+          "Mudança de separador muito mais fluida: as páginas ficam prontas em memória",
+          "24 novos avatares: futebol, desporto, música, jogos…",
+          "Sombra dos logótipos mais larga e suave",
+          "Volta a Canais onde se estava"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Pestañas: la página cambia al instante, deslizándose hacia donde vas",
-          "Un solo cursor: ninguna pestaña queda marcada en el perfil o los ajustes",
-          "Flecha derecha: el vídeo pequeño (OK para pantalla completa), luego la descripción de abajo para cambiar de fuente",
-          "Nueva ventana para elegir la fuente",
-          "Sombra ligera alrededor de los logos: los blancos destacan"
+          "Cambio de pestaña mucho más fluido: las páginas quedan listas en memoria",
+          "24 avatares nuevos: fútbol, deporte, música, juegos…",
+          "Sombra de los logos más amplia y suave",
+          "Vuelta a Canales donde estabas"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 62,
+        "versionName": "1.0.10.43",
+        "changes": {
+          "fr": {
+            "new": [
+              "Changement d'onglet beaucoup plus fluide : les pages restent prêtes en mémoire",
+              "24 nouveaux avatars : foot, sport, musique, jeux…",
+              "Ombre des logos plus large et plus douce",
+              "Retour dans « Chaînes » à l'endroit où l'on était"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Much smoother tab changes: pages stay ready in memory",
+              "24 new avatars: football, sport, music, games…",
+              "Wider, softer shadow around logos",
+              "Back to Channels where you left off"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Mudança de separador muito mais fluida: as páginas ficam prontas em memória",
+              "24 novos avatares: futebol, desporto, música, jogos…",
+              "Sombra dos logótipos mais larga e suave",
+              "Volta a Canais onde se estava"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Cambio de pestaña mucho más fluido: las páginas quedan listas en memoria",
+              "24 avatares nuevos: fútbol, deporte, música, juegos…",
+              "Sombra de los logos más amplia y suave",
+              "Vuelta a Canales donde estabas"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 61,
         "versionName": "1.0.10.42",
@@ -1942,43 +1980,77 @@
     ]
   },
   "films": {
-    "versionCode": 51,
-    "versionName": "1.0.10.29",
+    "versionCode": 52,
+    "versionName": "1.0.10.30",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Changement d'onglet immédiat, avec une animation"
+      "Onglets beaucoup plus fluides, 24 nouveaux avatars"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Onglets : la page change aussitôt, en glissant dans le sens où l'on va",
-          "Un seul curseur : sur le profil ou les paramètres, plus aucun onglet n'est marqué"
+          "Changement d'onglet beaucoup plus fluide : les pages restent prêtes en mémoire",
+          "24 nouveaux avatars : foot, sport, musique, jeux…"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Tabs: the page changes at once, sliding the way you go",
-          "A single cursor: no tab stays marked while on the profile or settings"
+          "Much smoother tab changes: pages stay ready in memory",
+          "24 new avatars: football, sport, music, games…"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Separadores: a página muda logo, a deslizar no sentido em que se vai",
-          "Um só cursor: nenhum separador fica marcado no perfil ou nas definições"
+          "Mudança de separador muito mais fluida: as páginas ficam prontas em memória",
+          "24 novos avatares: futebol, desporto, música, jogos…"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Pestañas: la página cambia al instante, deslizándose hacia donde vas",
-          "Un solo cursor: ninguna pestaña queda marcada en el perfil o los ajustes"
+          "Cambio de pestaña mucho más fluido: las páginas quedan listas en memoria",
+          "24 avatares nuevos: fútbol, deporte, música, juegos…"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 52,
+        "versionName": "1.0.10.30",
+        "changes": {
+          "fr": {
+            "new": [
+              "Changement d'onglet beaucoup plus fluide : les pages restent prêtes en mémoire",
+              "24 nouveaux avatars : foot, sport, musique, jeux…"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Much smoother tab changes: pages stay ready in memory",
+              "24 new avatars: football, sport, music, games…"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Mudança de separador muito mais fluida: as páginas ficam prontas em memória",
+              "24 novos avatares: futebol, desporto, música, jogos…"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Cambio de pestaña mucho más fluido: las páginas quedan listas en memoria",
+              "24 avatares nuevos: fútbol, deporte, música, juegos…"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 51,
         "versionName": "1.0.10.29",
