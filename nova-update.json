@@ -1,58 +1,92 @@
 {
   "tv": {
-    "versionCode": 48,
-    "versionName": "1.0.10.29",
+    "versionCode": 49,
+    "versionName": "1.0.10.30",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Onglets Favoris, Chaînes, Match, Catégories ; interface simplifiée ; logos gardés en mémoire"
+      "Profils avec leurs propres codes, Full HD par défaut, toutes les catégories"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouveaux onglets : Favoris, Chaînes, Match, Catégories",
-          "Paramètres : « Interface simplifiée », avec seulement la liste des chaînes",
-          "Android TV : le choix de la source s'ouvre à gauche, à la place de la liste"
+          "Profils : chacun a ses codes et ses favoris, avec un profil par défaut",
+          "Onglets dans l'ordre Chaînes, Match, Favoris, Catégories",
+          "Qualité : Full HD puis HD par défaut, la 4K se choisit dans les sources",
+          "Toutes les catégories du pays : cinéma, enfants, documentaires…"
         ],
-        "fixes": [
-          "Match : les logos des équipes restent en mémoire et s'affichent tout de suite",
-          "Android TV : sous la vidéo, la chaîne et le programme en cours de lecture"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "New tabs: Favorites, Channels, Match, Categories",
-          "Settings: \"Simplified interface\", with only the channel list",
-          "Android TV: the source choice opens on the left, in place of the list"
+          "Profiles: each one has its own codes and favorites, with a default profile",
+          "Tabs in order: Channels, Match, Favorites, Categories",
+          "Quality: Full HD then HD by default, 4K is picked in the sources",
+          "All the categories of the country: movies, kids, documentaries…"
         ],
-        "fixes": [
-          "Match: team logos are kept and show right away",
-          "Android TV: below the video, the channel and program now playing"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Novos separadores: Favoritos, Canais, Match, Categorias",
-          "Definições: «Interface simplificada», só com a lista de canais",
-          "Android TV: a escolha da fonte abre à esquerda, no lugar da lista"
+          "Perfis: cada um com os seus códigos e favoritos, e um perfil predefinido",
+          "Separadores por ordem: Canais, Match, Favoritos, Categorias",
+          "Qualidade: Full HD e depois HD por defeito, o 4K escolhe-se nas fontes",
+          "Todas as categorias do país: cinema, crianças, documentários…"
         ],
-        "fixes": [
-          "Match: os logótipos das equipas ficam guardados e aparecem logo",
-          "Android TV: por baixo do vídeo, o canal e o programa em reprodução"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Nuevas pestañas: Favoritos, Canales, Match, Categorías",
-          "Ajustes: «Interfaz simplificada», solo con la lista de canales",
-          "Android TV: la elección de la fuente se abre a la izquierda, en lugar de la lista"
+          "Perfiles: cada uno con sus códigos y favoritos, y un perfil predeterminado",
+          "Pestañas en orden: Canales, Match, Favoritos, Categorías",
+          "Calidad: Full HD y luego HD por defecto, el 4K se elige en las fuentes",
+          "Todas las categorías del país: cine, niños, documentales…"
         ],
-        "fixes": [
-          "Match: los logos de los equipos se guardan y aparecen enseguida",
-          "Android TV: debajo del vídeo, el canal y el programa en reproducción"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 49,
+        "versionName": "1.0.10.30",
+        "changes": {
+          "fr": {
+            "new": [
+              "Profils : chacun a ses codes et ses favoris, avec un profil par défaut",
+              "Onglets dans l'ordre Chaînes, Match, Favoris, Catégories",
+              "Qualité : Full HD puis HD par défaut, la 4K se choisit dans les sources",
+              "Toutes les catégories du pays : cinéma, enfants, documentaires…"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Profiles: each one has its own codes and favorites, with a default profile",
+              "Tabs in order: Channels, Match, Favorites, Categories",
+              "Quality: Full HD then HD by default, 4K is picked in the sources",
+              "All the categories of the country: movies, kids, documentaries…"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Perfis: cada um com os seus códigos e favoritos, e um perfil predefinido",
+              "Separadores por ordem: Canais, Match, Favoritos, Categorias",
+              "Qualidade: Full HD e depois HD por defeito, o 4K escolhe-se nas fontes",
+              "Todas as categorias do país: cinema, crianças, documentários…"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Perfiles: cada uno con sus códigos y favoritos, y un perfil predeterminado",
+              "Pestañas en orden: Canales, Match, Favoritos, Categorías",
+              "Calidad: Full HD y luego HD por defecto, el 4K se elige en las fuentes",
+              "Todas las categorías del país: cine, niños, documentales…"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 48,
         "versionName": "1.0.10.29",
