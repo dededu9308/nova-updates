@@ -1470,39 +1470,69 @@
     ]
   },
   "films": {
-    "versionCode": 41,
-    "versionName": "1.0.10.19",
+    "versionCode": 42,
+    "versionName": "1.0.10.20",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Téléphone et tablette : le bouton Catégories est maintenant à côté du titre, dans Films et dans Séries"
+      "Avance et recul de 10 secondes : le « 10 » ne réapparaît plus au milieu du cercle à la fin de l'animation"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Téléphone et tablette : le bouton Catégories est maintenant à côté du titre, dans Films et dans Séries"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Avance et recul de 10 secondes : le « 10 » ne réapparaît plus au milieu du cercle à la fin de l'animation"
+        ]
       },
       "en": {
-        "new": [
-          "Phone and tablet: the Categories button is now next to the title, in Movies and in Series"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "10-second skip: the \"10\" no longer reappears in the middle of the circle at the end of the animation"
+        ]
       },
       "pt": {
-        "new": [
-          "Telemóvel e tablet: o botão Categorias está agora ao lado do título, em Filmes e em Séries"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Avançar e recuar 10 segundos: o «10» já não reaparece no meio do círculo no fim da animação"
+        ]
       },
       "es": {
-        "new": [
-          "Móvil y tableta: el botón Categorías está ahora junto al título, en Películas y en Series"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Avanzar y retroceder 10 segundos: el «10» ya no reaparece en el centro del círculo al final de la animación"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 42,
+        "versionName": "1.0.10.20",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Avance et recul de 10 secondes : le « 10 » ne réapparaît plus au milieu du cercle à la fin de l'animation"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "10-second skip: the \"10\" no longer reappears in the middle of the circle at the end of the animation"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Avançar e recuar 10 segundos: o «10» já não reaparece no meio do círculo no fim da animação"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Avanzar y retroceder 10 segundos: el «10» ya no reaparece en el centro del círculo al final de la animación"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 41,
         "versionName": "1.0.10.19",
