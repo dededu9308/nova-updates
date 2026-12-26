@@ -1,46 +1,100 @@
 {
   "tv": {
-    "versionCode": 51,
-    "versionName": "1.0.10.32",
+    "versionCode": 52,
+    "versionName": "1.0.10.33",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Plus de coupure entre le menu et le plein écran"
+      "Match : une seule équipe, démarrage sur la première chaîne du pays"
     ],
     "changes": {
       "fr": {
         "new": [
-          "1er appui sur une chaîne : dans la petite vidéo, 2e appui : plein écran"
+          "Match : afficher seulement les matchs d'une équipe",
+          "Android TV : au démarrage, la première chaîne du pays s'ouvre (TF1, RTP 1…)"
         ],
         "fixes": [
-          "Plus de coupure entre le menu et le plein écran"
+          "Au retour du plein écran, le curseur est sur la chaîne en cours",
+          "La barre de chargement ne se fige plus"
         ]
       },
       "en": {
         "new": [
-          "First press on a channel: small video, second press: full screen"
+          "Matches: show only one team's matches",
+          "Android TV: opens the country's first channel at start"
         ],
         "fixes": [
-          "No more interruption between the menu and full screen"
+          "Back from full screen, the cursor is on the current channel",
+          "The loading bar no longer freezes"
         ]
       },
       "pt": {
         "new": [
-          "1.º toque num canal: vídeo pequeno, 2.º toque: ecrã inteiro"
+          "Jogos: ver só os jogos de uma equipa",
+          "Android TV: abre o primeiro canal do país ao iniciar"
         ],
         "fixes": [
-          "Sem interrupção entre o menu e o ecrã inteiro"
+          "Ao sair do ecrã inteiro, o cursor fica no canal em curso",
+          "A barra de carregamento já não bloqueia"
         ]
       },
       "es": {
         "new": [
-          "1.ª pulsación en un canal: vídeo pequeño, 2.ª: pantalla completa"
+          "Partidos: ver solo los de un equipo",
+          "Android TV: al iniciar se abre el primer canal del país"
         ],
         "fixes": [
-          "Sin cortes entre el menú y la pantalla completa"
+          "Al salir de pantalla completa, el cursor está en el canal en curso",
+          "La barra de carga ya no se bloquea"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 52,
+        "versionName": "1.0.10.33",
+        "changes": {
+          "fr": {
+            "new": [
+              "Match : afficher seulement les matchs d'une équipe",
+              "Android TV : au démarrage, la première chaîne du pays s'ouvre (TF1, RTP 1…)"
+            ],
+            "fixes": [
+              "Au retour du plein écran, le curseur est sur la chaîne en cours",
+              "La barre de chargement ne se fige plus"
+            ]
+          },
+          "en": {
+            "new": [
+              "Matches: show only one team's matches",
+              "Android TV: opens the country's first channel at start"
+            ],
+            "fixes": [
+              "Back from full screen, the cursor is on the current channel",
+              "The loading bar no longer freezes"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Jogos: ver só os jogos de uma equipa",
+              "Android TV: abre o primeiro canal do país ao iniciar"
+            ],
+            "fixes": [
+              "Ao sair do ecrã inteiro, o cursor fica no canal em curso",
+              "A barra de carregamento já não bloqueia"
+            ]
+          },
+          "es": {
+            "new": [
+              "Partidos: ver solo los de un equipo",
+              "Android TV: al iniciar se abre el primer canal del país"
+            ],
+            "fixes": [
+              "Al salir de pantalla completa, el cursor está en el canal en curso",
+              "La barra de carga ya no se bloquea"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 51,
         "versionName": "1.0.10.32",
