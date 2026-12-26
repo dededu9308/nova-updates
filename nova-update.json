@@ -1,54 +1,84 @@
 {
   "tv": {
-    "versionCode": 50,
-    "versionName": "1.0.10.31",
+    "versionCode": 51,
+    "versionName": "1.0.10.32",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Correction d'une fermeture sur Android TV, nouvelle animation de démarrage"
+      "Plus de coupure entre le menu et le plein écran"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouvelle animation de démarrage"
+          "1er appui sur une chaîne : dans la petite vidéo, 2e appui : plein écran"
         ],
         "fixes": [
-          "Android TV : l'app ne se ferme plus par manque de mémoire",
-          "Profils : le guide des programmes suit bien le profil ouvert",
-          "Téléphone : l'app ne démarre plus à l'horizontale"
+          "Plus de coupure entre le menu et le plein écran"
         ]
       },
       "en": {
         "new": [
-          "New start animation"
+          "First press on a channel: small video, second press: full screen"
         ],
         "fixes": [
-          "Android TV: the app no longer closes from lack of memory",
-          "Profiles: the program guide follows the open profile",
-          "Phone: the app no longer starts in landscape"
+          "No more interruption between the menu and full screen"
         ]
       },
       "pt": {
         "new": [
-          "Nova animação de arranque"
+          "1.º toque num canal: vídeo pequeno, 2.º toque: ecrã inteiro"
         ],
         "fixes": [
-          "Android TV: a app já não fecha por falta de memória",
-          "Perfis: o guia de programas segue o perfil aberto",
-          "Telemóvel: a app já não arranca na horizontal"
+          "Sem interrupção entre o menu e o ecrã inteiro"
         ]
       },
       "es": {
         "new": [
-          "Nueva animación de inicio"
+          "1.ª pulsación en un canal: vídeo pequeño, 2.ª: pantalla completa"
         ],
         "fixes": [
-          "Android TV: la app ya no se cierra por falta de memoria",
-          "Perfiles: la guía de programas sigue al perfil abierto",
-          "Móvil: la app ya no arranca en horizontal"
+          "Sin cortes entre el menú y la pantalla completa"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 51,
+        "versionName": "1.0.10.32",
+        "changes": {
+          "fr": {
+            "new": [
+              "1er appui sur une chaîne : dans la petite vidéo, 2e appui : plein écran"
+            ],
+            "fixes": [
+              "Plus de coupure entre le menu et le plein écran"
+            ]
+          },
+          "en": {
+            "new": [
+              "First press on a channel: small video, second press: full screen"
+            ],
+            "fixes": [
+              "No more interruption between the menu and full screen"
+            ]
+          },
+          "pt": {
+            "new": [
+              "1.º toque num canal: vídeo pequeno, 2.º toque: ecrã inteiro"
+            ],
+            "fixes": [
+              "Sem interrupção entre o menu e o ecrã inteiro"
+            ]
+          },
+          "es": {
+            "new": [
+              "1.ª pulsación en un canal: vídeo pequeño, 2.ª: pantalla completa"
+            ],
+            "fixes": [
+              "Sin cortes entre el menú y la pantalla completa"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 50,
         "versionName": "1.0.10.31",
