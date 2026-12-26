@@ -1,42 +1,84 @@
 {
   "tv": {
-    "versionCode": 45,
-    "versionName": "1.0.10.26",
+    "versionCode": 46,
+    "versionName": "1.0.10.27",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Match : affichage immédiat, logos gardés sur l'appareil"
+      "Android TV : nouveau design, menu en haut ; choix de la chaîne pour un match"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Match : les matchs s'affichent tout de suite à l'ouverture",
-          "Les logos des équipes et des chaînes restent sur l'appareil, ils ne se rechargent plus à chaque fois"
+          "Android TV : nouveau design, avec le menu en haut comme dans Nova Films",
+          "Android TV : ◀ depuis la liste ramène au menu",
+          "Match : choisis la chaîne quand un match passe sur plusieurs"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Match: matches show right away when you open the app",
-          "Team and channel logos stay on the device and no longer reload every time"
+          "Android TV: new design, with the menu at the top like in Nova Films",
+          "Android TV: ◀ from the list goes back to the menu",
+          "Match: pick the channel when a match is on several"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Match: os jogos aparecem logo ao abrir a app",
-          "Os logótipos das equipas e dos canais ficam no aparelho e já não recarregam sempre"
+          "Android TV: novo design, com o menu em cima como no Nova Films",
+          "Android TV: ◀ na lista volta ao menu",
+          "Match: escolhe o canal quando um jogo dá em vários"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Match: los partidos aparecen enseguida al abrir la app",
-          "Los logos de equipos y canales se guardan en el dispositivo y ya no se recargan cada vez"
+          "Android TV: nuevo diseño, con el menú arriba como en Nova Films",
+          "Android TV: ◀ desde la lista vuelve al menú",
+          "Match: elige el canal cuando un partido se emite en varios"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 46,
+        "versionName": "1.0.10.27",
+        "changes": {
+          "fr": {
+            "new": [
+              "Android TV : nouveau design, avec le menu en haut comme dans Nova Films",
+              "Android TV : ◀ depuis la liste ramène au menu",
+              "Match : choisis la chaîne quand un match passe sur plusieurs"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Android TV: new design, with the menu at the top like in Nova Films",
+              "Android TV: ◀ from the list goes back to the menu",
+              "Match: pick the channel when a match is on several"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Android TV: novo design, com o menu em cima como no Nova Films",
+              "Android TV: ◀ na lista volta ao menu",
+              "Match: escolhe o canal quando um jogo dá em vários"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Android TV: nuevo diseño, con el menú arriba como en Nova Films",
+              "Android TV: ◀ desde la lista vuelve al menú",
+              "Match: elige el canal cuando un partido se emite en varios"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 45,
         "versionName": "1.0.10.26",
