@@ -1172,68 +1172,69 @@
     ]
   },
   "films": {
-    "versionCode": 37,
-    "versionName": "1.0.10.15",
+    "versionCode": 38,
+    "versionName": "1.0.10.16",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Télé : pendant l'avance ou le recul, le film reste en pause derrière l'aperçu, même en 4K HDR",
-      "Télé : garde ◀ ou ▶ enfoncée pour avancer ou reculer vite",
-      "Télé : l'aperçu ne bloque plus sur les films 4K",
-      "OK relance toujours le film à l'endroit choisi, plus rapidement",
-      "Jaquettes plus rapides à charger et menus plus fluides",
-      "Codes pays (FR, PT…) retirés devant les catégories"
+      "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Télé : pendant l'avance ou le recul, le film reste en pause derrière l'aperçu, même en 4K HDR",
-          "Télé : garde ◀ ou ▶ enfoncée pour avancer ou reculer vite"
+          "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul"
         ],
-        "fixes": [
-          "Télé : l'aperçu ne bloque plus sur les films 4K",
-          "OK relance toujours le film à l'endroit choisi, plus rapidement",
-          "Jaquettes plus rapides à charger et menus plus fluides",
-          "Codes pays (FR, PT…) retirés devant les catégories"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "TV: while seeking, the movie stays paused behind the preview, even in 4K HDR",
-          "TV: hold ◀ or ▶ to seek quickly"
+          "Phone: slightly larger preview while seeking"
         ],
-        "fixes": [
-          "TV: the preview no longer freezes on 4K movies",
-          "OK always resumes the movie at the chosen point, faster",
-          "Posters load faster and menus are smoother",
-          "Country codes (FR, PT…) removed from category names"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "TV: ao avançar ou recuar, o filme fica em pausa atrás da pré-visualização, mesmo em 4K HDR",
-          "TV: mantém ◀ ou ▶ premido para avançar ou recuar depressa"
+          "Telemóvel: pré-visualização um pouco maior ao avançar ou recuar"
         ],
-        "fixes": [
-          "TV: a pré-visualização já não bloqueia nos filmes 4K",
-          "OK retoma sempre o filme no ponto escolhido, mais depressa",
-          "Cartazes mais rápidos a carregar e menus mais fluidos",
-          "Códigos de país (FR, PT…) retirados das categorias"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "TV: al avanzar o retroceder, la película queda en pausa detrás de la vista previa, incluso en 4K HDR",
-          "TV: mantén ◀ o ▶ pulsado para avanzar o retroceder rápido"
+          "Teléfono: vista previa un poco más grande al avanzar o retroceder"
         ],
-        "fixes": [
-          "TV: la vista previa ya no se bloquea con películas 4K",
-          "OK siempre reanuda la película en el punto elegido, más rápido",
-          "Los carteles cargan más rápido y los menús son más fluidos",
-          "Códigos de país (FR, PT…) eliminados de las categorías"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 38,
+        "versionName": "1.0.10.16",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : aperçu un peu plus grand pendant l'avance ou le recul"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone: slightly larger preview while seeking"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: pré-visualização um pouco maior ao avançar ou recuar"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Teléfono: vista previa un poco más grande al avanzar o retroceder"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 37,
         "versionName": "1.0.10.15",
