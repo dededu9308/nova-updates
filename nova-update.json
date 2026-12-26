@@ -1,46 +1,100 @@
 {
   "tv": {
-    "versionCode": 43,
-    "versionName": "1.0.10.24",
+    "versionCode": 44,
+    "versionName": "1.0.10.25",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone : nouvel onglet Match (scores et chaînes) et favoris en première catégorie"
+      "Android TV : page Match (scores, chaînes, équipes favorites) et favoris en première catégorie"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone : nouvel onglet Match, avec les matchs de foot en direct et à venir, les scores et la chaîne française ou portugaise",
-          "Téléphone : choisis tes équipes favorites, leurs matchs s'affichent en premier",
-          "Téléphone : les favoris sont maintenant la première catégorie, tout à gauche"
+          "Android TV : page Match, avec les matchs de foot en direct et à venir, les scores et la chaîne à lancer",
+          "Android TV : choisis tes équipes favorites, leurs matchs s'affichent en premier",
+          "Android TV : les favoris sont la première catégorie"
         ],
-        "fixes": []
+        "fixes": [
+          "Téléphone : après le choix d'une équipe, la liste remonte sur ses matchs"
+        ]
       },
       "en": {
         "new": [
-          "Phone: new Match tab with live and upcoming football matches, scores and the French or Portuguese channel",
-          "Phone: pick your favorite teams, their matches come first",
-          "Phone: favorites are now the first category, on the far left"
+          "Android TV: Match page with live and upcoming football matches, scores and the channel to open",
+          "Android TV: pick your favorite teams, their matches come first",
+          "Android TV: favorites are the first category"
         ],
-        "fixes": []
+        "fixes": [
+          "Phone: after picking a team, the list goes back up to its matches"
+        ]
       },
       "pt": {
         "new": [
-          "Telemóvel: novo separador Match, com os jogos de futebol em direto e a seguir, os resultados e o canal francês ou português",
-          "Telemóvel: escolhe as tuas equipas favoritas, os jogos delas aparecem primeiro",
-          "Telemóvel: os favoritos são agora a primeira categoria, à esquerda"
+          "Android TV: página Match, com os jogos de futebol em direto e a seguir, os resultados e o canal a abrir",
+          "Android TV: escolhe as tuas equipas favoritas, os jogos delas aparecem primeiro",
+          "Android TV: os favoritos são a primeira categoria"
         ],
-        "fixes": []
+        "fixes": [
+          "Telemóvel: depois de escolher uma equipa, a lista volta aos jogos dela"
+        ]
       },
       "es": {
         "new": [
-          "Móvil: nueva pestaña Match, con los partidos de fútbol en directo y próximos, los resultados y el canal francés o portugués",
-          "Móvil: elige tus equipos favoritos, sus partidos aparecen primero",
-          "Móvil: los favoritos son ahora la primera categoría, a la izquierda"
+          "Android TV: página Match, con los partidos de fútbol en directo y próximos, los resultados y el canal para abrir",
+          "Android TV: elige tus equipos favoritos, sus partidos aparecen primero",
+          "Android TV: los favoritos son la primera categoría"
         ],
-        "fixes": []
+        "fixes": [
+          "Móvil: después de elegir un equipo, la lista vuelve a sus partidos"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 44,
+        "versionName": "1.0.10.25",
+        "changes": {
+          "fr": {
+            "new": [
+              "Android TV : page Match, avec les matchs de foot en direct et à venir, les scores et la chaîne à lancer",
+              "Android TV : choisis tes équipes favorites, leurs matchs s'affichent en premier",
+              "Android TV : les favoris sont la première catégorie"
+            ],
+            "fixes": [
+              "Téléphone : après le choix d'une équipe, la liste remonte sur ses matchs"
+            ]
+          },
+          "en": {
+            "new": [
+              "Android TV: Match page with live and upcoming football matches, scores and the channel to open",
+              "Android TV: pick your favorite teams, their matches come first",
+              "Android TV: favorites are the first category"
+            ],
+            "fixes": [
+              "Phone: after picking a team, the list goes back up to its matches"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Android TV: página Match, com os jogos de futebol em direto e a seguir, os resultados e o canal a abrir",
+              "Android TV: escolhe as tuas equipas favoritas, os jogos delas aparecem primeiro",
+              "Android TV: os favoritos são a primeira categoria"
+            ],
+            "fixes": [
+              "Telemóvel: depois de escolher uma equipa, a lista volta aos jogos dela"
+            ]
+          },
+          "es": {
+            "new": [
+              "Android TV: página Match, con los partidos de fútbol en directo y próximos, los resultados y el canal para abrir",
+              "Android TV: elige tus equipos favoritos, sus partidos aparecen primero",
+              "Android TV: los favoritos son la primera categoría"
+            ],
+            "fixes": [
+              "Móvil: después de elegir un equipo, la lista vuelve a sus partidos"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 43,
         "versionName": "1.0.10.24",
