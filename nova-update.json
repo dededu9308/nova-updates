@@ -1,50 +1,100 @@
 {
   "tv": {
-    "versionCode": 49,
-    "versionName": "1.0.10.30",
+    "versionCode": 50,
+    "versionName": "1.0.10.31",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Profils avec leurs propres codes, Full HD par défaut, toutes les catégories"
+      "Correction d'une fermeture sur Android TV, nouvelle animation de démarrage"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Profils : chacun a ses codes et ses favoris, avec un profil par défaut",
-          "Onglets dans l'ordre Chaînes, Match, Favoris, Catégories",
-          "Qualité : Full HD puis HD par défaut, la 4K se choisit dans les sources",
-          "Toutes les catégories du pays : cinéma, enfants, documentaires…"
+          "Nouvelle animation de démarrage"
         ],
-        "fixes": []
+        "fixes": [
+          "Android TV : l'app ne se ferme plus par manque de mémoire",
+          "Profils : le guide des programmes suit bien le profil ouvert",
+          "Téléphone : l'app ne démarre plus à l'horizontale"
+        ]
       },
       "en": {
         "new": [
-          "Profiles: each one has its own codes and favorites, with a default profile",
-          "Tabs in order: Channels, Match, Favorites, Categories",
-          "Quality: Full HD then HD by default, 4K is picked in the sources",
-          "All the categories of the country: movies, kids, documentaries…"
+          "New start animation"
         ],
-        "fixes": []
+        "fixes": [
+          "Android TV: the app no longer closes from lack of memory",
+          "Profiles: the program guide follows the open profile",
+          "Phone: the app no longer starts in landscape"
+        ]
       },
       "pt": {
         "new": [
-          "Perfis: cada um com os seus códigos e favoritos, e um perfil predefinido",
-          "Separadores por ordem: Canais, Match, Favoritos, Categorias",
-          "Qualidade: Full HD e depois HD por defeito, o 4K escolhe-se nas fontes",
-          "Todas as categorias do país: cinema, crianças, documentários…"
+          "Nova animação de arranque"
         ],
-        "fixes": []
+        "fixes": [
+          "Android TV: a app já não fecha por falta de memória",
+          "Perfis: o guia de programas segue o perfil aberto",
+          "Telemóvel: a app já não arranca na horizontal"
+        ]
       },
       "es": {
         "new": [
-          "Perfiles: cada uno con sus códigos y favoritos, y un perfil predeterminado",
-          "Pestañas en orden: Canales, Match, Favoritos, Categorías",
-          "Calidad: Full HD y luego HD por defecto, el 4K se elige en las fuentes",
-          "Todas las categorías del país: cine, niños, documentales…"
+          "Nueva animación de inicio"
         ],
-        "fixes": []
+        "fixes": [
+          "Android TV: la app ya no se cierra por falta de memoria",
+          "Perfiles: la guía de programas sigue al perfil abierto",
+          "Móvil: la app ya no arranca en horizontal"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 50,
+        "versionName": "1.0.10.31",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelle animation de démarrage"
+            ],
+            "fixes": [
+              "Android TV : l'app ne se ferme plus par manque de mémoire",
+              "Profils : le guide des programmes suit bien le profil ouvert",
+              "Téléphone : l'app ne démarre plus à l'horizontale"
+            ]
+          },
+          "en": {
+            "new": [
+              "New start animation"
+            ],
+            "fixes": [
+              "Android TV: the app no longer closes from lack of memory",
+              "Profiles: the program guide follows the open profile",
+              "Phone: the app no longer starts in landscape"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Nova animação de arranque"
+            ],
+            "fixes": [
+              "Android TV: a app já não fecha por falta de memória",
+              "Perfis: o guia de programas segue o perfil aberto",
+              "Telemóvel: a app já não arranca na horizontal"
+            ]
+          },
+          "es": {
+            "new": [
+              "Nueva animación de inicio"
+            ],
+            "fixes": [
+              "Android TV: la app ya no se cierra por falta de memoria",
+              "Perfiles: la guía de programas sigue al perfil abierto",
+              "Móvil: la app ya no arranca en horizontal"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 49,
         "versionName": "1.0.10.30",
@@ -1470,39 +1520,93 @@
     ]
   },
   "films": {
-    "versionCode": 42,
-    "versionName": "1.0.10.20",
+    "versionCode": 43,
+    "versionName": "1.0.10.21",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Avance et recul de 10 secondes : le « 10 » ne réapparaît plus au milieu du cercle à la fin de l'animation"
+      "Nouvelle animation de démarrage, démarrage corrigé sur téléphone"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Nouvelle animation de démarrage"
+        ],
         "fixes": [
-          "Avance et recul de 10 secondes : le « 10 » ne réapparaît plus au milieu du cercle à la fin de l'animation"
+          "Lecture : moins de mémoire utilisée sur Android TV",
+          "Téléphone : l'app ne démarre plus à l'horizontale"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "New start animation"
+        ],
         "fixes": [
-          "10-second skip: the \"10\" no longer reappears in the middle of the circle at the end of the animation"
+          "Playback: less memory used on Android TV",
+          "Phone: the app no longer starts in landscape"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Nova animação de arranque"
+        ],
         "fixes": [
-          "Avançar e recuar 10 segundos: o «10» já não reaparece no meio do círculo no fim da animação"
+          "Leitura: menos memória usada no Android TV",
+          "Telemóvel: a app já não arranca na horizontal"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Nueva animación de inicio"
+        ],
         "fixes": [
-          "Avanzar y retroceder 10 segundos: el «10» ya no reaparece en el centro del círculo al final de la animación"
+          "Reproducción: menos memoria usada en Android TV",
+          "Móvil: la app ya no arranca en horizontal"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 43,
+        "versionName": "1.0.10.21",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelle animation de démarrage"
+            ],
+            "fixes": [
+              "Lecture : moins de mémoire utilisée sur Android TV",
+              "Téléphone : l'app ne démarre plus à l'horizontale"
+            ]
+          },
+          "en": {
+            "new": [
+              "New start animation"
+            ],
+            "fixes": [
+              "Playback: less memory used on Android TV",
+              "Phone: the app no longer starts in landscape"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Nova animação de arranque"
+            ],
+            "fixes": [
+              "Leitura: menos memória usada no Android TV",
+              "Telemóvel: a app já não arranca na horizontal"
+            ]
+          },
+          "es": {
+            "new": [
+              "Nueva animación de inicio"
+            ],
+            "fixes": [
+              "Reproducción: menos memoria usada en Android TV",
+              "Móvil: la app ya no arranca en horizontal"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 42,
         "versionName": "1.0.10.20",
