@@ -2,6 +2,39 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.9": {
+    "versionCode": 2502,
+    "changelog": [
+      "Mode clair ou sombre, au choix dans Paramètres > Apparence",
+      "Paramètres plus simples, regroupés en 8 cases",
+      "Télé : les Shorts s'affichent en vertical, avec leurs boutons",
+      "L'accueil et les vidéos sont accessibles sans compte, avec une nouvelle page de connexion"
+    ],
+    "changelog_fr": [
+      "Mode clair ou sombre, au choix dans Paramètres > Apparence",
+      "Paramètres plus simples, regroupés en 8 cases",
+      "Télé : les Shorts s'affichent en vertical, avec leurs boutons",
+      "L'accueil et les vidéos sont accessibles sans compte, avec une nouvelle page de connexion"
+    ],
+    "changelog_en": [
+      "Light or dark mode, your choice in Settings > Appearance",
+      "Simpler settings, grouped into 8 tiles",
+      "TV: Shorts are shown vertically, with their buttons",
+      "Home and videos are available without an account, with a new sign-in page"
+    ],
+    "changelog_pt": [
+      "Modo claro ou escuro, à escolha em Definições > Aparência",
+      "Definições mais simples, agrupadas em 8 blocos",
+      "TV: os Shorts aparecem na vertical, com os seus botões",
+      "O início e os vídeos estão acessíveis sem conta, com uma nova página de início de sessão"
+    ],
+    "changelog_es": [
+      "Modo claro u oscuro, a elegir en Ajustes > Apariencia",
+      "Ajustes más sencillos, agrupados en 8 casillas",
+      "TV: los Shorts se muestran en vertical, con sus botones",
+      "El inicio y los vídeos están disponibles sin cuenta, con una nueva página de inicio de sesión"
+    ]
+  },
   "1.0.8": {
     "versionCode": 2501,
     "changelog": [
