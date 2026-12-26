@@ -1,44 +1,92 @@
 {
   "tv": {
-    "versionCode": 54,
-    "versionName": "1.0.10.35",
+    "versionCode": 55,
+    "versionName": "1.0.10.36",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Match : suis tes compétitions (Ligue des Champions, Ligue 1…)"
+      "Démarrage plus rapide, sans rechargement des chaînes"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Match : « Mes compétitions », pour suivre la Ligue des Champions, la Ligue Europa, la Ligue 1… en entier",
-          "Une pastille par compétition pour n'afficher que ses matchs"
+          "Bouton Actualiser : un rond tourne au milieu de la liste pendant le chargement, la vidéo continue"
         ],
         "fixes": [
-          "Noms des compétitions en français"
+          "Démarrage plus rapide : l'app s'ouvre directement sur les chaînes enregistrées",
+          "L'actualisation automatique ne fige plus l'écran"
         ]
       },
       "en": {
         "new": [
-          "Matches: \"My competitions\", to follow the Champions League, Europa League, Ligue 1… in full",
-          "One tag per competition to show only its matches"
+          "Refresh button: a spinner shows in the middle of the list, the video keeps playing"
         ],
-        "fixes": []
+        "fixes": [
+          "Faster start: the app opens directly on the saved channels",
+          "Automatic refresh no longer freezes the screen"
+        ]
       },
       "pt": {
         "new": [
-          "Jogos: \"As minhas competições\", para seguir a Liga dos Campeões, a Liga Europa, a Liga Portugal… por inteiro",
-          "Uma etiqueta por competição para ver só os seus jogos"
+          "Botão Atualizar: um círculo roda no meio da lista, o vídeo continua"
         ],
-        "fixes": []
+        "fixes": [
+          "Início mais rápido: a app abre logo com os canais guardados",
+          "A atualização automática já não bloqueia o ecrã"
+        ]
       },
       "es": {
         "new": [
-          "Partidos: \"Mis competiciones\", para seguir la Champions, la Europa League, la Liga… al completo",
-          "Una etiqueta por competición para ver solo sus partidos"
+          "Botón Actualizar: un círculo gira en medio de la lista, el vídeo continúa"
         ],
-        "fixes": []
+        "fixes": [
+          "Inicio más rápido: la app se abre directamente con los canales guardados",
+          "La actualización automática ya no bloquea la pantalla"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 55,
+        "versionName": "1.0.10.36",
+        "changes": {
+          "fr": {
+            "new": [
+              "Bouton Actualiser : un rond tourne au milieu de la liste pendant le chargement, la vidéo continue"
+            ],
+            "fixes": [
+              "Démarrage plus rapide : l'app s'ouvre directement sur les chaînes enregistrées",
+              "L'actualisation automatique ne fige plus l'écran"
+            ]
+          },
+          "en": {
+            "new": [
+              "Refresh button: a spinner shows in the middle of the list, the video keeps playing"
+            ],
+            "fixes": [
+              "Faster start: the app opens directly on the saved channels",
+              "Automatic refresh no longer freezes the screen"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Botão Atualizar: um círculo roda no meio da lista, o vídeo continua"
+            ],
+            "fixes": [
+              "Início mais rápido: a app abre logo com os canais guardados",
+              "A atualização automática já não bloqueia o ecrã"
+            ]
+          },
+          "es": {
+            "new": [
+              "Botón Actualizar: un círculo gira en medio de la lista, el vídeo continúa"
+            ],
+            "fixes": [
+              "Inicio más rápido: la app se abre directamente con los canales guardados",
+              "La actualización automática ya no bloquea la pantalla"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 54,
         "versionName": "1.0.10.35",
