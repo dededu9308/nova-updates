@@ -1,54 +1,76 @@
 {
   "tv": {
-    "versionCode": 44,
-    "versionName": "1.0.10.25",
+    "versionCode": 45,
+    "versionName": "1.0.10.26",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Android TV : page Match (scores, chaînes, équipes favorites) et favoris en première catégorie"
+      "Match : affichage immédiat, logos gardés sur l'appareil"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Android TV : page Match, avec les matchs de foot en direct et à venir, les scores et la chaîne à lancer",
-          "Android TV : choisis tes équipes favorites, leurs matchs s'affichent en premier",
-          "Android TV : les favoris sont la première catégorie"
+          "Match : les matchs s'affichent tout de suite à l'ouverture",
+          "Les logos des équipes et des chaînes restent sur l'appareil, ils ne se rechargent plus à chaque fois"
         ],
-        "fixes": [
-          "Téléphone : après le choix d'une équipe, la liste remonte sur ses matchs"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Android TV: Match page with live and upcoming football matches, scores and the channel to open",
-          "Android TV: pick your favorite teams, their matches come first",
-          "Android TV: favorites are the first category"
+          "Match: matches show right away when you open the app",
+          "Team and channel logos stay on the device and no longer reload every time"
         ],
-        "fixes": [
-          "Phone: after picking a team, the list goes back up to its matches"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Android TV: página Match, com os jogos de futebol em direto e a seguir, os resultados e o canal a abrir",
-          "Android TV: escolhe as tuas equipas favoritas, os jogos delas aparecem primeiro",
-          "Android TV: os favoritos são a primeira categoria"
+          "Match: os jogos aparecem logo ao abrir a app",
+          "Os logótipos das equipas e dos canais ficam no aparelho e já não recarregam sempre"
         ],
-        "fixes": [
-          "Telemóvel: depois de escolher uma equipa, a lista volta aos jogos dela"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Android TV: página Match, con los partidos de fútbol en directo y próximos, los resultados y el canal para abrir",
-          "Android TV: elige tus equipos favoritos, sus partidos aparecen primero",
-          "Android TV: los favoritos son la primera categoría"
+          "Match: los partidos aparecen enseguida al abrir la app",
+          "Los logos de equipos y canales se guardan en el dispositivo y ya no se recargan cada vez"
         ],
-        "fixes": [
-          "Móvil: después de elegir un equipo, la lista vuelve a sus partidos"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 45,
+        "versionName": "1.0.10.26",
+        "changes": {
+          "fr": {
+            "new": [
+              "Match : les matchs s'affichent tout de suite à l'ouverture",
+              "Les logos des équipes et des chaînes restent sur l'appareil, ils ne se rechargent plus à chaque fois"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Match: matches show right away when you open the app",
+              "Team and channel logos stay on the device and no longer reload every time"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Match: os jogos aparecem logo ao abrir a app",
+              "Os logótipos das equipas e dos canais ficam no aparelho e já não recarregam sempre"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Match: los partidos aparecen enseguida al abrir la app",
+              "Los logos de equipos y canales se guardan en el dispositivo y ya no se recargan cada vez"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 44,
         "versionName": "1.0.10.25",
