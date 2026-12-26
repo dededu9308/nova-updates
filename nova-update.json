@@ -1,38 +1,84 @@
 {
   "tv": {
-    "versionCode": 42,
-    "versionName": "1.0.10.23",
+    "versionCode": 43,
+    "versionName": "1.0.10.24",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone : barre du haut transparente, aux couleurs de la vidéo"
+      "Téléphone : nouvel onglet Match (scores et chaînes) et favoris en première catégorie"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone : barre du haut transparente, aux couleurs de la vidéo"
+          "Téléphone : nouvel onglet Match, avec les matchs de foot en direct et à venir, les scores et la chaîne française ou portugaise",
+          "Téléphone : choisis tes équipes favorites, leurs matchs s'affichent en premier",
+          "Téléphone : les favoris sont maintenant la première catégorie, tout à gauche"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Phone: transparent status bar that takes the colors of the video"
+          "Phone: new Match tab with live and upcoming football matches, scores and the French or Portuguese channel",
+          "Phone: pick your favorite teams, their matches come first",
+          "Phone: favorites are now the first category, on the far left"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Telemóvel: barra superior transparente, com as cores do vídeo"
+          "Telemóvel: novo separador Match, com os jogos de futebol em direto e a seguir, os resultados e o canal francês ou português",
+          "Telemóvel: escolhe as tuas equipas favoritas, os jogos delas aparecem primeiro",
+          "Telemóvel: os favoritos são agora a primeira categoria, à esquerda"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Móvil: barra superior transparente, con los colores del vídeo"
+          "Móvil: nueva pestaña Match, con los partidos de fútbol en directo y próximos, los resultados y el canal francés o portugués",
+          "Móvil: elige tus equipos favoritos, sus partidos aparecen primero",
+          "Móvil: los favoritos son ahora la primera categoría, a la izquierda"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 43,
+        "versionName": "1.0.10.24",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : nouvel onglet Match, avec les matchs de foot en direct et à venir, les scores et la chaîne française ou portugaise",
+              "Téléphone : choisis tes équipes favorites, leurs matchs s'affichent en premier",
+              "Téléphone : les favoris sont maintenant la première catégorie, tout à gauche"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone: new Match tab with live and upcoming football matches, scores and the French or Portuguese channel",
+              "Phone: pick your favorite teams, their matches come first",
+              "Phone: favorites are now the first category, on the far left"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: novo separador Match, com os jogos de futebol em direto e a seguir, os resultados e o canal francês ou português",
+              "Telemóvel: escolhe as tuas equipas favoritas, os jogos delas aparecem primeiro",
+              "Telemóvel: os favoritos são agora a primeira categoria, à esquerda"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil: nueva pestaña Match, con los partidos de fútbol en directo y próximos, los resultados y el canal francés o portugués",
+              "Móvil: elige tus equipos favoritos, sus partidos aparecen primero",
+              "Móvil: los favoritos son ahora la primera categoría, a la izquierda"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 42,
         "versionName": "1.0.10.23",
