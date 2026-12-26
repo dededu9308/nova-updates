@@ -1,50 +1,92 @@
 {
   "tv": {
-    "versionCode": 55,
-    "versionName": "1.0.10.36",
+    "versionCode": 56,
+    "versionName": "1.0.10.37",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Démarrage plus rapide, sans rechargement des chaînes"
+      "Démarrage nettement plus rapide, pastille de mise à jour sur Paramètres"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Bouton Actualiser : un rond tourne au milieu de la liste pendant le chargement, la vidéo continue"
+          "La pastille de mise à jour apparaît aussi sur Paramètres, et la mise à jour passe en haut de la liste",
+          "Paramètres avancés : durée du dernier démarrage"
         ],
         "fixes": [
-          "Démarrage plus rapide : l'app s'ouvre directement sur les chaînes enregistrées",
-          "L'actualisation automatique ne fige plus l'écran"
+          "Démarrage nettement plus rapide : les chaînes sont gardées déjà triées"
         ]
       },
       "en": {
         "new": [
-          "Refresh button: a spinner shows in the middle of the list, the video keeps playing"
+          "The update dot also shows on Settings, and the update moves to the top of the list",
+          "Advanced settings: duration of the last start"
         ],
         "fixes": [
-          "Faster start: the app opens directly on the saved channels",
-          "Automatic refresh no longer freezes the screen"
+          "Much faster start: channels are kept already sorted"
         ]
       },
       "pt": {
         "new": [
-          "Botão Atualizar: um círculo roda no meio da lista, o vídeo continua"
+          "O ponto de atualização aparece também em Definições, e a atualização passa para o topo da lista",
+          "Definições avançadas: duração do último arranque"
         ],
         "fixes": [
-          "Início mais rápido: a app abre logo com os canais guardados",
-          "A atualização automática já não bloqueia o ecrã"
+          "Arranque muito mais rápido: os canais ficam guardados já ordenados"
         ]
       },
       "es": {
         "new": [
-          "Botón Actualizar: un círculo gira en medio de la lista, el vídeo continúa"
+          "El punto de actualización aparece también en Ajustes, y la actualización pasa al principio de la lista",
+          "Ajustes avanzados: duración del último inicio"
         ],
         "fixes": [
-          "Inicio más rápido: la app se abre directamente con los canales guardados",
-          "La actualización automática ya no bloquea la pantalla"
+          "Inicio mucho más rápido: los canales se guardan ya ordenados"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 56,
+        "versionName": "1.0.10.37",
+        "changes": {
+          "fr": {
+            "new": [
+              "La pastille de mise à jour apparaît aussi sur Paramètres, et la mise à jour passe en haut de la liste",
+              "Paramètres avancés : durée du dernier démarrage"
+            ],
+            "fixes": [
+              "Démarrage nettement plus rapide : les chaînes sont gardées déjà triées"
+            ]
+          },
+          "en": {
+            "new": [
+              "The update dot also shows on Settings, and the update moves to the top of the list",
+              "Advanced settings: duration of the last start"
+            ],
+            "fixes": [
+              "Much faster start: channels are kept already sorted"
+            ]
+          },
+          "pt": {
+            "new": [
+              "O ponto de atualização aparece também em Definições, e a atualização passa para o topo da lista",
+              "Definições avançadas: duração do último arranque"
+            ],
+            "fixes": [
+              "Arranque muito mais rápido: os canais ficam guardados já ordenados"
+            ]
+          },
+          "es": {
+            "new": [
+              "El punto de actualización aparece también en Ajustes, y la actualización pasa al principio de la lista",
+              "Ajustes avanzados: duración del último inicio"
+            ],
+            "fixes": [
+              "Inicio mucho más rápido: los canales se guardan ya ordenados"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 55,
         "versionName": "1.0.10.36",
