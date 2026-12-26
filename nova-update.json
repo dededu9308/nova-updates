@@ -1,54 +1,116 @@
 {
   "tv": {
-    "versionCode": 52,
-    "versionName": "1.0.10.33",
+    "versionCode": 53,
+    "versionName": "1.0.10.34",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Match : une seule équipe, démarrage sur la première chaîne du pays"
+      "Liste des chaînes gardée en mémoire, actualisation réglable, menu du profil"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Match : afficher seulement les matchs d'une équipe",
-          "Android TV : au démarrage, la première chaîne du pays s'ouvre (TF1, RTP 1…)"
+          "La liste des chaînes est gardée sur l'appareil : démarrage plus rapide",
+          "Actualisation automatique au choix : 24 heures, 3 jours, 1 semaine ou à la main",
+          "Bouton Actualiser en haut à droite",
+          "Paramètres : dans le menu qui s'ouvre en cliquant sur le profil",
+          "Android TV : au démarrage, première chaîne en plein écran ou menu, au choix"
         ],
         "fixes": [
-          "Au retour du plein écran, le curseur est sur la chaîne en cours",
-          "La barre de chargement ne se fige plus"
+          "Android TV : image plus fluide au retour du plein écran"
         ]
       },
       "en": {
         "new": [
-          "Matches: show only one team's matches",
-          "Android TV: opens the country's first channel at start"
+          "The channel list is kept on the device: faster start",
+          "Automatic refresh: 24 hours, 3 days, 1 week or manual",
+          "Refresh button at the top right",
+          "Settings: in the menu that opens from the profile",
+          "Android TV: start on the first channel in full screen or on the menu"
         ],
         "fixes": [
-          "Back from full screen, the cursor is on the current channel",
-          "The loading bar no longer freezes"
+          "Android TV: smoother picture when leaving full screen"
         ]
       },
       "pt": {
         "new": [
-          "Jogos: ver só os jogos de uma equipa",
-          "Android TV: abre o primeiro canal do país ao iniciar"
+          "A lista de canais fica guardada no aparelho: início mais rápido",
+          "Atualização automática: 24 horas, 3 dias, 1 semana ou manual",
+          "Botão Atualizar no canto superior direito",
+          "Definições: no menu que abre ao clicar no perfil",
+          "Android TV: iniciar no primeiro canal em ecrã inteiro ou no menu"
         ],
         "fixes": [
-          "Ao sair do ecrã inteiro, o cursor fica no canal em curso",
-          "A barra de carregamento já não bloqueia"
+          "Android TV: imagem mais fluida ao sair do ecrã inteiro"
         ]
       },
       "es": {
         "new": [
-          "Partidos: ver solo los de un equipo",
-          "Android TV: al iniciar se abre el primer canal del país"
+          "La lista de canales se guarda en el dispositivo: inicio más rápido",
+          "Actualización automática: 24 horas, 3 días, 1 semana o manual",
+          "Botón Actualizar arriba a la derecha",
+          "Ajustes: en el menú que se abre al pulsar el perfil",
+          "Android TV: iniciar en el primer canal a pantalla completa o en el menú"
         ],
         "fixes": [
-          "Al salir de pantalla completa, el cursor está en el canal en curso",
-          "La barra de carga ya no se bloquea"
+          "Android TV: imagen más fluida al salir de pantalla completa"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 53,
+        "versionName": "1.0.10.34",
+        "changes": {
+          "fr": {
+            "new": [
+              "La liste des chaînes est gardée sur l'appareil : démarrage plus rapide",
+              "Actualisation automatique au choix : 24 heures, 3 jours, 1 semaine ou à la main",
+              "Bouton Actualiser en haut à droite",
+              "Paramètres : dans le menu qui s'ouvre en cliquant sur le profil",
+              "Android TV : au démarrage, première chaîne en plein écran ou menu, au choix"
+            ],
+            "fixes": [
+              "Android TV : image plus fluide au retour du plein écran"
+            ]
+          },
+          "en": {
+            "new": [
+              "The channel list is kept on the device: faster start",
+              "Automatic refresh: 24 hours, 3 days, 1 week or manual",
+              "Refresh button at the top right",
+              "Settings: in the menu that opens from the profile",
+              "Android TV: start on the first channel in full screen or on the menu"
+            ],
+            "fixes": [
+              "Android TV: smoother picture when leaving full screen"
+            ]
+          },
+          "pt": {
+            "new": [
+              "A lista de canais fica guardada no aparelho: início mais rápido",
+              "Atualização automática: 24 horas, 3 dias, 1 semana ou manual",
+              "Botão Atualizar no canto superior direito",
+              "Definições: no menu que abre ao clicar no perfil",
+              "Android TV: iniciar no primeiro canal em ecrã inteiro ou no menu"
+            ],
+            "fixes": [
+              "Android TV: imagem mais fluida ao sair do ecrã inteiro"
+            ]
+          },
+          "es": {
+            "new": [
+              "La lista de canales se guarda en el dispositivo: inicio más rápido",
+              "Actualización automática: 24 horas, 3 días, 1 semana o manual",
+              "Botón Actualizar arriba a la derecha",
+              "Ajustes: en el menú que se abre al pulsar el perfil",
+              "Android TV: iniciar en el primer canal a pantalla completa o en el menú"
+            ],
+            "fixes": [
+              "Android TV: imagen más fluida al salir de pantalla completa"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 52,
         "versionName": "1.0.10.33",
