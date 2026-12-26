@@ -1,50 +1,76 @@
 {
   "tv": {
-    "versionCode": 56,
-    "versionName": "1.0.10.37",
+    "versionCode": 57,
+    "versionName": "1.0.10.38",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Démarrage nettement plus rapide, pastille de mise à jour sur Paramètres"
+      "Plus de fermeture pendant un match, beaucoup moins de mémoire utilisée"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "La pastille de mise à jour apparaît aussi sur Paramètres, et la mise à jour passe en haut de la liste",
-          "Paramètres avancés : durée du dernier démarrage"
-        ],
+        "new": [],
         "fixes": [
-          "Démarrage nettement plus rapide : les chaînes sont gardées déjà triées"
+          "L'app ne se ferme plus pendant un match : elle utilise beaucoup moins de mémoire",
+          "Correction d'une fermeture possible à l'ouverture"
         ]
       },
       "en": {
-        "new": [
-          "The update dot also shows on Settings, and the update moves to the top of the list",
-          "Advanced settings: duration of the last start"
-        ],
+        "new": [],
         "fixes": [
-          "Much faster start: channels are kept already sorted"
+          "The app no longer closes during a match: it uses far less memory",
+          "Fixed a possible crash when opening the app"
         ]
       },
       "pt": {
-        "new": [
-          "O ponto de atualização aparece também em Definições, e a atualização passa para o topo da lista",
-          "Definições avançadas: duração do último arranque"
-        ],
+        "new": [],
         "fixes": [
-          "Arranque muito mais rápido: os canais ficam guardados já ordenados"
+          "A app já não se fecha durante um jogo: usa muito menos memória",
+          "Corrigido um possível fecho ao abrir a app"
         ]
       },
       "es": {
-        "new": [
-          "El punto de actualización aparece también en Ajustes, y la actualización pasa al principio de la lista",
-          "Ajustes avanzados: duración del último inicio"
-        ],
+        "new": [],
         "fixes": [
-          "Inicio mucho más rápido: los canales se guardan ya ordenados"
+          "La app ya no se cierra durante un partido: usa mucha menos memoria",
+          "Corregido un posible cierre al abrir la app"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 57,
+        "versionName": "1.0.10.38",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "L'app ne se ferme plus pendant un match : elle utilise beaucoup moins de mémoire",
+              "Correction d'une fermeture possible à l'ouverture"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "The app no longer closes during a match: it uses far less memory",
+              "Fixed a possible crash when opening the app"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "A app já não se fecha durante um jogo: usa muito menos memória",
+              "Corrigido um possível fecho ao abrir a app"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "La app ya no se cierra durante un partido: usa mucha menos memoria",
+              "Corregido un posible cierre al abrir la app"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 56,
         "versionName": "1.0.10.37",
