@@ -1774,59 +1774,93 @@
     ]
   },
   "films": {
-    "versionCode": 46,
-    "versionName": "1.0.10.24",
+    "versionCode": 47,
+    "versionName": "1.0.10.25",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Un seul film, toutes ses versions : qualité et langue au choix dans le lecteur"
+      "Télé : les catégories s'ouvrent en plein écran, la barre de côté disparaît"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Chaque film n'apparaît qu'une fois : SD, HD, Full HD, 4K et autres langues sont réunies",
-          "La meilleure qualité se lance toute seule ; les autres se choisissent dans le lecteur, avec l'audio et les sous-titres",
-          "Si une version ne marche pas, le lecteur passe à la suivante",
-          "Paramètres : dans le menu qui s'ouvre en cliquant sur le profil"
+          "Android TV : bouton « Catégories » en haut, qui ouvre les catégories en plein écran comme sur téléphone, avec le choix Films ou Séries",
+          "La pastille de mise à jour apparaît aussi sur Paramètres, et la mise à jour passe en haut de la liste"
         ],
         "fixes": [
-          "Les rayons pour adultes ne sont plus affichés"
+          "Android TV : la barre des catégories sur le côté est retirée"
         ]
       },
       "en": {
         "new": [
-          "Each movie appears only once: SD, HD, Full HD, 4K and other languages are grouped",
-          "The best quality plays by default; pick another one in the player, next to audio and subtitles",
-          "If a version fails, the player moves to the next one",
-          "Settings: in the menu that opens from the profile"
+          "Android TV: a \"Categories\" button at the top opens them in full screen, as on phones, with Movies or Series",
+          "The update dot also shows on Settings, and the update moves to the top of the list"
         ],
         "fixes": [
-          "Adult categories are no longer shown"
+          "Android TV: the side category bar is gone"
         ]
       },
       "pt": {
         "new": [
-          "Cada filme aparece só uma vez: SD, HD, Full HD, 4K e outras línguas ficam juntos",
-          "A melhor qualidade arranca sozinha; as outras escolhem-se no leitor, com o áudio e as legendas",
-          "Se uma versão falhar, o leitor passa à seguinte",
-          "Definições: no menu que abre ao clicar no perfil"
+          "Android TV: botão \"Categorias\" em cima, que abre as categorias em ecrã inteiro como no telemóvel, com Filmes ou Séries",
+          "O ponto de atualização aparece também em Definições, e a atualização passa para o topo da lista"
         ],
         "fixes": [
-          "As categorias para adultos já não aparecem"
+          "Android TV: a barra lateral de categorias foi retirada"
         ]
       },
       "es": {
         "new": [
-          "Cada película aparece una sola vez: SD, HD, Full HD, 4K y otros idiomas están juntos",
-          "La mejor calidad se reproduce sola; las demás se eligen en el reproductor, con el audio y los subtítulos",
-          "Si una versión falla, el reproductor pasa a la siguiente",
-          "Ajustes: en el menú que se abre al pulsar el perfil"
+          "Android TV: botón \"Categorías\" arriba, que las abre a pantalla completa como en el teléfono, con Películas o Series",
+          "El punto de actualización aparece también en Ajustes, y la actualización pasa al principio de la lista"
         ],
         "fixes": [
-          "Las categorías para adultos ya no se muestran"
+          "Android TV: se ha quitado la barra lateral de categorías"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 47,
+        "versionName": "1.0.10.25",
+        "changes": {
+          "fr": {
+            "new": [
+              "Android TV : bouton « Catégories » en haut, qui ouvre les catégories en plein écran comme sur téléphone, avec le choix Films ou Séries",
+              "La pastille de mise à jour apparaît aussi sur Paramètres, et la mise à jour passe en haut de la liste"
+            ],
+            "fixes": [
+              "Android TV : la barre des catégories sur le côté est retirée"
+            ]
+          },
+          "en": {
+            "new": [
+              "Android TV: a \"Categories\" button at the top opens them in full screen, as on phones, with Movies or Series",
+              "The update dot also shows on Settings, and the update moves to the top of the list"
+            ],
+            "fixes": [
+              "Android TV: the side category bar is gone"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Android TV: botão \"Categorias\" em cima, que abre as categorias em ecrã inteiro como no telemóvel, com Filmes ou Séries",
+              "O ponto de atualização aparece também em Definições, e a atualização passa para o topo da lista"
+            ],
+            "fixes": [
+              "Android TV: a barra lateral de categorias foi retirada"
+            ]
+          },
+          "es": {
+            "new": [
+              "Android TV: botón \"Categorías\" arriba, que las abre a pantalla completa como en el teléfono, con Películas o Series",
+              "El punto de actualización aparece también en Ajustes, y la actualización pasa al principio de la lista"
+            ],
+            "fixes": [
+              "Android TV: se ha quitado la barra lateral de categorías"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 46,
         "versionName": "1.0.10.24",
