@@ -1800,51 +1800,109 @@
     ]
   },
   "films": {
-    "versionCode": 47,
-    "versionName": "1.0.10.25",
+    "versionCode": 48,
+    "versionName": "1.0.10.26",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Télé : les catégories s'ouvrent en plein écran, la barre de côté disparaît"
+      "Le catalogue reste en mémoire : plus de rechargement à chaque ouverture"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Android TV : bouton « Catégories » en haut, qui ouvre les catégories en plein écran comme sur téléphone, avec le choix Films ou Séries",
-          "La pastille de mise à jour apparaît aussi sur Paramètres, et la mise à jour passe en haut de la liste"
+          "Le catalogue est gardé sur l'appareil : l'app s'ouvre directement dessus",
+          "Paramètres : actualisation automatique toutes les 24 heures, 3 jours, semaine, ou seulement à la main",
+          "Pendant une actualisation, l'ancien catalogue reste affiché"
         ],
         "fixes": [
-          "Android TV : la barre des catégories sur le côté est retirée"
+          "Tri des films moins gourmand en mémoire",
+          "Une panne du fournisseur ne vide plus le catalogue"
         ]
       },
       "en": {
         "new": [
-          "Android TV: a \"Categories\" button at the top opens them in full screen, as on phones, with Movies or Series",
-          "The update dot also shows on Settings, and the update moves to the top of the list"
+          "The catalogue is kept on the device: the app opens straight away",
+          "Settings: automatic refresh every 24 hours, 3 days, week, or manual only",
+          "The previous catalogue stays on screen while refreshing"
         ],
         "fixes": [
-          "Android TV: the side category bar is gone"
+          "Sorting uses less memory",
+          "A provider outage no longer empties the catalogue"
         ]
       },
       "pt": {
         "new": [
-          "Android TV: botão \"Categorias\" em cima, que abre as categorias em ecrã inteiro como no telemóvel, com Filmes ou Séries",
-          "O ponto de atualização aparece também em Definições, e a atualização passa para o topo da lista"
+          "O catálogo fica guardado no aparelho: a app abre logo",
+          "Definições: atualização automática a cada 24 horas, 3 dias, semana, ou só manual",
+          "O catálogo anterior continua visível durante a atualização"
         ],
         "fixes": [
-          "Android TV: a barra lateral de categorias foi retirada"
+          "Ordenação com menos memória",
+          "Uma falha do fornecedor já não esvazia o catálogo"
         ]
       },
       "es": {
         "new": [
-          "Android TV: botón \"Categorías\" arriba, que las abre a pantalla completa como en el teléfono, con Películas o Series",
-          "El punto de actualización aparece también en Ajustes, y la actualización pasa al principio de la lista"
+          "El catálogo se guarda en el dispositivo: la app se abre al momento",
+          "Ajustes: actualización automática cada 24 horas, 3 días, semana, o solo manual",
+          "El catálogo anterior sigue visible durante la actualización"
         ],
         "fixes": [
-          "Android TV: se ha quitado la barra lateral de categorías"
+          "Orden con menos memoria",
+          "Una avería del proveedor ya no vacía el catálogo"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 48,
+        "versionName": "1.0.10.26",
+        "changes": {
+          "fr": {
+            "new": [
+              "Le catalogue est gardé sur l'appareil : l'app s'ouvre directement dessus",
+              "Paramètres : actualisation automatique toutes les 24 heures, 3 jours, semaine, ou seulement à la main",
+              "Pendant une actualisation, l'ancien catalogue reste affiché"
+            ],
+            "fixes": [
+              "Tri des films moins gourmand en mémoire",
+              "Une panne du fournisseur ne vide plus le catalogue"
+            ]
+          },
+          "en": {
+            "new": [
+              "The catalogue is kept on the device: the app opens straight away",
+              "Settings: automatic refresh every 24 hours, 3 days, week, or manual only",
+              "The previous catalogue stays on screen while refreshing"
+            ],
+            "fixes": [
+              "Sorting uses less memory",
+              "A provider outage no longer empties the catalogue"
+            ]
+          },
+          "pt": {
+            "new": [
+              "O catálogo fica guardado no aparelho: a app abre logo",
+              "Definições: atualização automática a cada 24 horas, 3 dias, semana, ou só manual",
+              "O catálogo anterior continua visível durante a atualização"
+            ],
+            "fixes": [
+              "Ordenação com menos memória",
+              "Uma falha do fornecedor já não esvazia o catálogo"
+            ]
+          },
+          "es": {
+            "new": [
+              "El catálogo se guarda en el dispositivo: la app se abre al momento",
+              "Ajustes: actualización automática cada 24 horas, 3 días, semana, o solo manual",
+              "El catálogo anterior sigue visible durante la actualización"
+            ],
+            "fixes": [
+              "Orden con menos memoria",
+              "Una avería del proveedor ya no vacía el catálogo"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 47,
         "versionName": "1.0.10.25",
