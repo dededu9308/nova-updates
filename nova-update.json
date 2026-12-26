@@ -1,46 +1,108 @@
 {
   "tv": {
-    "versionCode": 47,
-    "versionName": "1.0.10.28",
+    "versionCode": 48,
+    "versionName": "1.0.10.29",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone : nouveau design, dans le style de Nova Films"
+      "Onglets Favoris, Chaînes, Match, Catégories ; interface simplifiée ; logos gardés en mémoire"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone : nouveau design, dans le style de Nova Films",
-          "Téléphone : le fond prend les couleurs de la vidéo en cours",
-          "Téléphone : le pays et les réglages sont maintenant en haut à droite"
+          "Nouveaux onglets : Favoris, Chaînes, Match, Catégories",
+          "Paramètres : « Interface simplifiée », avec seulement la liste des chaînes",
+          "Android TV : le choix de la source s'ouvre à gauche, à la place de la liste"
         ],
-        "fixes": []
+        "fixes": [
+          "Match : les logos des équipes restent en mémoire et s'affichent tout de suite",
+          "Android TV : sous la vidéo, la chaîne et le programme en cours de lecture"
+        ]
       },
       "en": {
         "new": [
-          "Phone: new design, in the style of Nova Films",
-          "Phone: the background takes the colors of the current video",
-          "Phone: country and settings are now at the top right"
+          "New tabs: Favorites, Channels, Match, Categories",
+          "Settings: \"Simplified interface\", with only the channel list",
+          "Android TV: the source choice opens on the left, in place of the list"
         ],
-        "fixes": []
+        "fixes": [
+          "Match: team logos are kept and show right away",
+          "Android TV: below the video, the channel and program now playing"
+        ]
       },
       "pt": {
         "new": [
-          "Telemóvel: novo design, no estilo do Nova Films",
-          "Telemóvel: o fundo fica com as cores do vídeo",
-          "Telemóvel: o país e as definições estão agora em cima à direita"
+          "Novos separadores: Favoritos, Canais, Match, Categorias",
+          "Definições: «Interface simplificada», só com a lista de canais",
+          "Android TV: a escolha da fonte abre à esquerda, no lugar da lista"
         ],
-        "fixes": []
+        "fixes": [
+          "Match: os logótipos das equipas ficam guardados e aparecem logo",
+          "Android TV: por baixo do vídeo, o canal e o programa em reprodução"
+        ]
       },
       "es": {
         "new": [
-          "Móvil: nuevo diseño, al estilo de Nova Films",
-          "Móvil: el fondo toma los colores del vídeo",
-          "Móvil: el país y los ajustes están ahora arriba a la derecha"
+          "Nuevas pestañas: Favoritos, Canales, Match, Categorías",
+          "Ajustes: «Interfaz simplificada», solo con la lista de canales",
+          "Android TV: la elección de la fuente se abre a la izquierda, en lugar de la lista"
         ],
-        "fixes": []
+        "fixes": [
+          "Match: los logos de los equipos se guardan y aparecen enseguida",
+          "Android TV: debajo del vídeo, el canal y el programa en reproducción"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 48,
+        "versionName": "1.0.10.29",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouveaux onglets : Favoris, Chaînes, Match, Catégories",
+              "Paramètres : « Interface simplifiée », avec seulement la liste des chaînes",
+              "Android TV : le choix de la source s'ouvre à gauche, à la place de la liste"
+            ],
+            "fixes": [
+              "Match : les logos des équipes restent en mémoire et s'affichent tout de suite",
+              "Android TV : sous la vidéo, la chaîne et le programme en cours de lecture"
+            ]
+          },
+          "en": {
+            "new": [
+              "New tabs: Favorites, Channels, Match, Categories",
+              "Settings: \"Simplified interface\", with only the channel list",
+              "Android TV: the source choice opens on the left, in place of the list"
+            ],
+            "fixes": [
+              "Match: team logos are kept and show right away",
+              "Android TV: below the video, the channel and program now playing"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Novos separadores: Favoritos, Canais, Match, Categorias",
+              "Definições: «Interface simplificada», só com a lista de canais",
+              "Android TV: a escolha da fonte abre à esquerda, no lugar da lista"
+            ],
+            "fixes": [
+              "Match: os logótipos das equipas ficam guardados e aparecem logo",
+              "Android TV: por baixo do vídeo, o canal e o programa em reprodução"
+            ]
+          },
+          "es": {
+            "new": [
+              "Nuevas pestañas: Favoritos, Canales, Match, Categorías",
+              "Ajustes: «Interfaz simplificada», solo con la lista de canales",
+              "Android TV: la elección de la fuente se abre a la izquierda, en lugar de la lista"
+            ],
+            "fixes": [
+              "Match: los logos de los equipos se guardan y aparecen enseguida",
+              "Android TV: debajo del vídeo, el canal y el programa en reproducción"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 47,
         "versionName": "1.0.10.28",
