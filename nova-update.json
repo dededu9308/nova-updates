@@ -1604,59 +1604,69 @@
     ]
   },
   "films": {
-    "versionCode": 44,
-    "versionName": "1.0.10.22",
+    "versionCode": 45,
+    "versionName": "1.0.10.23",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Profil enfant, 24 avatars, catégories plus claires, audio et sous-titres sur télé"
+      "La touche Retour ferme bien la page Audio et sous-titres"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Profil enfant : seulement les films et séries pour enfants",
-          "24 avatars au choix pour les profils",
-          "Android TV : choix de la langue et des sous-titres dans le lecteur",
-          "Catégories de films et de séries bien séparées, classées par sélections, plateformes et genres"
-        ],
+        "new": [],
         "fixes": [
-          "La barre de chargement ne se fige plus"
+          "Android TV : la touche Retour ferme bien la page « Audio et sous-titres » du lecteur"
         ]
       },
       "en": {
-        "new": [
-          "Kids profile: only movies and series for children",
-          "24 profile avatars to choose from",
-          "Android TV: audio language and subtitles in the player",
-          "Movie and series categories clearly separated, sorted by picks, platforms and genres"
-        ],
+        "new": [],
         "fixes": [
-          "The loading bar no longer freezes"
+          "Android TV: the Back button now closes the player's “Audio and subtitles” page"
         ]
       },
       "pt": {
-        "new": [
-          "Perfil infantil: só filmes e séries para crianças",
-          "24 avatares à escolha para os perfis",
-          "Android TV: idioma e legendas no leitor",
-          "Categorias de filmes e de séries bem separadas, por seleções, plataformas e géneros"
-        ],
+        "new": [],
         "fixes": [
-          "A barra de carregamento já não bloqueia"
+          "Android TV: o botão Voltar já fecha a página « Áudio e legendas » do leitor"
         ]
       },
       "es": {
-        "new": [
-          "Perfil infantil: solo películas y series para niños",
-          "24 avatares para elegir en los perfiles",
-          "Android TV: idioma y subtítulos en el reproductor",
-          "Categorías de películas y de series bien separadas, por selecciones, plataformas y géneros"
-        ],
+        "new": [],
         "fixes": [
-          "La barra de carga ya no se bloquea"
+          "Android TV: el botón Atrás ya cierra la página « Audio y subtítulos » del reproductor"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 45,
+        "versionName": "1.0.10.23",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Android TV : la touche Retour ferme bien la page « Audio et sous-titres » du lecteur"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Android TV: the Back button now closes the player's “Audio and subtitles” page"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Android TV: o botão Voltar já fecha a página « Áudio e legendas » do leitor"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Android TV: el botón Atrás ya cierra la página « Audio y subtítulos » del reproductor"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 44,
         "versionName": "1.0.10.22",
