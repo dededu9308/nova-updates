@@ -1604,51 +1604,109 @@
     ]
   },
   "films": {
-    "versionCode": 43,
-    "versionName": "1.0.10.21",
+    "versionCode": 44,
+    "versionName": "1.0.10.22",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Nouvelle animation de démarrage, démarrage corrigé sur téléphone"
+      "Profil enfant, 24 avatars, catégories plus claires, audio et sous-titres sur télé"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouvelle animation de démarrage"
+          "Profil enfant : seulement les films et séries pour enfants",
+          "24 avatars au choix pour les profils",
+          "Android TV : choix de la langue et des sous-titres dans le lecteur",
+          "Catégories de films et de séries bien séparées, classées par sélections, plateformes et genres"
         ],
         "fixes": [
-          "Lecture : moins de mémoire utilisée sur Android TV",
-          "Téléphone : l'app ne démarre plus à l'horizontale"
+          "La barre de chargement ne se fige plus"
         ]
       },
       "en": {
         "new": [
-          "New start animation"
+          "Kids profile: only movies and series for children",
+          "24 profile avatars to choose from",
+          "Android TV: audio language and subtitles in the player",
+          "Movie and series categories clearly separated, sorted by picks, platforms and genres"
         ],
         "fixes": [
-          "Playback: less memory used on Android TV",
-          "Phone: the app no longer starts in landscape"
+          "The loading bar no longer freezes"
         ]
       },
       "pt": {
         "new": [
-          "Nova animação de arranque"
+          "Perfil infantil: só filmes e séries para crianças",
+          "24 avatares à escolha para os perfis",
+          "Android TV: idioma e legendas no leitor",
+          "Categorias de filmes e de séries bem separadas, por seleções, plataformas e géneros"
         ],
         "fixes": [
-          "Leitura: menos memória usada no Android TV",
-          "Telemóvel: a app já não arranca na horizontal"
+          "A barra de carregamento já não bloqueia"
         ]
       },
       "es": {
         "new": [
-          "Nueva animación de inicio"
+          "Perfil infantil: solo películas y series para niños",
+          "24 avatares para elegir en los perfiles",
+          "Android TV: idioma y subtítulos en el reproductor",
+          "Categorías de películas y de series bien separadas, por selecciones, plataformas y géneros"
         ],
         "fixes": [
-          "Reproducción: menos memoria usada en Android TV",
-          "Móvil: la app ya no arranca en horizontal"
+          "La barra de carga ya no se bloquea"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 44,
+        "versionName": "1.0.10.22",
+        "changes": {
+          "fr": {
+            "new": [
+              "Profil enfant : seulement les films et séries pour enfants",
+              "24 avatars au choix pour les profils",
+              "Android TV : choix de la langue et des sous-titres dans le lecteur",
+              "Catégories de films et de séries bien séparées, classées par sélections, plateformes et genres"
+            ],
+            "fixes": [
+              "La barre de chargement ne se fige plus"
+            ]
+          },
+          "en": {
+            "new": [
+              "Kids profile: only movies and series for children",
+              "24 profile avatars to choose from",
+              "Android TV: audio language and subtitles in the player",
+              "Movie and series categories clearly separated, sorted by picks, platforms and genres"
+            ],
+            "fixes": [
+              "The loading bar no longer freezes"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Perfil infantil: só filmes e séries para crianças",
+              "24 avatares à escolha para os perfis",
+              "Android TV: idioma e legendas no leitor",
+              "Categorias de filmes e de séries bem separadas, por seleções, plataformas e géneros"
+            ],
+            "fixes": [
+              "A barra de carregamento já não bloqueia"
+            ]
+          },
+          "es": {
+            "new": [
+              "Perfil infantil: solo películas y series para niños",
+              "24 avatares para elegir en los perfiles",
+              "Android TV: idioma y subtítulos en el reproductor",
+              "Categorías de películas y de series bien separadas, por selecciones, plataformas y géneros"
+            ],
+            "fixes": [
+              "La barra de carga ya no se bloquea"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 43,
         "versionName": "1.0.10.21",
