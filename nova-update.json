@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 71,
-    "versionName": "1.0.10.52",
+    "versionCode": 72,
+    "versionName": "1.0.10.53",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Les matchs se mettent à jour tout seuls dès le lancement"
+      "Télé : Retour ramène à la barre du haut"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Onglet Match : les matchs se mettent à jour tout seuls dès le lancement, plus besoin du bouton « Actualiser »"
+          "Télé : la touche Retour ramène le curseur dans la barre du haut ; un second appui propose de quitter"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Match tab: matches update on their own at launch, no “Refresh” button needed"
+          "TV: Back moves the cursor to the top bar; pressing it again offers to quit"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Separador Jogos: os jogos atualizam-se sozinhos ao abrir a app, sem botão « Atualizar »"
+          "TV: a tecla Voltar leva o cursor para a barra de cima; premir de novo propõe sair"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Pestaña Partidos: los partidos se actualizan solos al abrir la app, sin botón « Actualizar »"
+          "TV: Atrás lleva el cursor a la barra superior; otra pulsación propone salir"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 72,
+        "versionName": "1.0.10.53",
+        "changes": {
+          "fr": {
+            "new": [
+              "Télé : la touche Retour ramène le curseur dans la barre du haut ; un second appui propose de quitter"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "TV: Back moves the cursor to the top bar; pressing it again offers to quit"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "TV: a tecla Voltar leva o cursor para a barra de cima; premir de novo propõe sair"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "TV: Atrás lleva el cursor a la barra superior; otra pulsación propone salir"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 71,
         "versionName": "1.0.10.52",
@@ -2302,43 +2332,93 @@
     ]
   },
   "films": {
-    "versionCode": 60,
-    "versionName": "1.0.10.38",
+    "versionCode": 61,
+    "versionName": "1.0.10.39",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "À l'essai : l'image d'une version avec le son d'une autre"
+      "Son calé automatiquement, 4K plus fluide au départ, Retour vers la barre du haut"
     ],
     "changes": {
       "fr": {
         "new": [
-          "À l'essai (Paramètres > Lecture) : l'image d'une version avec le son d'une autre, par exemple 4K suédoise et son français",
-          "Pendant le film, « Synchroniser le son » règle le décalage entre l'image et le son"
+          "Image et son séparés : l'app essaie de caler le son toute seule, et le bouton « Synchro » permet de l'ajuster",
+          "Télé : la touche Retour ramène le curseur dans la barre du haut ; un second appui propose de quitter"
         ],
-        "fixes": []
+        "fixes": [
+          "Films 4K : départ plus fluide et moins de saccades"
+        ]
       },
       "en": {
         "new": [
-          "Trial (Settings > Playback): picture from one version with sound from another, e.g. Swedish 4K with French audio",
-          "During the film, “Sync audio” adjusts the offset between picture and sound"
+          "Separate picture and sound: the app tries to sync the audio on its own, and a “Synchro” button lets you adjust it",
+          "TV: Back moves the cursor to the top bar; pressing it again offers to quit"
         ],
-        "fixes": []
+        "fixes": [
+          "4K films: smoother start and less stutter"
+        ]
       },
       "pt": {
         "new": [
-          "Em teste (Definições > Reprodução): imagem de uma versão com o som de outra",
-          "Durante o filme, é possível acertar o desfasamento entre imagem e som"
+          "Imagem e som separados: a app tenta acertar o som sozinha, e o botão « Synchro » permite ajustar",
+          "TV: a tecla Voltar leva o cursor para a barra de cima; premir de novo propõe sair"
         ],
-        "fixes": []
+        "fixes": [
+          "Filmes 4K: início mais fluido e menos soluços"
+        ]
       },
       "es": {
         "new": [
-          "En prueba (Ajustes > Reproducción): imagen de una versión con el sonido de otra",
-          "Durante la película se puede ajustar el desfase entre imagen y sonido"
+          "Imagen y sonido separados: la app intenta sincronizar el sonido sola, y el botón « Synchro » permite ajustarlo",
+          "TV: Atrás lleva el cursor a la barra superior; otra pulsación propone salir"
         ],
-        "fixes": []
+        "fixes": [
+          "Películas 4K: inicio más fluido y menos tirones"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 61,
+        "versionName": "1.0.10.39",
+        "changes": {
+          "fr": {
+            "new": [
+              "Image et son séparés : l'app essaie de caler le son toute seule, et le bouton « Synchro » permet de l'ajuster",
+              "Télé : la touche Retour ramène le curseur dans la barre du haut ; un second appui propose de quitter"
+            ],
+            "fixes": [
+              "Films 4K : départ plus fluide et moins de saccades"
+            ]
+          },
+          "en": {
+            "new": [
+              "Separate picture and sound: the app tries to sync the audio on its own, and a “Synchro” button lets you adjust it",
+              "TV: Back moves the cursor to the top bar; pressing it again offers to quit"
+            ],
+            "fixes": [
+              "4K films: smoother start and less stutter"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Imagem e som separados: a app tenta acertar o som sozinha, e o botão « Synchro » permite ajustar",
+              "TV: a tecla Voltar leva o cursor para a barra de cima; premir de novo propõe sair"
+            ],
+            "fixes": [
+              "Filmes 4K: início mais fluido e menos soluços"
+            ]
+          },
+          "es": {
+            "new": [
+              "Imagen y sonido separados: la app intenta sincronizar el sonido sola, y el botón « Synchro » permite ajustarlo",
+              "TV: Atrás lleva el cursor a la barra superior; otra pulsación propone salir"
+            ],
+            "fixes": [
+              "Películas 4K: inicio más fluido y menos tirones"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 60,
         "versionName": "1.0.10.38",
