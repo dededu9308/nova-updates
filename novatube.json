@@ -2,6 +2,39 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.13": {
+    "versionCode": 2506,
+    "changelog": [
+      "Téléphone et tablette : nouvelle page de chaîne, avec bannière, photo, nombre d'abonnés et bouton S'abonner",
+      "Onglets Accueil, Vidéos, Shorts, En direct et Playlists",
+      "Tri des vidéos : plus récentes, populaires ou plus anciennes",
+      "Recherche dans la chaîne"
+    ],
+    "changelog_fr": [
+      "Téléphone et tablette : nouvelle page de chaîne, avec bannière, photo, nombre d'abonnés et bouton S'abonner",
+      "Onglets Accueil, Vidéos, Shorts, En direct et Playlists",
+      "Tri des vidéos : plus récentes, populaires ou plus anciennes",
+      "Recherche dans la chaîne"
+    ],
+    "changelog_en": [
+      "Phone and tablet: new channel page, with banner, picture, subscriber count and Subscribe button",
+      "Home, Videos, Shorts, Live and Playlists tabs",
+      "Sort videos: latest, popular or oldest",
+      "Search within the channel"
+    ],
+    "changelog_pt": [
+      "Telemóvel e tablet: nova página de canal, com faixa, foto, número de subscritores e botão Subscrever",
+      "Separadores Início, Vídeos, Shorts, Em direto e Playlists",
+      "Ordenar os vídeos: mais recentes, populares ou mais antigos",
+      "Pesquisa dentro do canal"
+    ],
+    "changelog_es": [
+      "Móvil y tableta: nueva página de canal, con banner, foto, número de suscriptores y botón Suscribirse",
+      "Pestañas Inicio, Vídeos, Shorts, En directo y Listas",
+      "Ordenar los vídeos: más recientes, populares o más antiguos",
+      "Búsqueda dentro del canal"
+    ]
+  },
   "1.0.12": {
     "versionCode": 2505,
     "changelog": [
