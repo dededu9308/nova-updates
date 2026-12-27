@@ -1,50 +1,68 @@
 {
   "tv": {
-    "versionCode": 64,
-    "versionName": "1.0.10.45",
+    "versionCode": 65,
+    "versionName": "1.0.10.46",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "La petite vidéo grandit jusqu'au plein écran, et revient à sa place."
+      "Zoom entre le menu et le plein écran plus fluide, sans saut d'image."
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Télé : zoom entre la petite vidéo et le plein écran",
-          "Télé : fondu depuis Match et Catégories"
-        ],
+        "new": [],
         "fixes": [
-          "Télé : l'image n'est plus coupée en changeant d'écran"
+          "Zoom entre le menu et le plein écran plus fluide, sans saut d'image"
         ]
       },
       "en": {
-        "new": [
-          "TV: zoom between the small video and full screen",
-          "TV: fade from Matches and Categories"
-        ],
+        "new": [],
         "fixes": [
-          "TV: the picture is no longer cut when switching screens"
+          "Smoother zoom between the menu and full screen, without picture jumps"
         ]
       },
       "pt": {
-        "new": [
-          "TV: zoom entre o vídeo pequeno e o ecrã inteiro",
-          "TV: transição suave a partir de Jogos e Categorias"
-        ],
+        "new": [],
         "fixes": [
-          "TV: a imagem já não é cortada ao mudar de ecrã"
+          "Zoom entre o menu e o ecrã inteiro mais fluido, sem saltos de imagem"
         ]
       },
       "es": {
-        "new": [
-          "TV: zoom entre el vídeo pequeño y la pantalla completa",
-          "TV: transición suave desde Partidos y Categorías"
-        ],
+        "new": [],
         "fixes": [
-          "TV: la imagen ya no se corta al cambiar de pantalla"
+          "Zoom entre el menú y la pantalla completa más fluido, sin saltos de imagen"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 65,
+        "versionName": "1.0.10.46",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Zoom entre le menu et le plein écran plus fluide, sans saut d'image"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Smoother zoom between the menu and full screen, without picture jumps"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Zoom entre o menu e o ecrã inteiro mais fluido, sem saltos de imagem"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Zoom entre el menú y la pantalla completa más fluido, sin saltos de imagen"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 64,
         "versionName": "1.0.10.45",
