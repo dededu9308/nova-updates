@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 70,
-    "versionName": "1.0.10.51",
+    "versionCode": 71,
+    "versionName": "1.0.10.52",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Télé : nouvelle barre du haut avec des icônes"
+      "Les matchs se mettent à jour tout seuls dès le lancement"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Télé : nouvelle barre du haut, avec des icônes animées et la recherche à part"
+          "Onglet Match : les matchs se mettent à jour tout seuls dès le lancement, plus besoin du bouton « Actualiser »"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "TV: new top bar, with animated icons and a separate search button"
+          "Match tab: matches update on their own at launch, no “Refresh” button needed"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "TV: nova barra superior, com ícones animados e a pesquisa à parte"
+          "Separador Jogos: os jogos atualizam-se sozinhos ao abrir a app, sem botão « Atualizar »"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "TV: nueva barra superior, con iconos animados y la búsqueda aparte"
+          "Pestaña Partidos: los partidos se actualizan solos al abrir la app, sin botón « Actualizar »"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 71,
+        "versionName": "1.0.10.52",
+        "changes": {
+          "fr": {
+            "new": [
+              "Onglet Match : les matchs se mettent à jour tout seuls dès le lancement, plus besoin du bouton « Actualiser »"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Match tab: matches update on their own at launch, no “Refresh” button needed"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Separador Jogos: os jogos atualizam-se sozinhos ao abrir a app, sem botão « Atualizar »"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Pestaña Partidos: los partidos se actualizan solos al abrir la app, sin botón « Actualizar »"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 70,
         "versionName": "1.0.10.51",
@@ -2272,47 +2302,77 @@
     ]
   },
   "films": {
-    "versionCode": 59,
-    "versionName": "1.0.10.37",
+    "versionCode": 60,
+    "versionName": "1.0.10.38",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Passage entre Films et Séries plus fluide, nouvelle barre du haut sur télé"
+      "À l'essai : l'image d'une version avec le son d'une autre"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Télé : nouvelle barre du haut, avec des icônes animées et la recherche à part"
+          "À l'essai (Paramètres > Lecture) : l'image d'une version avec le son d'une autre, par exemple 4K suédoise et son français",
+          "Pendant le film, « Synchroniser le son » règle le décalage entre l'image et le son"
         ],
-        "fixes": [
-          "Téléphone : passage entre Films, Séries et Favoris fluide, sans à-coup"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "TV: new top bar, with animated icons and a separate search button"
+          "Trial (Settings > Playback): picture from one version with sound from another, e.g. Swedish 4K with French audio",
+          "During the film, “Sync audio” adjusts the offset between picture and sound"
         ],
-        "fixes": [
-          "Phone: smooth switching between Movies, Series and Favourites"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "TV: nova barra superior, com ícones animados e a pesquisa à parte"
+          "Em teste (Definições > Reprodução): imagem de uma versão com o som de outra",
+          "Durante o filme, é possível acertar o desfasamento entre imagem e som"
         ],
-        "fixes": [
-          "Telemóvel: passagem fluida entre Filmes, Séries e Favoritos"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "TV: nueva barra superior, con iconos animados y la búsqueda aparte"
+          "En prueba (Ajustes > Reproducción): imagen de una versión con el sonido de otra",
+          "Durante la película se puede ajustar el desfase entre imagen y sonido"
         ],
-        "fixes": [
-          "Móvil: paso fluido entre Películas, Series y Favoritos"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 60,
+        "versionName": "1.0.10.38",
+        "changes": {
+          "fr": {
+            "new": [
+              "À l'essai (Paramètres > Lecture) : l'image d'une version avec le son d'une autre, par exemple 4K suédoise et son français",
+              "Pendant le film, « Synchroniser le son » règle le décalage entre l'image et le son"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Trial (Settings > Playback): picture from one version with sound from another, e.g. Swedish 4K with French audio",
+              "During the film, “Sync audio” adjusts the offset between picture and sound"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Em teste (Definições > Reprodução): imagem de uma versão com o som de outra",
+              "Durante o filme, é possível acertar o desfasamento entre imagem e som"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "En prueba (Ajustes > Reproducción): imagen de una versión con el sonido de otra",
+              "Durante la película se puede ajustar el desfase entre imagen y sonido"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 59,
         "versionName": "1.0.10.37",
