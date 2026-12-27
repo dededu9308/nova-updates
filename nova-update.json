@@ -1,42 +1,68 @@
 {
   "tv": {
-    "versionCode": 68,
-    "versionName": "1.0.10.49",
+    "versionCode": 69,
+    "versionName": "1.0.10.50",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone : nouvelle barre flottante et transitions fluides"
+      "Nouvelles couleurs, plus sobres"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone : nouvelle barre de navigation flottante, avec la recherche à part",
-          "Téléphone : transitions fluides entre les menus, les paramètres et les fenêtres"
+          "Nouvelles couleurs : interface neutre et épurée, en gris et blanc"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "Phone: new floating navigation bar, with a separate search button",
-          "Phone: smooth transitions between menus, settings and windows"
+          "New colours: clean, neutral interface in grey and white"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Telemóvel: nova barra de navegação flutuante, com a pesquisa à parte",
-          "Telemóvel: transições fluidas entre menus, definições e janelas"
+          "Novas cores: interface neutra e depurada, em cinzento e branco"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Móvil: nueva barra de navegación flotante, con la búsqueda aparte",
-          "Móvil: transiciones fluidas entre menús, ajustes y ventanas"
+          "Nuevos colores: interfaz neutra y depurada, en gris y blanco"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 69,
+        "versionName": "1.0.10.50",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelles couleurs : interface neutre et épurée, en gris et blanc"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "New colours: clean, neutral interface in grey and white"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Novas cores: interface neutra e depurada, em cinzento e branco"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Nuevos colores: interfaz neutra y depurada, en gris y blanco"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 68,
         "versionName": "1.0.10.49",
@@ -2216,59 +2242,77 @@
     ]
   },
   "films": {
-    "versionCode": 57,
-    "versionName": "1.0.10.35",
+    "versionCode": 58,
+    "versionName": "1.0.10.36",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Favoris réunis, nouvelle barre et transitions fluides sur téléphone"
+      "Nouvelles couleurs, plus sobres ; Catégories dans la barre du bas"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Onglet Favoris : films et séries réunis, avec un filtre",
-          "Téléphone : nouvelle barre de navigation flottante, avec la recherche à part",
-          "Téléphone : transitions fluides entre les menus",
-          "Téléphone : bouton retour dans les catégories"
+          "Nouvelles couleurs : interface neutre et épurée, en gris et blanc",
+          "Téléphone : Catégories dans la barre du bas"
         ],
-        "fixes": [
-          "Les favoris n'ajoutent plus de rangée dans Films et Séries"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Favourites tab: movies and series together, with a filter",
-          "Phone: new floating navigation bar, with a separate search button",
-          "Phone: smooth transitions between menus",
-          "Phone: back button in categories"
+          "New colours: clean, neutral interface in grey and white",
+          "Phone: Categories in the bottom bar"
         ],
-        "fixes": [
-          "Favourites no longer add a row in Movies and Series"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Separador Favoritos: filmes e séries juntos, com um filtro",
-          "Telemóvel: nova barra de navegação flutuante, com a pesquisa à parte",
-          "Telemóvel: transições fluidas entre menus",
-          "Telemóvel: botão voltar nas categorias"
+          "Novas cores: interface neutra e depurada, em cinzento e branco",
+          "Telemóvel: Categorias na barra inferior"
         ],
-        "fixes": [
-          "Os favoritos já não acrescentam uma linha em Filmes e Séries"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Pestaña Favoritos: películas y series juntas, con un filtro",
-          "Móvil: nueva barra de navegación flotante, con la búsqueda aparte",
-          "Móvil: transiciones fluidas entre menús",
-          "Móvil: botón volver en las categorías"
+          "Nuevos colores: interfaz neutra y depurada, en gris y blanco",
+          "Móvil: Categorías en la barra inferior"
         ],
-        "fixes": [
-          "Los favoritos ya no añaden una fila en Películas y Series"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 58,
+        "versionName": "1.0.10.36",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouvelles couleurs : interface neutre et épurée, en gris et blanc",
+              "Téléphone : Catégories dans la barre du bas"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "New colours: clean, neutral interface in grey and white",
+              "Phone: Categories in the bottom bar"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Novas cores: interface neutra e depurada, em cinzento e branco",
+              "Telemóvel: Categorias na barra inferior"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Nuevos colores: interfaz neutra y depurada, en gris y blanco",
+              "Móvil: Categorías en la barra inferior"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 57,
         "versionName": "1.0.10.35",
