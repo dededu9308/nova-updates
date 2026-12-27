@@ -2,6 +2,44 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.12": {
+    "versionCode": 2505,
+    "changelog": [
+      "Tous les Shorts s'ouvrent dans le lecteur vertical, où qu'ils soient : accueil, recherche, historique, chaînes",
+      "Téléphone : le mode horizontal est réparé, et les Shorts restent toujours à la verticale",
+      "Téléphone : le bouton du profil affiche votre compte et les paramètres, il ne déconnecte plus",
+      "Un son à l'ouverture, et une fenêtre de confirmation avant de quitter",
+      "Logo mieux intégré, boutons de l'aperçu plus discrets"
+    ],
+    "changelog_fr": [
+      "Tous les Shorts s'ouvrent dans le lecteur vertical, où qu'ils soient : accueil, recherche, historique, chaînes",
+      "Téléphone : le mode horizontal est réparé, et les Shorts restent toujours à la verticale",
+      "Téléphone : le bouton du profil affiche votre compte et les paramètres, il ne déconnecte plus",
+      "Un son à l'ouverture, et une fenêtre de confirmation avant de quitter",
+      "Logo mieux intégré, boutons de l'aperçu plus discrets"
+    ],
+    "changelog_en": [
+      "All Shorts open in the vertical player, wherever they are: home, search, history, channels",
+      "Phone: landscape mode is fixed, and Shorts always stay vertical",
+      "Phone: the profile button shows your account and the settings, it no longer signs you out",
+      "A sound at startup, and a confirmation window before leaving",
+      "Better integrated logo, more discreet preview buttons"
+    ],
+    "changelog_pt": [
+      "Todos os Shorts abrem no leitor vertical, onde quer que estejam: início, pesquisa, histórico, canais",
+      "Telemóvel: o modo horizontal foi corrigido e os Shorts ficam sempre na vertical",
+      "Telemóvel: o botão do perfil mostra a sua conta e as definições, já não termina a sessão",
+      "Um som na abertura e uma janela de confirmação antes de sair",
+      "Logótipo mais bem integrado, botões da pré-visualização mais discretos"
+    ],
+    "changelog_es": [
+      "Todos los Shorts se abren en el reproductor vertical, estén donde estén: inicio, búsqueda, historial, canales",
+      "Móvil: el modo horizontal está arreglado y los Shorts siempre se quedan en vertical",
+      "Móvil: el botón del perfil muestra tu cuenta y los ajustes, ya no cierra la sesión",
+      "Un sonido al abrir y una ventana de confirmación antes de salir",
+      "Logotipo mejor integrado, botones de la vista previa más discretos"
+    ]
+  },
   "1.0.11": {
     "versionCode": 2504,
     "changelog": [
