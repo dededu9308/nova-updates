@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 69,
-    "versionName": "1.0.10.50",
+    "versionCode": 70,
+    "versionName": "1.0.10.51",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Nouvelles couleurs, plus sobres"
+      "Télé : nouvelle barre du haut avec des icônes"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouvelles couleurs : interface neutre et épurée, en gris et blanc"
+          "Télé : nouvelle barre du haut, avec des icônes animées et la recherche à part"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "New colours: clean, neutral interface in grey and white"
+          "TV: new top bar, with animated icons and a separate search button"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "Novas cores: interface neutra e depurada, em cinzento e branco"
+          "TV: nova barra superior, com ícones animados e a pesquisa à parte"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "Nuevos colores: interfaz neutra y depurada, en gris y blanco"
+          "TV: nueva barra superior, con iconos animados y la búsqueda aparte"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 70,
+        "versionName": "1.0.10.51",
+        "changes": {
+          "fr": {
+            "new": [
+              "Télé : nouvelle barre du haut, avec des icônes animées et la recherche à part"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "TV: new top bar, with animated icons and a separate search button"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "TV: nova barra superior, com ícones animados e a pesquisa à parte"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "TV: nueva barra superior, con iconos animados y la búsqueda aparte"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 69,
         "versionName": "1.0.10.50",
@@ -2242,43 +2272,85 @@
     ]
   },
   "films": {
-    "versionCode": 58,
-    "versionName": "1.0.10.36",
+    "versionCode": 59,
+    "versionName": "1.0.10.37",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Nouvelles couleurs, plus sobres ; Catégories dans la barre du bas"
+      "Passage entre Films et Séries plus fluide, nouvelle barre du haut sur télé"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouvelles couleurs : interface neutre et épurée, en gris et blanc",
-          "Téléphone : Catégories dans la barre du bas"
+          "Télé : nouvelle barre du haut, avec des icônes animées et la recherche à part"
         ],
-        "fixes": []
+        "fixes": [
+          "Téléphone : passage entre Films, Séries et Favoris fluide, sans à-coup"
+        ]
       },
       "en": {
         "new": [
-          "New colours: clean, neutral interface in grey and white",
-          "Phone: Categories in the bottom bar"
+          "TV: new top bar, with animated icons and a separate search button"
         ],
-        "fixes": []
+        "fixes": [
+          "Phone: smooth switching between Movies, Series and Favourites"
+        ]
       },
       "pt": {
         "new": [
-          "Novas cores: interface neutra e depurada, em cinzento e branco",
-          "Telemóvel: Categorias na barra inferior"
+          "TV: nova barra superior, com ícones animados e a pesquisa à parte"
         ],
-        "fixes": []
+        "fixes": [
+          "Telemóvel: passagem fluida entre Filmes, Séries e Favoritos"
+        ]
       },
       "es": {
         "new": [
-          "Nuevos colores: interfaz neutra y depurada, en gris y blanco",
-          "Móvil: Categorías en la barra inferior"
+          "TV: nueva barra superior, con iconos animados y la búsqueda aparte"
         ],
-        "fixes": []
+        "fixes": [
+          "Móvil: paso fluido entre Películas, Series y Favoritos"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 59,
+        "versionName": "1.0.10.37",
+        "changes": {
+          "fr": {
+            "new": [
+              "Télé : nouvelle barre du haut, avec des icônes animées et la recherche à part"
+            ],
+            "fixes": [
+              "Téléphone : passage entre Films, Séries et Favoris fluide, sans à-coup"
+            ]
+          },
+          "en": {
+            "new": [
+              "TV: new top bar, with animated icons and a separate search button"
+            ],
+            "fixes": [
+              "Phone: smooth switching between Movies, Series and Favourites"
+            ]
+          },
+          "pt": {
+            "new": [
+              "TV: nova barra superior, com ícones animados e a pesquisa à parte"
+            ],
+            "fixes": [
+              "Telemóvel: passagem fluida entre Filmes, Séries e Favoritos"
+            ]
+          },
+          "es": {
+            "new": [
+              "TV: nueva barra superior, con iconos animados y la búsqueda aparte"
+            ],
+            "fixes": [
+              "Móvil: paso fluido entre Películas, Series y Favoritos"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 58,
         "versionName": "1.0.10.36",
