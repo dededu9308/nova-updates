@@ -1,38 +1,116 @@
 {
   "tv": {
-    "versionCode": 65,
-    "versionName": "1.0.10.46",
+    "versionCode": 66,
+    "versionName": "1.0.10.47",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Zoom entre le menu et le plein écran plus fluide, sans saut d'image."
+      "Mode léger pour les télés lentes, ordre des qualités, confirmation avant de quitter."
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Paramètres avancés : désactiver les animations, choisir l'ordre des qualités",
+          "Au démarrage : première chaîne, dernière chaîne regardée ou menu",
+          "Interface simplifiée vraiment allégée (ni matchs, ni catégories)",
+          "Confirmation avant de quitter"
+        ],
         "fixes": [
-          "Zoom entre le menu et le plein écran plus fluide, sans saut d'image"
+          "Pastille de mise à jour et bouton Source bien affichés",
+          "Même logo partout"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "Advanced settings: turn off animations, choose the quality order",
+          "At startup: first channel, last watched channel or menu",
+          "Simplified interface is now truly lighter (no matches, no categories)",
+          "Confirmation before quitting"
+        ],
         "fixes": [
-          "Smoother zoom between the menu and full screen, without picture jumps"
+          "Update dot and Source button displayed properly",
+          "Same logo everywhere"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Definições avançadas: desativar animações, escolher a ordem das qualidades",
+          "Ao iniciar: primeiro canal, último canal visto ou menu",
+          "Interface simplificada mais leve (sem jogos nem categorias)",
+          "Confirmação antes de sair"
+        ],
         "fixes": [
-          "Zoom entre o menu e o ecrã inteiro mais fluido, sem saltos de imagem"
+          "Ponto de atualização e botão Fonte bem apresentados",
+          "O mesmo logótipo em todo o lado"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Ajustes avanzados: desactivar animaciones, elegir el orden de las calidades",
+          "Al iniciar: primer canal, último canal visto o menú",
+          "Interfaz simplificada más ligera (sin partidos ni categorías)",
+          "Confirmación antes de salir"
+        ],
         "fixes": [
-          "Zoom entre el menú y la pantalla completa más fluido, sin saltos de imagen"
+          "Punto de actualización y botón Fuente bien mostrados",
+          "El mismo logotipo en todas partes"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 66,
+        "versionName": "1.0.10.47",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres avancés : désactiver les animations, choisir l'ordre des qualités",
+              "Au démarrage : première chaîne, dernière chaîne regardée ou menu",
+              "Interface simplifiée vraiment allégée (ni matchs, ni catégories)",
+              "Confirmation avant de quitter"
+            ],
+            "fixes": [
+              "Pastille de mise à jour et bouton Source bien affichés",
+              "Même logo partout"
+            ]
+          },
+          "en": {
+            "new": [
+              "Advanced settings: turn off animations, choose the quality order",
+              "At startup: first channel, last watched channel or menu",
+              "Simplified interface is now truly lighter (no matches, no categories)",
+              "Confirmation before quitting"
+            ],
+            "fixes": [
+              "Update dot and Source button displayed properly",
+              "Same logo everywhere"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Definições avançadas: desativar animações, escolher a ordem das qualidades",
+              "Ao iniciar: primeiro canal, último canal visto ou menu",
+              "Interface simplificada mais leve (sem jogos nem categorias)",
+              "Confirmação antes de sair"
+            ],
+            "fixes": [
+              "Ponto de atualização e botão Fonte bem apresentados",
+              "O mesmo logótipo em todo o lado"
+            ]
+          },
+          "es": {
+            "new": [
+              "Ajustes avanzados: desactivar animaciones, elegir el orden de las calidades",
+              "Al iniciar: primer canal, último canal visto o menú",
+              "Interfaz simplificada más ligera (sin partidos ni categorías)",
+              "Confirmación antes de salir"
+            ],
+            "fixes": [
+              "Punto de actualización y botón Fuente bien mostrados",
+              "El mismo logotipo en todas partes"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 65,
         "versionName": "1.0.10.46",
@@ -2070,55 +2148,117 @@
     ]
   },
   "films": {
-    "versionCode": 54,
-    "versionName": "1.0.10.32",
+    "versionCode": 55,
+    "versionName": "1.0.10.33",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Catalogue gardé en mémoire, qualité sur les affiches, lecteur plus simple."
+      "Recherche dans les films et les séries, défilement plus fluide, confirmation avant de quitter."
     ],
     "changes": {
       "fr": {
         "new": [
-          "Qualité affichée sur les affiches : SD, HD, FHD ou 4K",
-          "Lecteur : boutons Qualité, Audio et Sous-titres séparés"
+          "Recherche dans les films et les séries, avec un filtre",
+          "Paramètres avancés : désactiver les animations, choisir l'ordre des qualités",
+          "Confirmation avant de quitter"
         ],
         "fixes": [
-          "Le catalogue n'est plus retéléchargé à chaque ouverture",
-          "Défilement plus fluide, même en allant vite"
+          "Défilement plus fluide dans tous les sens",
+          "L'arrière-plan attend un peu plus avant de changer",
+          "Même logo partout"
         ]
       },
       "en": {
         "new": [
-          "Quality shown on posters: SD, HD, FHD or 4K",
-          "Player: separate Quality, Audio and Subtitles buttons"
+          "Search in movies and series, with a filter",
+          "Advanced settings: turn off animations, choose the quality order",
+          "Confirmation before quitting"
         ],
         "fixes": [
-          "The catalogue is no longer downloaded again at every launch",
-          "Smoother scrolling, even when going fast"
+          "Smoother scrolling in every direction",
+          "The background waits a little longer before changing",
+          "Same logo everywhere"
         ]
       },
       "pt": {
         "new": [
-          "Qualidade nos cartazes: SD, HD, FHD ou 4K",
-          "Leitor: botões Qualidade, Áudio e Legendas separados"
+          "Pesquisa em filmes e séries, com filtro",
+          "Definições avançadas: desativar animações, escolher a ordem das qualidades",
+          "Confirmação antes de sair"
         ],
         "fixes": [
-          "O catálogo já não é descarregado a cada abertura",
-          "Navegação mais fluida, mesmo depressa"
+          "Navegação mais fluida em todas as direções",
+          "O fundo espera um pouco mais antes de mudar",
+          "O mesmo logótipo em todo o lado"
         ]
       },
       "es": {
         "new": [
-          "Calidad en los carteles: SD, HD, FHD o 4K",
-          "Reproductor: botones Calidad, Audio y Subtítulos separados"
+          "Búsqueda en películas y series, con filtro",
+          "Ajustes avanzados: desactivar animaciones, elegir el orden de las calidades",
+          "Confirmación antes de salir"
         ],
         "fixes": [
-          "El catálogo ya no se descarga en cada apertura",
-          "Desplazamiento más fluido, incluso rápido"
+          "Desplazamiento más fluido en todas las direcciones",
+          "El fondo espera un poco más antes de cambiar",
+          "El mismo logotipo en todas partes"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 55,
+        "versionName": "1.0.10.33",
+        "changes": {
+          "fr": {
+            "new": [
+              "Recherche dans les films et les séries, avec un filtre",
+              "Paramètres avancés : désactiver les animations, choisir l'ordre des qualités",
+              "Confirmation avant de quitter"
+            ],
+            "fixes": [
+              "Défilement plus fluide dans tous les sens",
+              "L'arrière-plan attend un peu plus avant de changer",
+              "Même logo partout"
+            ]
+          },
+          "en": {
+            "new": [
+              "Search in movies and series, with a filter",
+              "Advanced settings: turn off animations, choose the quality order",
+              "Confirmation before quitting"
+            ],
+            "fixes": [
+              "Smoother scrolling in every direction",
+              "The background waits a little longer before changing",
+              "Same logo everywhere"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Pesquisa em filmes e séries, com filtro",
+              "Definições avançadas: desativar animações, escolher a ordem das qualidades",
+              "Confirmação antes de sair"
+            ],
+            "fixes": [
+              "Navegação mais fluida em todas as direções",
+              "O fundo espera um pouco mais antes de mudar",
+              "O mesmo logótipo em todo o lado"
+            ]
+          },
+          "es": {
+            "new": [
+              "Búsqueda en películas y series, con filtro",
+              "Ajustes avanzados: desactivar animaciones, elegir el orden de las calidades",
+              "Confirmación antes de salir"
+            ],
+            "fixes": [
+              "Desplazamiento más fluido en todas las direcciones",
+              "El fondo espera un poco más antes de cambiar",
+              "El mismo logotipo en todas partes"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 54,
         "versionName": "1.0.10.32",
