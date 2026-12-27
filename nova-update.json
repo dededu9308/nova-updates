@@ -1,62 +1,76 @@
 {
   "tv": {
-    "versionCode": 67,
-    "versionName": "1.0.10.48",
+    "versionCode": 68,
+    "versionName": "1.0.10.49",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Paramètres refaits, plusieurs serveurs, source par défaut par chaîne"
+      "Téléphone : nouvelle barre flottante et transitions fluides"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres refaits : catégories claires et choix dans une liste",
-          "Plusieurs serveurs enregistrés, avec un nom, pour passer de l'un à l'autre",
-          "Source par défaut par chaîne : maintenir OK sur une source",
-          "Favoris à côté de Chaînes, sans recharger la vidéo",
-          "Qualités : 4K, Full HD, HD puis SD"
+          "Téléphone : nouvelle barre de navigation flottante, avec la recherche à part",
+          "Téléphone : transitions fluides entre les menus, les paramètres et les fenêtres"
         ],
-        "fixes": [
-          "Un seul appui sur Retour pour fermer les paramètres"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Redesigned settings: clear categories and lists to choose from",
-          "Save several servers, with a name, and switch between them",
-          "Default source per channel: hold OK on a source",
-          "Favourites next to Channels, without reloading the video",
-          "Quality order: 4K, Full HD, HD, then SD"
+          "Phone: new floating navigation bar, with a separate search button",
+          "Phone: smooth transitions between menus, settings and windows"
         ],
-        "fixes": [
-          "A single press on Back closes the settings"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Definições renovadas: categorias claras e escolha numa lista",
-          "Vários servidores guardados, com nome, para mudar de um para outro",
-          "Fonte predefinida por canal: manter OK numa fonte",
-          "Favoritos ao lado de Canais, sem recarregar o vídeo",
-          "Qualidades: 4K, Full HD, HD e depois SD"
+          "Telemóvel: nova barra de navegação flutuante, com a pesquisa à parte",
+          "Telemóvel: transições fluidas entre menus, definições e janelas"
         ],
-        "fixes": [
-          "Basta premir Voltar uma vez para fechar as definições"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Ajustes renovados: categorías claras y elección en una lista",
-          "Varios servidores guardados, con nombre, para pasar de uno a otro",
-          "Fuente predeterminada por canal: mantener OK en una fuente",
-          "Favoritos junto a Canales, sin recargar el vídeo",
-          "Calidades: 4K, Full HD, HD y luego SD"
+          "Móvil: nueva barra de navegación flotante, con la búsqueda aparte",
+          "Móvil: transiciones fluidas entre menús, ajustes y ventanas"
         ],
-        "fixes": [
-          "Una sola pulsación de Atrás cierra los ajustes"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 68,
+        "versionName": "1.0.10.49",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone : nouvelle barre de navigation flottante, avec la recherche à part",
+              "Téléphone : transitions fluides entre les menus, les paramètres et les fenêtres"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone: new floating navigation bar, with a separate search button",
+              "Phone: smooth transitions between menus, settings and windows"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel: nova barra de navegação flutuante, com a pesquisa à parte",
+              "Telemóvel: transições fluidas entre menus, definições e janelas"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Móvil: nueva barra de navegación flotante, con la búsqueda aparte",
+              "Móvil: transiciones fluidas entre menús, ajustes y ventanas"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 67,
         "versionName": "1.0.10.48",
@@ -2202,55 +2216,109 @@
     ]
   },
   "films": {
-    "versionCode": 56,
-    "versionName": "1.0.10.34",
+    "versionCode": 57,
+    "versionName": "1.0.10.35",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Paramètres refaits et plusieurs serveurs"
+      "Favoris réunis, nouvelle barre et transitions fluides sur téléphone"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres refaits : catégories claires et choix dans une liste",
-          "Plusieurs serveurs enregistrés, avec un nom, pour passer de l'un à l'autre",
-          "Profils modifiables depuis les paramètres"
+          "Onglet Favoris : films et séries réunis, avec un filtre",
+          "Téléphone : nouvelle barre de navigation flottante, avec la recherche à part",
+          "Téléphone : transitions fluides entre les menus",
+          "Téléphone : bouton retour dans les catégories"
         ],
         "fixes": [
-          "Un seul appui sur Retour pour fermer les paramètres"
+          "Les favoris n'ajoutent plus de rangée dans Films et Séries"
         ]
       },
       "en": {
         "new": [
-          "Redesigned settings: clear categories and lists to choose from",
-          "Save several servers, with a name, and switch between them",
-          "Edit profiles from the settings"
+          "Favourites tab: movies and series together, with a filter",
+          "Phone: new floating navigation bar, with a separate search button",
+          "Phone: smooth transitions between menus",
+          "Phone: back button in categories"
         ],
         "fixes": [
-          "A single press on Back closes the settings"
+          "Favourites no longer add a row in Movies and Series"
         ]
       },
       "pt": {
         "new": [
-          "Definições renovadas: categorias claras e escolha numa lista",
-          "Vários servidores guardados, com nome, para mudar de um para outro",
-          "Perfis editáveis nas definições"
+          "Separador Favoritos: filmes e séries juntos, com um filtro",
+          "Telemóvel: nova barra de navegação flutuante, com a pesquisa à parte",
+          "Telemóvel: transições fluidas entre menus",
+          "Telemóvel: botão voltar nas categorias"
         ],
         "fixes": [
-          "Basta premir Voltar uma vez para fechar as definições"
+          "Os favoritos já não acrescentam uma linha em Filmes e Séries"
         ]
       },
       "es": {
         "new": [
-          "Ajustes renovados: categorías claras y elección en una lista",
-          "Varios servidores guardados, con nombre, para pasar de uno a otro",
-          "Perfiles editables desde los ajustes"
+          "Pestaña Favoritos: películas y series juntas, con un filtro",
+          "Móvil: nueva barra de navegación flotante, con la búsqueda aparte",
+          "Móvil: transiciones fluidas entre menús",
+          "Móvil: botón volver en las categorías"
         ],
         "fixes": [
-          "Una sola pulsación de Atrás cierra los ajustes"
+          "Los favoritos ya no añaden una fila en Películas y Series"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 57,
+        "versionName": "1.0.10.35",
+        "changes": {
+          "fr": {
+            "new": [
+              "Onglet Favoris : films et séries réunis, avec un filtre",
+              "Téléphone : nouvelle barre de navigation flottante, avec la recherche à part",
+              "Téléphone : transitions fluides entre les menus",
+              "Téléphone : bouton retour dans les catégories"
+            ],
+            "fixes": [
+              "Les favoris n'ajoutent plus de rangée dans Films et Séries"
+            ]
+          },
+          "en": {
+            "new": [
+              "Favourites tab: movies and series together, with a filter",
+              "Phone: new floating navigation bar, with a separate search button",
+              "Phone: smooth transitions between menus",
+              "Phone: back button in categories"
+            ],
+            "fixes": [
+              "Favourites no longer add a row in Movies and Series"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Separador Favoritos: filmes e séries juntos, com um filtro",
+              "Telemóvel: nova barra de navegação flutuante, com a pesquisa à parte",
+              "Telemóvel: transições fluidas entre menus",
+              "Telemóvel: botão voltar nas categorias"
+            ],
+            "fixes": [
+              "Os favoritos já não acrescentam uma linha em Filmes e Séries"
+            ]
+          },
+          "es": {
+            "new": [
+              "Pestaña Favoritos: películas y series juntas, con un filtro",
+              "Móvil: nueva barra de navegación flotante, con la búsqueda aparte",
+              "Móvil: transiciones fluidas entre menús",
+              "Móvil: botón volver en las categorías"
+            ],
+            "fixes": [
+              "Los favoritos ya no añaden una fila en Películas y Series"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 56,
         "versionName": "1.0.10.34",
