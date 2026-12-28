@@ -1,54 +1,92 @@
 {
   "tv": {
-    "versionCode": 80,
-    "versionName": "1.0.10.61",
+    "versionCode": 81,
+    "versionName": "1.0.10.62",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Ligne de temps du direct et 5 minutes en arrière"
+      "Plusieurs fournisseurs en même temps"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Plein écran : ligne de temps avec l'émission en cours, et retour en arrière jusqu'à 5 minutes sans avoir mis en pause",
-          "OK ouvre le menu des chaînes, un second OK met en pause",
-          "Dans le menu, la flèche gauche recule de 10 secondes"
+          "Paramètres, serveurs : plusieurs fournisseurs peuvent être activés en même temps, leurs listes sont réunies",
+          "Si une source coupe, l'app passe à celle d'un autre fournisseur"
         ],
         "fixes": [
-          "Les explications en bas à droite de l'écran sont retirées"
+          "Télécommande : le clavier s'ouvre seulement avec OK sur un champ de texte, et tout seul dans la recherche"
         ]
       },
       "en": {
         "new": [
-          "Full screen: timeline with the current programme, and go back up to 5 minutes without having paused",
-          "OK opens the channel menu, a second OK pauses",
-          "In the menu, the left arrow goes back 10 seconds"
+          "Settings, servers: several providers can be enabled at the same time, their lists are merged",
+          "If a source drops, the app switches to another provider's"
         ],
         "fixes": [
-          "The hints at the bottom right of the screen are gone"
+          "Remote: the keyboard only opens with OK on a text field, and by itself in search"
         ]
       },
       "pt": {
         "new": [
-          "Ecrã inteiro: linha de tempo com o programa atual, e voltar atrás até 5 minutos sem ter feito pausa",
-          "OK abre o menu dos canais, um segundo OK faz pausa",
-          "No menu, a seta esquerda recua 10 segundos"
+          "Definições, servidores: vários fornecedores podem estar ativos ao mesmo tempo, as listas são reunidas",
+          "Se uma fonte falhar, a app passa para a de outro fornecedor"
         ],
         "fixes": [
-          "As explicações em baixo à direita foram retiradas"
+          "Comando: o teclado só abre com OK num campo de texto, e sozinho na pesquisa"
         ]
       },
       "es": {
         "new": [
-          "Pantalla completa: línea de tiempo con el programa actual, y retroceder hasta 5 minutos sin haber pausado",
-          "OK abre el menú de canales, un segundo OK pausa",
-          "En el menú, la flecha izquierda retrocede 10 segundos"
+          "Ajustes, servidores: se pueden activar varios proveedores a la vez, sus listas se unen",
+          "Si una fuente falla, la app pasa a la de otro proveedor"
         ],
         "fixes": [
-          "Se han quitado las explicaciones de abajo a la derecha"
+          "Mando: el teclado solo se abre con OK en un campo de texto, y solo en la búsqueda se abre sin pulsar"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 81,
+        "versionName": "1.0.10.62",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres, serveurs : plusieurs fournisseurs peuvent être activés en même temps, leurs listes sont réunies",
+              "Si une source coupe, l'app passe à celle d'un autre fournisseur"
+            ],
+            "fixes": [
+              "Télécommande : le clavier s'ouvre seulement avec OK sur un champ de texte, et tout seul dans la recherche"
+            ]
+          },
+          "en": {
+            "new": [
+              "Settings, servers: several providers can be enabled at the same time, their lists are merged",
+              "If a source drops, the app switches to another provider's"
+            ],
+            "fixes": [
+              "Remote: the keyboard only opens with OK on a text field, and by itself in search"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Definições, servidores: vários fornecedores podem estar ativos ao mesmo tempo, as listas são reunidas",
+              "Se uma fonte falhar, a app passa para a de outro fornecedor"
+            ],
+            "fixes": [
+              "Comando: o teclado só abre com OK num campo de texto, e sozinho na pesquisa"
+            ]
+          },
+          "es": {
+            "new": [
+              "Ajustes, servidores: se pueden activar varios proveedores a la vez, sus listas se unen",
+              "Si una fuente falla, la app pasa a la de otro proveedor"
+            ],
+            "fixes": [
+              "Mando: el teclado solo se abre con OK en un campo de texto, y solo en la búsqueda se abre sin pulsar"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 80,
         "versionName": "1.0.10.61",
@@ -2628,43 +2666,93 @@
     ]
   },
   "films": {
-    "versionCode": 66,
-    "versionName": "1.0.10.44",
+    "versionCode": 67,
+    "versionName": "1.0.10.45",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Fenêtre flottante sur téléphone et tablette"
+      "Plusieurs fournisseurs en même temps"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone et tablette : la vidéo continue en petite fenêtre quand on va à l'accueil du téléphone",
-          "Téléphone et tablette : l'image suit les doigts pendant le pincement"
+          "Paramètres, serveurs : plusieurs fournisseurs peuvent être activés en même temps, leurs listes sont réunies",
+          "Si une source coupe, l'app passe à celle d'un autre fournisseur"
         ],
-        "fixes": []
+        "fixes": [
+          "Télécommande : le clavier s'ouvre seulement avec OK sur un champ de texte, et tout seul dans la recherche"
+        ]
       },
       "en": {
         "new": [
-          "Phone and tablet: the video keeps playing in a small window when you go to the home screen",
-          "Phone and tablet: the picture follows your fingers while pinching"
+          "Settings, servers: several providers can be enabled at the same time, their lists are merged",
+          "If a source drops, the app switches to another provider's"
         ],
-        "fixes": []
+        "fixes": [
+          "Remote: the keyboard only opens with OK on a text field, and by itself in search"
+        ]
       },
       "pt": {
         "new": [
-          "Telemóvel e tablet: o vídeo continua numa pequena janela ao ir para o ecrã inicial",
-          "Telemóvel e tablet: a imagem segue os dedos ao fazer zoom"
+          "Definições, servidores: vários fornecedores podem estar ativos ao mesmo tempo, as listas são reunidas",
+          "Se uma fonte falhar, a app passa para a de outro fornecedor"
         ],
-        "fixes": []
+        "fixes": [
+          "Comando: o teclado só abre com OK num campo de texto, e sozinho na pesquisa"
+        ]
       },
       "es": {
         "new": [
-          "Teléfono y tableta: el vídeo sigue en una ventana pequeña al ir a la pantalla de inicio",
-          "Teléfono y tableta: la imagen sigue los dedos al pellizcar"
+          "Ajustes, servidores: se pueden activar varios proveedores a la vez, sus listas se unen",
+          "Si una fuente falla, la app pasa a la de otro proveedor"
         ],
-        "fixes": []
+        "fixes": [
+          "Mando: el teclado solo se abre con OK en un campo de texto, y solo en la búsqueda se abre sin pulsar"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 67,
+        "versionName": "1.0.10.45",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres, serveurs : plusieurs fournisseurs peuvent être activés en même temps, leurs listes sont réunies",
+              "Si une source coupe, l'app passe à celle d'un autre fournisseur"
+            ],
+            "fixes": [
+              "Télécommande : le clavier s'ouvre seulement avec OK sur un champ de texte, et tout seul dans la recherche"
+            ]
+          },
+          "en": {
+            "new": [
+              "Settings, servers: several providers can be enabled at the same time, their lists are merged",
+              "If a source drops, the app switches to another provider's"
+            ],
+            "fixes": [
+              "Remote: the keyboard only opens with OK on a text field, and by itself in search"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Definições, servidores: vários fornecedores podem estar ativos ao mesmo tempo, as listas são reunidas",
+              "Se uma fonte falhar, a app passa para a de outro fornecedor"
+            ],
+            "fixes": [
+              "Comando: o teclado só abre com OK num campo de texto, e sozinho na pesquisa"
+            ]
+          },
+          "es": {
+            "new": [
+              "Ajustes, servidores: se pueden activar varios proveedores a la vez, sus listas se unen",
+              "Si una fuente falla, la app pasa a la de otro proveedor"
+            ],
+            "fixes": [
+              "Mando: el teclado solo se abre con OK en un campo de texto, y solo en la búsqueda se abre sin pulsar"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 66,
         "versionName": "1.0.10.44",
