@@ -1,42 +1,68 @@
 {
   "tv": {
-    "versionCode": 76,
-    "versionName": "1.0.10.57",
+    "versionCode": 77,
+    "versionName": "1.0.10.58",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Barre d'onglets plus fluide"
+      "Petite correction de la barre d'onglets"
     ],
     "changes": {
       "fr": {
         "new": [],
         "fixes": [
-          "Barre d'onglets plus fluide, et sa taille ne bouge plus pendant l'animation",
-          "Télé : Retour ferme les fenêtres du premier coup"
+          "L'icône de l'onglet choisi s'affiche aussi quand les animations sont coupées"
         ]
       },
       "en": {
         "new": [],
         "fixes": [
-          "Smoother tab bar that no longer changes size while animating",
-          "TV: Back closes pop-ups on the first press"
+          "The selected tab's icon also shows when animations are off"
         ]
       },
       "pt": {
         "new": [],
         "fixes": [
-          "Barra de separadores mais fluida, sem mudar de tamanho durante a animação",
-          "TV: Voltar fecha as janelas à primeira"
+          "O ícone do separador escolhido aparece também sem animações"
         ]
       },
       "es": {
         "new": [],
         "fixes": [
-          "Barra de pestañas más fluida, sin cambiar de tamaño durante la animación",
-          "TV: Atrás cierra las ventanas a la primera"
+          "El icono de la pestaña elegida aparece también sin animaciones"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 77,
+        "versionName": "1.0.10.58",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "L'icône de l'onglet choisi s'affiche aussi quand les animations sont coupées"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "The selected tab's icon also shows when animations are off"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "O ícone do separador escolhido aparece também sem animações"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "El icono de la pestaña elegida aparece también sin animaciones"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 76,
         "versionName": "1.0.10.57",
@@ -2468,63 +2494,85 @@
     ]
   },
   "films": {
-    "versionCode": 63,
-    "versionName": "1.0.10.41",
+    "versionCode": 64,
+    "versionName": "1.0.10.42",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Télécharger des séries, épisode par épisode ou par saison"
+      "Téléphone : « Catégories » est un onglet comme les autres"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Télécharge aussi les séries : un épisode, les 3 prochains ou toute la saison",
-          "Catégories : passer de Films à Séries se fait tout seul en s'arrêtant dessus"
+          "Téléphone et tablette : « Catégories » a le même en-tête, le même fond et le même glissement que les autres onglets"
         ],
         "fixes": [
-          "La liste des qualités à télécharger défile jusqu'en bas",
-          "Les versions nordiques ne sont plus rangées en français",
-          "Barre d'onglets plus fluide, et sa taille ne bouge plus pendant l'animation",
-          "Télé : Retour ferme les fenêtres du premier coup"
+          "L'icône de l'onglet choisi s'affiche aussi quand les animations sont coupées"
         ]
       },
       "en": {
         "new": [
-          "Download series too: one episode, the next 3 or the whole season",
-          "Categories: Films and Series switch as soon as you stop on them"
+          "Phone and tablet: “Catégories” now has the same header, background and slide as the other tabs"
         ],
         "fixes": [
-          "The list of download qualities scrolls all the way down",
-          "Nordic versions are no longer listed as French",
-          "Smoother tab bar that no longer changes size while animating",
-          "TV: Back closes pop-ups on the first press"
+          "The selected tab's icon also shows when animations are off"
         ]
       },
       "pt": {
         "new": [
-          "Descarrega também séries: um episódio, os 3 próximos ou a temporada",
-          "Categorias: Filmes e Séries mudam ao parar em cima"
+          "Telemóvel e tablet: « Catégories » tem o mesmo cabeçalho, fundo e deslize dos outros separadores"
         ],
         "fixes": [
-          "A lista de qualidades desce até ao fim",
-          "As versões nórdicas já não aparecem como francesas",
-          "Barra de separadores mais fluida, sem mudar de tamanho durante a animação",
-          "TV: Voltar fecha as janelas à primeira"
+          "O ícone do separador escolhido aparece também sem animações"
         ]
       },
       "es": {
         "new": [
-          "Descarga también series: un episodio, los 3 siguientes o la temporada",
-          "Categorías: Películas y Series cambian al detenerse encima"
+          "Móvil y tableta: « Catégories » tiene el mismo encabezado, fondo y deslizamiento que las demás pestañas"
         ],
         "fixes": [
-          "La lista de calidades baja hasta el final",
-          "Las versiones nórdicas ya no aparecen como francesas",
-          "Barra de pestañas más fluida, sin cambiar de tamaño durante la animación",
-          "TV: Atrás cierra las ventanas a la primera"
+          "El icono de la pestaña elegida aparece también sin animaciones"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 64,
+        "versionName": "1.0.10.42",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone et tablette : « Catégories » a le même en-tête, le même fond et le même glissement que les autres onglets"
+            ],
+            "fixes": [
+              "L'icône de l'onglet choisi s'affiche aussi quand les animations sont coupées"
+            ]
+          },
+          "en": {
+            "new": [
+              "Phone and tablet: “Catégories” now has the same header, background and slide as the other tabs"
+            ],
+            "fixes": [
+              "The selected tab's icon also shows when animations are off"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Telemóvel e tablet: « Catégories » tem o mesmo cabeçalho, fundo e deslize dos outros separadores"
+            ],
+            "fixes": [
+              "O ícone do separador escolhido aparece também sem animações"
+            ]
+          },
+          "es": {
+            "new": [
+              "Móvil y tableta: « Catégories » tiene el mismo encabezado, fondo y deslizamiento que las demás pestañas"
+            ],
+            "fixes": [
+              "El icono de la pestaña elegida aparece también sin animaciones"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 63,
         "versionName": "1.0.10.41",
