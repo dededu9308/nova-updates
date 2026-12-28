@@ -1,38 +1,85 @@
 {
   "tv": {
-    "versionCode": 73,
-    "versionName": "1.0.10.54",
+    "versionCode": 74,
+    "versionName": "1.0.10.55",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Russie ajoutée dans le choix des pays"
+      "Russie ajoutée dans le choix des pays",
+      "Fichier d'installation refait : la version précédente pouvait afficher un avertissement de Google"
     ],
     "changes": {
       "fr": {
         "new": [
           "Russie ajoutée dans le choix des pays"
         ],
-        "fixes": []
+        "fixes": [
+          "Fichier d'installation refait : la version précédente pouvait afficher un avertissement de Google"
+        ]
       },
       "en": {
         "new": [
           "Russia added to the country list"
         ],
-        "fixes": []
+        "fixes": [
+          "Installation file rebuilt: the previous version could show a Google warning"
+        ]
       },
       "pt": {
         "new": [
           "Rússia adicionada à lista de países"
         ],
-        "fixes": []
+        "fixes": [
+          "Ficheiro de instalação refeito: a versão anterior podia mostrar um aviso da Google"
+        ]
       },
       "es": {
         "new": [
           "Rusia añadida a la lista de países"
         ],
-        "fixes": []
+        "fixes": [
+          "Archivo de instalación rehecho: la versión anterior podía mostrar un aviso de Google"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 74,
+        "versionName": "1.0.10.55",
+        "changes": {
+          "fr": {
+            "new": [
+              "Russie ajoutée dans le choix des pays"
+            ],
+            "fixes": [
+              "Fichier d'installation refait : la version précédente pouvait afficher un avertissement de Google"
+            ]
+          },
+          "en": {
+            "new": [
+              "Russia added to the country list"
+            ],
+            "fixes": [
+              "Installation file rebuilt: the previous version could show a Google warning"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Rússia adicionada à lista de países"
+            ],
+            "fixes": [
+              "Ficheiro de instalação refeito: a versão anterior podia mostrar um aviso da Google"
+            ]
+          },
+          "es": {
+            "new": [
+              "Rusia añadida a la lista de países"
+            ],
+            "fixes": [
+              "Archivo de instalación rehecho: la versión anterior podía mostrar un aviso de Google"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 73,
         "versionName": "1.0.10.54",
