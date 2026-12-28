@@ -1,58 +1,76 @@
 {
   "tv": {
-    "versionCode": 85,
-    "versionName": "1.0.10.66",
+    "versionCode": 86,
+    "versionName": "1.0.10.67",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Téléphone : nouvelles commandes du direct"
+      "Pause et retour en arrière réglables séparément"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Téléphone et tablette : commandes du direct réorganisées, pause au centre, 10 secondes de chaque côté, ligne de temps en bas",
-          "Deux appuis à gauche ou à droite de l'image : 10 secondes en arrière ou en avant",
-          "Glisser vers le haut ouvre la liste des chaînes"
+          "Deux réglages séparés pour le direct : « Mettre en pause » et « Revenir en arrière »",
+          "On peut garder la pause seule : l'enregistrement ne démarre qu'à la pause"
         ],
-        "fixes": [
-          "Le curseur s'arrête au début de ce qui est enregistré",
-          "Les logos ne sont plus cachés par les numéros dans la liste des chaînes"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Phone and tablet: live controls rearranged, pause in the centre, 10 seconds on each side, timeline at the bottom",
-          "Double tap the left or right of the picture: 10 seconds back or forward",
-          "Swipe up to open the channel list"
+          "Two separate settings for live TV: “Pause” and “Rewind”",
+          "You can keep pause only: recording starts only when you pause"
         ],
-        "fixes": [
-          "The cursor stops at the start of what is recorded",
-          "Logos are no longer hidden by numbers in the channel list"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Telemóvel e tablet: comandos do direto reorganizados, pausa ao centro, 10 segundos de cada lado, linha de tempo em baixo",
-          "Dois toques à esquerda ou à direita da imagem: 10 segundos para trás ou para a frente",
-          "Deslizar para cima abre a lista de canais"
+          "Duas definições separadas para o direto: «Pausar» e «Voltar atrás»",
+          "É possível manter só a pausa: a gravação começa apenas ao pausar"
         ],
-        "fixes": [
-          "O cursor para no início do que está gravado",
-          "Os logótipos já não ficam tapados pelos números na lista de canais"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Teléfono y tableta: controles del directo reorganizados, pausa en el centro, 10 segundos a cada lado, línea de tiempo abajo",
-          "Dos toques a la izquierda o derecha de la imagen: 10 segundos atrás o adelante",
-          "Deslizar hacia arriba abre la lista de canales"
+          "Dos ajustes separados para el directo: «Pausar» y «Retroceder»",
+          "Se puede dejar solo la pausa: la grabación empieza únicamente al pausar"
         ],
-        "fixes": [
-          "El cursor se detiene al principio de lo grabado",
-          "Los números ya no tapan los logos en la lista de canales"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 86,
+        "versionName": "1.0.10.67",
+        "changes": {
+          "fr": {
+            "new": [
+              "Deux réglages séparés pour le direct : « Mettre en pause » et « Revenir en arrière »",
+              "On peut garder la pause seule : l'enregistrement ne démarre qu'à la pause"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Two separate settings for live TV: “Pause” and “Rewind”",
+              "You can keep pause only: recording starts only when you pause"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Duas definições separadas para o direto: «Pausar» e «Voltar atrás»",
+              "É possível manter só a pausa: a gravação começa apenas ao pausar"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Dos ajustes separados para el directo: «Pausar» y «Retroceder»",
+              "Se puede dejar solo la pausa: la grabación empieza únicamente al pausar"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 85,
         "versionName": "1.0.10.66",
