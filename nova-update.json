@@ -1,50 +1,68 @@
 {
   "tv": {
-    "versionCode": 81,
-    "versionName": "1.0.10.62",
+    "versionCode": 82,
+    "versionName": "1.0.10.63",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Plusieurs fournisseurs en même temps"
+      "Télécommande active après un changement de source"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Paramètres, serveurs : plusieurs fournisseurs peuvent être activés en même temps, leurs listes sont réunies",
-          "Si une source coupe, l'app passe à celle d'un autre fournisseur"
-        ],
+        "new": [],
         "fixes": [
-          "Télécommande : le clavier s'ouvre seulement avec OK sur un champ de texte, et tout seul dans la recherche"
+          "Plein écran : après un changement de source, la télécommande continue de fonctionner"
         ]
       },
       "en": {
-        "new": [
-          "Settings, servers: several providers can be enabled at the same time, their lists are merged",
-          "If a source drops, the app switches to another provider's"
-        ],
+        "new": [],
         "fixes": [
-          "Remote: the keyboard only opens with OK on a text field, and by itself in search"
+          "Full screen: the remote keeps working after changing the source"
         ]
       },
       "pt": {
-        "new": [
-          "Definições, servidores: vários fornecedores podem estar ativos ao mesmo tempo, as listas são reunidas",
-          "Se uma fonte falhar, a app passa para a de outro fornecedor"
-        ],
+        "new": [],
         "fixes": [
-          "Comando: o teclado só abre com OK num campo de texto, e sozinho na pesquisa"
+          "Ecrã inteiro: o comando continua a funcionar depois de mudar de fonte"
         ]
       },
       "es": {
-        "new": [
-          "Ajustes, servidores: se pueden activar varios proveedores a la vez, sus listas se unen",
-          "Si una fuente falla, la app pasa a la de otro proveedor"
-        ],
+        "new": [],
         "fixes": [
-          "Mando: el teclado solo se abre con OK en un campo de texto, y solo en la búsqueda se abre sin pulsar"
+          "Pantalla completa: el mando sigue funcionando después de cambiar de fuente"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 82,
+        "versionName": "1.0.10.63",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Plein écran : après un changement de source, la télécommande continue de fonctionner"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Full screen: the remote keeps working after changing the source"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Ecrã inteiro: o comando continua a funcionar depois de mudar de fonte"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Pantalla completa: el mando sigue funcionando después de cambiar de fuente"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 81,
         "versionName": "1.0.10.62",
