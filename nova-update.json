@@ -1,50 +1,108 @@
 {
   "tv": {
-    "versionCode": 84,
-    "versionName": "1.0.10.65",
+    "versionCode": 85,
+    "versionName": "1.0.10.66",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Durée du retour en arrière réglable"
+      "Téléphone : nouvelles commandes du direct"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres, Lecture : choix du retour en arrière maximum, de 5 à 30 minutes",
-          "L'enregistrement s'adapte en continu à la place libre, sans jamais remplir l'appareil"
+          "Téléphone et tablette : commandes du direct réorganisées, pause au centre, 10 secondes de chaque côté, ligne de temps en bas",
+          "Deux appuis à gauche ou à droite de l'image : 10 secondes en arrière ou en avant",
+          "Glisser vers le haut ouvre la liste des chaînes"
         ],
         "fixes": [
-          "Le réglage s'appelle maintenant « Pause et retour en arrière »"
+          "Le curseur s'arrête au début de ce qui est enregistré",
+          "Les logos ne sont plus cachés par les numéros dans la liste des chaînes"
         ]
       },
       "en": {
         "new": [
-          "Settings, Playback: choose how far back you can go, from 5 to 30 minutes",
-          "Recording constantly adapts to free space and never fills the device"
+          "Phone and tablet: live controls rearranged, pause in the centre, 10 seconds on each side, timeline at the bottom",
+          "Double tap the left or right of the picture: 10 seconds back or forward",
+          "Swipe up to open the channel list"
         ],
         "fixes": [
-          "The setting is now called “Pause and rewind”"
+          "The cursor stops at the start of what is recorded",
+          "Logos are no longer hidden by numbers in the channel list"
         ]
       },
       "pt": {
         "new": [
-          "Definições, Leitura: escolha de até onde se pode recuar, de 5 a 30 minutos",
-          "A gravação adapta-se sempre ao espaço livre, sem nunca encher o aparelho"
+          "Telemóvel e tablet: comandos do direto reorganizados, pausa ao centro, 10 segundos de cada lado, linha de tempo em baixo",
+          "Dois toques à esquerda ou à direita da imagem: 10 segundos para trás ou para a frente",
+          "Deslizar para cima abre a lista de canais"
         ],
         "fixes": [
-          "A opção chama-se agora « Pausa e recuo »"
+          "O cursor para no início do que está gravado",
+          "Os logótipos já não ficam tapados pelos números na lista de canais"
         ]
       },
       "es": {
         "new": [
-          "Ajustes, Reproducción: elige cuánto se puede retroceder, de 5 a 30 minutos",
-          "La grabación se adapta siempre al espacio libre, sin llenar nunca el aparato"
+          "Teléfono y tableta: controles del directo reorganizados, pausa en el centro, 10 segundos a cada lado, línea de tiempo abajo",
+          "Dos toques a la izquierda o derecha de la imagen: 10 segundos atrás o adelante",
+          "Deslizar hacia arriba abre la lista de canales"
         ],
         "fixes": [
-          "El ajuste se llama ahora « Pausa y retroceso »"
+          "El cursor se detiene al principio de lo grabado",
+          "Los números ya no tapan los logos en la lista de canales"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 85,
+        "versionName": "1.0.10.66",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone et tablette : commandes du direct réorganisées, pause au centre, 10 secondes de chaque côté, ligne de temps en bas",
+              "Deux appuis à gauche ou à droite de l'image : 10 secondes en arrière ou en avant",
+              "Glisser vers le haut ouvre la liste des chaînes"
+            ],
+            "fixes": [
+              "Le curseur s'arrête au début de ce qui est enregistré",
+              "Les logos ne sont plus cachés par les numéros dans la liste des chaînes"
+            ]
+          },
+          "en": {
+            "new": [
+              "Phone and tablet: live controls rearranged, pause in the centre, 10 seconds on each side, timeline at the bottom",
+              "Double tap the left or right of the picture: 10 seconds back or forward",
+              "Swipe up to open the channel list"
+            ],
+            "fixes": [
+              "The cursor stops at the start of what is recorded",
+              "Logos are no longer hidden by numbers in the channel list"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Telemóvel e tablet: comandos do direto reorganizados, pausa ao centro, 10 segundos de cada lado, linha de tempo em baixo",
+              "Dois toques à esquerda ou à direita da imagem: 10 segundos para trás ou para a frente",
+              "Deslizar para cima abre a lista de canais"
+            ],
+            "fixes": [
+              "O cursor para no início do que está gravado",
+              "Os logótipos já não ficam tapados pelos números na lista de canais"
+            ]
+          },
+          "es": {
+            "new": [
+              "Teléfono y tableta: controles del directo reorganizados, pausa en el centro, 10 segundos a cada lado, línea de tiempo abajo",
+              "Dos toques a la izquierda o derecha de la imagen: 10 segundos atrás o adelante",
+              "Deslizar hacia arriba abre la lista de canales"
+            ],
+            "fixes": [
+              "El cursor se detiene al principio de lo grabado",
+              "Los números ya no tapan los logos en la lista de canales"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 84,
         "versionName": "1.0.10.65",
