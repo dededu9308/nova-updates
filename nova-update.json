@@ -1,50 +1,100 @@
 {
   "tv": {
-    "versionCode": 79,
-    "versionName": "1.0.10.60",
+    "versionCode": 80,
+    "versionName": "1.0.10.61",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Mettre le direct en pause, fenêtre flottante sur téléphone"
+      "Ligne de temps du direct et 5 minutes en arrière"
     ],
     "changes": {
       "fr": {
         "new": [
-          "OK met le direct en pause : reprise, 10 secondes en arrière ou en avant, retour au direct (30 minutes au plus, selon la place libre)",
-          "Réglage « Mettre le direct en pause » dans Paramètres, Lecture",
-          "Téléphone et tablette : la vidéo continue en petite fenêtre quand on va à l'accueil du téléphone",
-          "Téléphone et tablette : l'image suit les doigts pendant le pincement"
+          "Plein écran : ligne de temps avec l'émission en cours, et retour en arrière jusqu'à 5 minutes sans avoir mis en pause",
+          "OK ouvre le menu des chaînes, un second OK met en pause",
+          "Dans le menu, la flèche gauche recule de 10 secondes"
         ],
-        "fixes": []
+        "fixes": [
+          "Les explications en bas à droite de l'écran sont retirées"
+        ]
       },
       "en": {
         "new": [
-          "OK pauses live TV: resume, 10 seconds back or forward, return to live (30 minutes at most, depending on free space)",
-          "“Pause live TV” setting under Settings, Playback",
-          "Phone and tablet: the video keeps playing in a small window when you go to the home screen",
-          "Phone and tablet: the picture follows your fingers while pinching"
+          "Full screen: timeline with the current programme, and go back up to 5 minutes without having paused",
+          "OK opens the channel menu, a second OK pauses",
+          "In the menu, the left arrow goes back 10 seconds"
         ],
-        "fixes": []
+        "fixes": [
+          "The hints at the bottom right of the screen are gone"
+        ]
       },
       "pt": {
         "new": [
-          "OK põe o direto em pausa: retomar, 10 segundos para trás ou para a frente, voltar ao direto (30 minutos no máximo, conforme o espaço livre)",
-          "Opção para pausar o direto em Definições, Leitura",
-          "Telemóvel e tablet: o vídeo continua numa pequena janela ao ir para o ecrã inicial",
-          "Telemóvel e tablet: a imagem segue os dedos ao fazer zoom"
+          "Ecrã inteiro: linha de tempo com o programa atual, e voltar atrás até 5 minutos sem ter feito pausa",
+          "OK abre o menu dos canais, um segundo OK faz pausa",
+          "No menu, a seta esquerda recua 10 segundos"
         ],
-        "fixes": []
+        "fixes": [
+          "As explicações em baixo à direita foram retiradas"
+        ]
       },
       "es": {
         "new": [
-          "OK pausa el directo: reanudar, 10 segundos atrás o adelante, volver al directo (30 minutos como máximo, según el espacio libre)",
-          "Opción para pausar el directo en Ajustes, Reproducción",
-          "Teléfono y tableta: el vídeo sigue en una ventana pequeña al ir a la pantalla de inicio",
-          "Teléfono y tableta: la imagen sigue los dedos al pellizcar"
+          "Pantalla completa: línea de tiempo con el programa actual, y retroceder hasta 5 minutos sin haber pausado",
+          "OK abre el menú de canales, un segundo OK pausa",
+          "En el menú, la flecha izquierda retrocede 10 segundos"
         ],
-        "fixes": []
+        "fixes": [
+          "Se han quitado las explicaciones de abajo a la derecha"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 80,
+        "versionName": "1.0.10.61",
+        "changes": {
+          "fr": {
+            "new": [
+              "Plein écran : ligne de temps avec l'émission en cours, et retour en arrière jusqu'à 5 minutes sans avoir mis en pause",
+              "OK ouvre le menu des chaînes, un second OK met en pause",
+              "Dans le menu, la flèche gauche recule de 10 secondes"
+            ],
+            "fixes": [
+              "Les explications en bas à droite de l'écran sont retirées"
+            ]
+          },
+          "en": {
+            "new": [
+              "Full screen: timeline with the current programme, and go back up to 5 minutes without having paused",
+              "OK opens the channel menu, a second OK pauses",
+              "In the menu, the left arrow goes back 10 seconds"
+            ],
+            "fixes": [
+              "The hints at the bottom right of the screen are gone"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Ecrã inteiro: linha de tempo com o programa atual, e voltar atrás até 5 minutos sem ter feito pausa",
+              "OK abre o menu dos canais, um segundo OK faz pausa",
+              "No menu, a seta esquerda recua 10 segundos"
+            ],
+            "fixes": [
+              "As explicações em baixo à direita foram retiradas"
+            ]
+          },
+          "es": {
+            "new": [
+              "Pantalla completa: línea de tiempo con el programa actual, y retroceder hasta 5 minutos sin haber pausado",
+              "OK abre el menú de canales, un segundo OK pausa",
+              "En el menú, la flecha izquierda retrocede 10 segundos"
+            ],
+            "fixes": [
+              "Se han quitado las explicaciones de abajo a la derecha"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 79,
         "versionName": "1.0.10.60",
