@@ -2430,51 +2430,77 @@
     ]
   },
   "films": {
-    "versionCode": 61,
-    "versionName": "1.0.10.39",
+    "versionCode": 62,
+    "versionName": "1.0.10.40",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Son calé automatiquement, 4K plus fluide au départ, Retour vers la barre du haut"
+      "Télécharger un film pour le regarder sans internet"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Image et son séparés : l'app essaie de caler le son toute seule, et le bouton « Synchro » permet de l'ajuster",
-          "Télé : la touche Retour ramène le curseur dans la barre du haut ; un second appui propose de quitter"
+          "Télécharge un film pour le regarder sans internet : bouton « Télécharger » sur sa fiche, avec le choix de la qualité",
+          "Page « Téléchargements » : regarder, mettre en pause, reprendre ou supprimer"
         ],
-        "fixes": [
-          "Films 4K : départ plus fluide et moins de saccades"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Separate picture and sound: the app tries to sync the audio on its own, and a “Synchro” button lets you adjust it",
-          "TV: Back moves the cursor to the top bar; pressing it again offers to quit"
+          "Download a film to watch it offline: “Télécharger” button on its page, with a choice of quality",
+          "“Téléchargements” page: watch, pause, resume or delete"
         ],
-        "fixes": [
-          "4K films: smoother start and less stutter"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Imagem e som separados: a app tenta acertar o som sozinha, e o botão « Synchro » permite ajustar",
-          "TV: a tecla Voltar leva o cursor para a barra de cima; premir de novo propõe sair"
+          "Descarrega um filme para o ver sem internet: botão « Télécharger » na ficha, com escolha da qualidade",
+          "Página « Téléchargements »: ver, pausar, retomar ou eliminar"
         ],
-        "fixes": [
-          "Filmes 4K: início mais fluido e menos soluços"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Imagen y sonido separados: la app intenta sincronizar el sonido sola, y el botón « Synchro » permite ajustarlo",
-          "TV: Atrás lleva el cursor a la barra superior; otra pulsación propone salir"
+          "Descarga una película para verla sin internet: botón « Télécharger » en su ficha, con elección de calidad",
+          "Página « Téléchargements »: ver, pausar, reanudar o eliminar"
         ],
-        "fixes": [
-          "Películas 4K: inicio más fluido y menos tirones"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 62,
+        "versionName": "1.0.10.40",
+        "changes": {
+          "fr": {
+            "new": [
+              "Télécharge un film pour le regarder sans internet : bouton « Télécharger » sur sa fiche, avec le choix de la qualité",
+              "Page « Téléchargements » : regarder, mettre en pause, reprendre ou supprimer"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Download a film to watch it offline: “Télécharger” button on its page, with a choice of quality",
+              "“Téléchargements” page: watch, pause, resume or delete"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Descarrega um filme para o ver sem internet: botão « Télécharger » na ficha, com escolha da qualidade",
+              "Página « Téléchargements »: ver, pausar, retomar ou eliminar"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Descarga una película para verla sin internet: botón « Télécharger » en su ficha, con elección de calidad",
+              "Página « Téléchargements »: ver, pausar, reanudar o eliminar"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 61,
         "versionName": "1.0.10.39",
