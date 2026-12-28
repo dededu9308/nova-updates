@@ -1,47 +1,68 @@
 {
   "tv": {
-    "versionCode": 74,
-    "versionName": "1.0.10.55",
+    "versionCode": 75,
+    "versionName": "1.0.10.56",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Russie ajoutée dans le choix des pays",
-      "Fichier d'installation refait : la version précédente pouvait afficher un avertissement de Google"
+      "Télé : on peut de nouveau changer de pays quand le pays affiché est en bas de la liste (Russie, Roumanie, Pologne)"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Russie ajoutée dans le choix des pays"
-        ],
+        "new": [],
         "fixes": [
-          "Fichier d'installation refait : la version précédente pouvait afficher un avertissement de Google"
+          "Télé : on peut de nouveau changer de pays quand le pays affiché est en bas de la liste (Russie, Roumanie, Pologne)"
         ]
       },
       "en": {
-        "new": [
-          "Russia added to the country list"
-        ],
+        "new": [],
         "fixes": [
-          "Installation file rebuilt: the previous version could show a Google warning"
+          "TV: you can change country again when the current one is at the bottom of the list (Russia, Romania, Poland)"
         ]
       },
       "pt": {
-        "new": [
-          "Rússia adicionada à lista de países"
-        ],
+        "new": [],
         "fixes": [
-          "Ficheiro de instalação refeito: a versão anterior podia mostrar um aviso da Google"
+          "TV: já é possível mudar de país quando o país atual está no fim da lista (Rússia, Roménia, Polónia)"
         ]
       },
       "es": {
-        "new": [
-          "Rusia añadida a la lista de países"
-        ],
+        "new": [],
         "fixes": [
-          "Archivo de instalación rehecho: la versión anterior podía mostrar un aviso de Google"
+          "TV: ya se puede cambiar de país cuando el país actual está al final de la lista (Rusia, Rumanía, Polonia)"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 75,
+        "versionName": "1.0.10.56",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Télé : on peut de nouveau changer de pays quand le pays affiché est en bas de la liste (Russie, Roumanie, Pologne)"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "TV: you can change country again when the current one is at the bottom of the list (Russia, Romania, Poland)"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "TV: já é possível mudar de país quando o país atual está no fim da lista (Rússia, Roménia, Polónia)"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "TV: ya se puede cambiar de país cuando el país actual está al final de la lista (Rusia, Rumanía, Polonia)"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 74,
         "versionName": "1.0.10.55",
