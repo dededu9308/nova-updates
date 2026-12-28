@@ -1,38 +1,84 @@
 {
   "tv": {
-    "versionCode": 82,
-    "versionName": "1.0.10.63",
+    "versionCode": 83,
+    "versionName": "1.0.10.64",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Télécommande active après un changement de source"
+      "Timeline et liste des chaînes séparées"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "Plein écran : après un changement de source, la télécommande continue de fonctionner"
-        ]
+        "new": [
+          "OK affiche la timeline, haut et bas ouvrent la liste des chaînes : jamais les deux ensemble",
+          "Gauche et droite reculent ou avancent directement de 10 secondes",
+          "La partie qu'on peut revoir ressort en clair sur la timeline"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "Full screen: the remote keeps working after changing the source"
-        ]
+        "new": [
+          "OK shows the timeline, up and down open the channel list: never both together",
+          "Left and right go back or forward 10 seconds straight away",
+          "The part you can rewatch stands out on the timeline"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "Ecrã inteiro: o comando continua a funcionar depois de mudar de fonte"
-        ]
+        "new": [
+          "OK mostra a linha de tempo, cima e baixo abrem a lista de canais: nunca os dois juntos",
+          "Esquerda e direita recuam ou avançam logo 10 segundos",
+          "A parte que se pode rever destaca-se na linha de tempo"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "Pantalla completa: el mando sigue funcionando después de cambiar de fuente"
-        ]
+        "new": [
+          "OK muestra la línea de tiempo, arriba y abajo abren la lista de canales: nunca las dos juntas",
+          "Izquierda y derecha retroceden o avanzan 10 segundos directamente",
+          "La parte que se puede volver a ver destaca en la línea de tiempo"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 83,
+        "versionName": "1.0.10.64",
+        "changes": {
+          "fr": {
+            "new": [
+              "OK affiche la timeline, haut et bas ouvrent la liste des chaînes : jamais les deux ensemble",
+              "Gauche et droite reculent ou avancent directement de 10 secondes",
+              "La partie qu'on peut revoir ressort en clair sur la timeline"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "OK shows the timeline, up and down open the channel list: never both together",
+              "Left and right go back or forward 10 seconds straight away",
+              "The part you can rewatch stands out on the timeline"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "OK mostra a linha de tempo, cima e baixo abrem a lista de canais: nunca os dois juntos",
+              "Esquerda e direita recuam ou avançam logo 10 segundos",
+              "A parte que se pode rever destaca-se na linha de tempo"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "OK muestra la línea de tiempo, arriba y abajo abren la lista de canales: nunca las dos juntas",
+              "Izquierda y derecha retroceden o avanzan 10 segundos directamente",
+              "La parte que se puede volver a ver destaca en la línea de tiempo"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 82,
         "versionName": "1.0.10.63",
