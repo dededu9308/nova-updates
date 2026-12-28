@@ -1,38 +1,68 @@
 {
   "tv": {
-    "versionCode": 72,
-    "versionName": "1.0.10.53",
+    "versionCode": 73,
+    "versionName": "1.0.10.54",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Télé : Retour ramène à la barre du haut"
+      "Russie ajoutée dans le choix des pays"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Télé : la touche Retour ramène le curseur dans la barre du haut ; un second appui propose de quitter"
+          "Russie ajoutée dans le choix des pays"
         ],
         "fixes": []
       },
       "en": {
         "new": [
-          "TV: Back moves the cursor to the top bar; pressing it again offers to quit"
+          "Russia added to the country list"
         ],
         "fixes": []
       },
       "pt": {
         "new": [
-          "TV: a tecla Voltar leva o cursor para a barra de cima; premir de novo propõe sair"
+          "Rússia adicionada à lista de países"
         ],
         "fixes": []
       },
       "es": {
         "new": [
-          "TV: Atrás lleva el cursor a la barra superior; otra pulsación propone salir"
+          "Rusia añadida a la lista de países"
         ],
         "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 73,
+        "versionName": "1.0.10.54",
+        "changes": {
+          "fr": {
+            "new": [
+              "Russie ajoutée dans le choix des pays"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Russia added to the country list"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Rússia adicionada à lista de países"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Rusia añadida a la lista de países"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 72,
         "versionName": "1.0.10.53",
