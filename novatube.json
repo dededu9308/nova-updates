@@ -2,6 +2,39 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.15": {
+    "versionCode": 2508,
+    "changelog": [
+      "Téléphone et tablette : la vidéo s'ouvre et se réduit par-dessus l'accueil, sans changer de page",
+      "Téléphone et tablette : barre d'avancement des aperçus plus facile à toucher",
+      "Téléphone et tablette : paramètres plus simples, avec des icônes ; toucher à côté revient en arrière",
+      "Téléphone et tablette : onglets de l'accueil triés, historique et playlists avec les abonnements"
+    ],
+    "changelog_fr": [
+      "Téléphone et tablette : la vidéo s'ouvre et se réduit par-dessus l'accueil, sans changer de page",
+      "Téléphone et tablette : barre d'avancement des aperçus plus facile à toucher",
+      "Téléphone et tablette : paramètres plus simples, avec des icônes ; toucher à côté revient en arrière",
+      "Téléphone et tablette : onglets de l'accueil triés, historique et playlists avec les abonnements"
+    ],
+    "changelog_en": [
+      "Phone and tablet: videos open and shrink over the home page, without changing page",
+      "Phone and tablet: preview progress bar is easier to touch",
+      "Phone and tablet: simpler settings with icons; tap outside to go back",
+      "Phone and tablet: tidier home tabs, history and playlists next to subscriptions"
+    ],
+    "changelog_pt": [
+      "Telemóvel e tablet: o vídeo abre e reduz-se por cima da página inicial, sem mudar de página",
+      "Telemóvel e tablet: barra de progresso das pré-visualizações mais fácil de tocar",
+      "Telemóvel e tablet: definições mais simples, com ícones; tocar fora volta atrás",
+      "Telemóvel e tablet: separadores da página inicial organizados, histórico e playlists com as subscrições"
+    ],
+    "changelog_es": [
+      "Teléfono y tableta: el vídeo se abre y se reduce sobre el inicio, sin cambiar de página",
+      "Teléfono y tableta: barra de progreso de las vistas previas más fácil de tocar",
+      "Teléfono y tableta: ajustes más sencillos, con iconos; tocar fuera vuelve atrás",
+      "Teléfono y tableta: pestañas de inicio ordenadas, historial y listas junto a las suscripciones"
+    ]
+  },
   "1.0.14": {
     "versionCode": 2507,
     "changelog": [
