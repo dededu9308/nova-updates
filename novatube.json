@@ -2,6 +2,39 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.14": {
+    "versionCode": 2507,
+    "changelog": [
+      "Téléphone et tablette : la liste garde sa place quand on revient d'une vidéo",
+      "Téléphone et tablette : titres, bouton « Se connecter » et « J'aime » harmonisés",
+      "Télé : nouvelle page de recherche",
+      "La vidéo suivante est proposée en premier"
+    ],
+    "changelog_fr": [
+      "Téléphone et tablette : la liste garde sa place quand on revient d'une vidéo",
+      "Téléphone et tablette : titres, bouton « Se connecter » et « J'aime » harmonisés",
+      "Télé : nouvelle page de recherche",
+      "La vidéo suivante est proposée en premier"
+    ],
+    "changelog_en": [
+      "Phone and tablet: the list keeps its place when you come back from a video",
+      "Phone and tablet: consistent titles, Sign in button and likes",
+      "TV: new search page",
+      "The next video is suggested first"
+    ],
+    "changelog_pt": [
+      "Telemóvel e tablet: a lista mantém a posição ao voltar de um vídeo",
+      "Telemóvel e tablet: títulos, botão de iniciar sessão e gostos uniformizados",
+      "TV: nova página de pesquisa",
+      "O vídeo seguinte é sugerido em primeiro lugar"
+    ],
+    "changelog_es": [
+      "Teléfono y tableta: la lista conserva su posición al volver de un vídeo",
+      "Teléfono y tableta: títulos, botón de iniciar sesión y « Me gusta » unificados",
+      "TV: nueva página de búsqueda",
+      "El vídeo siguiente se sugiere en primer lugar"
+    ]
+  },
   "1.0.13": {
     "versionCode": 2506,
     "changelog": [
