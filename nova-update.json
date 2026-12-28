@@ -1,46 +1,92 @@
 {
   "tv": {
-    "versionCode": 83,
-    "versionName": "1.0.10.64",
+    "versionCode": 84,
+    "versionName": "1.0.10.65",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Timeline et liste des chaînes séparées"
+      "Durée du retour en arrière réglable"
     ],
     "changes": {
       "fr": {
         "new": [
-          "OK affiche la timeline, haut et bas ouvrent la liste des chaînes : jamais les deux ensemble",
-          "Gauche et droite reculent ou avancent directement de 10 secondes",
-          "La partie qu'on peut revoir ressort en clair sur la timeline"
+          "Paramètres, Lecture : choix du retour en arrière maximum, de 5 à 30 minutes",
+          "L'enregistrement s'adapte en continu à la place libre, sans jamais remplir l'appareil"
         ],
-        "fixes": []
+        "fixes": [
+          "Le réglage s'appelle maintenant « Pause et retour en arrière »"
+        ]
       },
       "en": {
         "new": [
-          "OK shows the timeline, up and down open the channel list: never both together",
-          "Left and right go back or forward 10 seconds straight away",
-          "The part you can rewatch stands out on the timeline"
+          "Settings, Playback: choose how far back you can go, from 5 to 30 minutes",
+          "Recording constantly adapts to free space and never fills the device"
         ],
-        "fixes": []
+        "fixes": [
+          "The setting is now called “Pause and rewind”"
+        ]
       },
       "pt": {
         "new": [
-          "OK mostra a linha de tempo, cima e baixo abrem a lista de canais: nunca os dois juntos",
-          "Esquerda e direita recuam ou avançam logo 10 segundos",
-          "A parte que se pode rever destaca-se na linha de tempo"
+          "Definições, Leitura: escolha de até onde se pode recuar, de 5 a 30 minutos",
+          "A gravação adapta-se sempre ao espaço livre, sem nunca encher o aparelho"
         ],
-        "fixes": []
+        "fixes": [
+          "A opção chama-se agora « Pausa e recuo »"
+        ]
       },
       "es": {
         "new": [
-          "OK muestra la línea de tiempo, arriba y abajo abren la lista de canales: nunca las dos juntas",
-          "Izquierda y derecha retroceden o avanzan 10 segundos directamente",
-          "La parte que se puede volver a ver destaca en la línea de tiempo"
+          "Ajustes, Reproducción: elige cuánto se puede retroceder, de 5 a 30 minutos",
+          "La grabación se adapta siempre al espacio libre, sin llenar nunca el aparato"
         ],
-        "fixes": []
+        "fixes": [
+          "El ajuste se llama ahora « Pausa y retroceso »"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 84,
+        "versionName": "1.0.10.65",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres, Lecture : choix du retour en arrière maximum, de 5 à 30 minutes",
+              "L'enregistrement s'adapte en continu à la place libre, sans jamais remplir l'appareil"
+            ],
+            "fixes": [
+              "Le réglage s'appelle maintenant « Pause et retour en arrière »"
+            ]
+          },
+          "en": {
+            "new": [
+              "Settings, Playback: choose how far back you can go, from 5 to 30 minutes",
+              "Recording constantly adapts to free space and never fills the device"
+            ],
+            "fixes": [
+              "The setting is now called “Pause and rewind”"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Definições, Leitura: escolha de até onde se pode recuar, de 5 a 30 minutos",
+              "A gravação adapta-se sempre ao espaço livre, sem nunca encher o aparelho"
+            ],
+            "fixes": [
+              "A opção chama-se agora « Pausa e recuo »"
+            ]
+          },
+          "es": {
+            "new": [
+              "Ajustes, Reproducción: elige cuánto se puede retroceder, de 5 a 30 minutos",
+              "La grabación se adapta siempre al espacio libre, sin llenar nunca el aparato"
+            ],
+            "fixes": [
+              "El ajuste se llama ahora « Pausa y retroceso »"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 83,
         "versionName": "1.0.10.64",
