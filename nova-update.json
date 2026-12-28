@@ -1,38 +1,76 @@
 {
   "tv": {
-    "versionCode": 75,
-    "versionName": "1.0.10.56",
+    "versionCode": 76,
+    "versionName": "1.0.10.57",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Télé : on peut de nouveau changer de pays quand le pays affiché est en bas de la liste (Russie, Roumanie, Pologne)"
+      "Barre d'onglets plus fluide"
     ],
     "changes": {
       "fr": {
         "new": [],
         "fixes": [
-          "Télé : on peut de nouveau changer de pays quand le pays affiché est en bas de la liste (Russie, Roumanie, Pologne)"
+          "Barre d'onglets plus fluide, et sa taille ne bouge plus pendant l'animation",
+          "Télé : Retour ferme les fenêtres du premier coup"
         ]
       },
       "en": {
         "new": [],
         "fixes": [
-          "TV: you can change country again when the current one is at the bottom of the list (Russia, Romania, Poland)"
+          "Smoother tab bar that no longer changes size while animating",
+          "TV: Back closes pop-ups on the first press"
         ]
       },
       "pt": {
         "new": [],
         "fixes": [
-          "TV: já é possível mudar de país quando o país atual está no fim da lista (Rússia, Roménia, Polónia)"
+          "Barra de separadores mais fluida, sem mudar de tamanho durante a animação",
+          "TV: Voltar fecha as janelas à primeira"
         ]
       },
       "es": {
         "new": [],
         "fixes": [
-          "TV: ya se puede cambiar de país cuando el país actual está al final de la lista (Rusia, Rumanía, Polonia)"
+          "Barra de pestañas más fluida, sin cambiar de tamaño durante la animación",
+          "TV: Atrás cierra las ventanas a la primera"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 76,
+        "versionName": "1.0.10.57",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Barre d'onglets plus fluide, et sa taille ne bouge plus pendant l'animation",
+              "Télé : Retour ferme les fenêtres du premier coup"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Smoother tab bar that no longer changes size while animating",
+              "TV: Back closes pop-ups on the first press"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Barra de separadores mais fluida, sem mudar de tamanho durante a animação",
+              "TV: Voltar fecha as janelas à primeira"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Barra de pestañas más fluida, sin cambiar de tamaño durante la animación",
+              "TV: Atrás cierra las ventanas a la primera"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 75,
         "versionName": "1.0.10.56",
@@ -2430,43 +2468,117 @@
     ]
   },
   "films": {
-    "versionCode": 62,
-    "versionName": "1.0.10.40",
+    "versionCode": 63,
+    "versionName": "1.0.10.41",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Télécharger un film pour le regarder sans internet"
+      "Télécharger des séries, épisode par épisode ou par saison"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Télécharge un film pour le regarder sans internet : bouton « Télécharger » sur sa fiche, avec le choix de la qualité",
-          "Page « Téléchargements » : regarder, mettre en pause, reprendre ou supprimer"
+          "Télécharge aussi les séries : un épisode, les 3 prochains ou toute la saison",
+          "Catégories : passer de Films à Séries se fait tout seul en s'arrêtant dessus"
         ],
-        "fixes": []
+        "fixes": [
+          "La liste des qualités à télécharger défile jusqu'en bas",
+          "Les versions nordiques ne sont plus rangées en français",
+          "Barre d'onglets plus fluide, et sa taille ne bouge plus pendant l'animation",
+          "Télé : Retour ferme les fenêtres du premier coup"
+        ]
       },
       "en": {
         "new": [
-          "Download a film to watch it offline: “Télécharger” button on its page, with a choice of quality",
-          "“Téléchargements” page: watch, pause, resume or delete"
+          "Download series too: one episode, the next 3 or the whole season",
+          "Categories: Films and Series switch as soon as you stop on them"
         ],
-        "fixes": []
+        "fixes": [
+          "The list of download qualities scrolls all the way down",
+          "Nordic versions are no longer listed as French",
+          "Smoother tab bar that no longer changes size while animating",
+          "TV: Back closes pop-ups on the first press"
+        ]
       },
       "pt": {
         "new": [
-          "Descarrega um filme para o ver sem internet: botão « Télécharger » na ficha, com escolha da qualidade",
-          "Página « Téléchargements »: ver, pausar, retomar ou eliminar"
+          "Descarrega também séries: um episódio, os 3 próximos ou a temporada",
+          "Categorias: Filmes e Séries mudam ao parar em cima"
         ],
-        "fixes": []
+        "fixes": [
+          "A lista de qualidades desce até ao fim",
+          "As versões nórdicas já não aparecem como francesas",
+          "Barra de separadores mais fluida, sem mudar de tamanho durante a animação",
+          "TV: Voltar fecha as janelas à primeira"
+        ]
       },
       "es": {
         "new": [
-          "Descarga una película para verla sin internet: botón « Télécharger » en su ficha, con elección de calidad",
-          "Página « Téléchargements »: ver, pausar, reanudar o eliminar"
+          "Descarga también series: un episodio, los 3 siguientes o la temporada",
+          "Categorías: Películas y Series cambian al detenerse encima"
         ],
-        "fixes": []
+        "fixes": [
+          "La lista de calidades baja hasta el final",
+          "Las versiones nórdicas ya no aparecen como francesas",
+          "Barra de pestañas más fluida, sin cambiar de tamaño durante la animación",
+          "TV: Atrás cierra las ventanas a la primera"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 63,
+        "versionName": "1.0.10.41",
+        "changes": {
+          "fr": {
+            "new": [
+              "Télécharge aussi les séries : un épisode, les 3 prochains ou toute la saison",
+              "Catégories : passer de Films à Séries se fait tout seul en s'arrêtant dessus"
+            ],
+            "fixes": [
+              "La liste des qualités à télécharger défile jusqu'en bas",
+              "Les versions nordiques ne sont plus rangées en français",
+              "Barre d'onglets plus fluide, et sa taille ne bouge plus pendant l'animation",
+              "Télé : Retour ferme les fenêtres du premier coup"
+            ]
+          },
+          "en": {
+            "new": [
+              "Download series too: one episode, the next 3 or the whole season",
+              "Categories: Films and Series switch as soon as you stop on them"
+            ],
+            "fixes": [
+              "The list of download qualities scrolls all the way down",
+              "Nordic versions are no longer listed as French",
+              "Smoother tab bar that no longer changes size while animating",
+              "TV: Back closes pop-ups on the first press"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Descarrega também séries: um episódio, os 3 próximos ou a temporada",
+              "Categorias: Filmes e Séries mudam ao parar em cima"
+            ],
+            "fixes": [
+              "A lista de qualidades desce até ao fim",
+              "As versões nórdicas já não aparecem como francesas",
+              "Barra de separadores mais fluida, sem mudar de tamanho durante a animação",
+              "TV: Voltar fecha as janelas à primeira"
+            ]
+          },
+          "es": {
+            "new": [
+              "Descarga también series: un episodio, los 3 siguientes o la temporada",
+              "Categorías: Películas y Series cambian al detenerse encima"
+            ],
+            "fixes": [
+              "La lista de calidades baja hasta el final",
+              "Las versiones nórdicas ya no aparecen como francesas",
+              "Barra de pestañas más fluida, sin cambiar de tamaño durante la animación",
+              "TV: Atrás cierra las ventanas a la primera"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 62,
         "versionName": "1.0.10.40",
