@@ -2,6 +2,24 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.16": {
+    "versionCode": 2509,
+    "changelog": [
+      "Téléphone et tablette : le point de la barre d'avancement des aperçus s'attrape bien plus facilement, surtout au début de la vidéo"
+    ],
+    "changelog_fr": [
+      "Téléphone et tablette : le point de la barre d'avancement des aperçus s'attrape bien plus facilement, surtout au début de la vidéo"
+    ],
+    "changelog_en": [
+      "Phone and tablet: the dot on the preview progress bar is much easier to grab, especially at the start of the video"
+    ],
+    "changelog_pt": [
+      "Telemóvel e tablet: o ponto da barra de progresso das pré-visualizações é muito mais fácil de agarrar, sobretudo no início do vídeo"
+    ],
+    "changelog_es": [
+      "Teléfono y tableta: el punto de la barra de progreso de las vistas previas es mucho más fácil de agarrar, sobre todo al principio del vídeo"
+    ]
+  },
   "1.0.15": {
     "versionCode": 2508,
     "changelog": [
