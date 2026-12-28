@@ -1,38 +1,92 @@
 {
   "tv": {
-    "versionCode": 78,
-    "versionName": "1.0.10.59",
+    "versionCode": 79,
+    "versionName": "1.0.10.60",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Recherche plus fluide"
+      "Mettre le direct en pause, fenêtre flottante sur téléphone"
     ],
     "changes": {
       "fr": {
-        "new": [],
-        "fixes": [
-          "Saisie plus fluide dans la recherche de chaînes"
-        ]
+        "new": [
+          "OK met le direct en pause : reprise, 10 secondes en arrière ou en avant, retour au direct (30 minutes au plus, selon la place libre)",
+          "Réglage « Mettre le direct en pause » dans Paramètres, Lecture",
+          "Téléphone et tablette : la vidéo continue en petite fenêtre quand on va à l'accueil du téléphone",
+          "Téléphone et tablette : l'image suit les doigts pendant le pincement"
+        ],
+        "fixes": []
       },
       "en": {
-        "new": [],
-        "fixes": [
-          "Smoother typing in channel search"
-        ]
+        "new": [
+          "OK pauses live TV: resume, 10 seconds back or forward, return to live (30 minutes at most, depending on free space)",
+          "“Pause live TV” setting under Settings, Playback",
+          "Phone and tablet: the video keeps playing in a small window when you go to the home screen",
+          "Phone and tablet: the picture follows your fingers while pinching"
+        ],
+        "fixes": []
       },
       "pt": {
-        "new": [],
-        "fixes": [
-          "Escrita mais fluida na pesquisa de canais"
-        ]
+        "new": [
+          "OK põe o direto em pausa: retomar, 10 segundos para trás ou para a frente, voltar ao direto (30 minutos no máximo, conforme o espaço livre)",
+          "Opção para pausar o direto em Definições, Leitura",
+          "Telemóvel e tablet: o vídeo continua numa pequena janela ao ir para o ecrã inicial",
+          "Telemóvel e tablet: a imagem segue os dedos ao fazer zoom"
+        ],
+        "fixes": []
       },
       "es": {
-        "new": [],
-        "fixes": [
-          "Escritura más fluida en la búsqueda de canales"
-        ]
+        "new": [
+          "OK pausa el directo: reanudar, 10 segundos atrás o adelante, volver al directo (30 minutos como máximo, según el espacio libre)",
+          "Opción para pausar el directo en Ajustes, Reproducción",
+          "Teléfono y tableta: el vídeo sigue en una ventana pequeña al ir a la pantalla de inicio",
+          "Teléfono y tableta: la imagen sigue los dedos al pellizcar"
+        ],
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 79,
+        "versionName": "1.0.10.60",
+        "changes": {
+          "fr": {
+            "new": [
+              "OK met le direct en pause : reprise, 10 secondes en arrière ou en avant, retour au direct (30 minutes au plus, selon la place libre)",
+              "Réglage « Mettre le direct en pause » dans Paramètres, Lecture",
+              "Téléphone et tablette : la vidéo continue en petite fenêtre quand on va à l'accueil du téléphone",
+              "Téléphone et tablette : l'image suit les doigts pendant le pincement"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "OK pauses live TV: resume, 10 seconds back or forward, return to live (30 minutes at most, depending on free space)",
+              "“Pause live TV” setting under Settings, Playback",
+              "Phone and tablet: the video keeps playing in a small window when you go to the home screen",
+              "Phone and tablet: the picture follows your fingers while pinching"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "OK põe o direto em pausa: retomar, 10 segundos para trás ou para a frente, voltar ao direto (30 minutos no máximo, conforme o espaço livre)",
+              "Opção para pausar o direto em Definições, Leitura",
+              "Telemóvel e tablet: o vídeo continua numa pequena janela ao ir para o ecrã inicial",
+              "Telemóvel e tablet: a imagem segue os dedos ao fazer zoom"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "OK pausa el directo: reanudar, 10 segundos atrás o adelante, volver al directo (30 minutos como máximo, según el espacio libre)",
+              "Opción para pausar el directo en Ajustes, Reproducción",
+              "Teléfono y tableta: el vídeo sigue en una ventana pequeña al ir a la pantalla de inicio",
+              "Teléfono y tableta: la imagen sigue los dedos al pellizcar"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 78,
         "versionName": "1.0.10.59",
@@ -2524,51 +2578,77 @@
     ]
   },
   "films": {
-    "versionCode": 65,
-    "versionName": "1.0.10.43",
+    "versionCode": 66,
+    "versionName": "1.0.10.44",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Recherche : 3 suggestions, plus fluide, titres entiers"
+      "Fenêtre flottante sur téléphone et tablette"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Recherche : les 3 titres les plus probables s'affichent sous le champ pendant la saisie"
+          "Téléphone et tablette : la vidéo continue en petite fenêtre quand on va à l'accueil du téléphone",
+          "Téléphone et tablette : l'image suit les doigts pendant le pincement"
         ],
-        "fixes": [
-          "Saisie plus fluide dans la recherche",
-          "Télé : l'écran ne saute plus d'une affiche à l'autre et le texte sous les affiches n'est plus coupé"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Search: the 3 most likely titles appear under the field as you type"
+          "Phone and tablet: the video keeps playing in a small window when you go to the home screen",
+          "Phone and tablet: the picture follows your fingers while pinching"
         ],
-        "fixes": [
-          "Smoother typing in search",
-          "TV: the screen no longer jumps between posters and the text below them is no longer cut off"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Pesquisa: os 3 títulos mais prováveis aparecem por baixo do campo enquanto escreve"
+          "Telemóvel e tablet: o vídeo continua numa pequena janela ao ir para o ecrã inicial",
+          "Telemóvel e tablet: a imagem segue os dedos ao fazer zoom"
         ],
-        "fixes": [
-          "Escrita mais fluida na pesquisa",
-          "TV: o ecrã já não salta entre cartazes e o texto por baixo já não fica cortado"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Búsqueda: los 3 títulos más probables aparecen bajo el campo mientras escribes"
+          "Teléfono y tableta: el vídeo sigue en una ventana pequeña al ir a la pantalla de inicio",
+          "Teléfono y tableta: la imagen sigue los dedos al pellizcar"
         ],
-        "fixes": [
-          "Escritura más fluida en la búsqueda",
-          "TV: la pantalla ya no salta entre carátulas y el texto de debajo ya no se corta"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 66,
+        "versionName": "1.0.10.44",
+        "changes": {
+          "fr": {
+            "new": [
+              "Téléphone et tablette : la vidéo continue en petite fenêtre quand on va à l'accueil du téléphone",
+              "Téléphone et tablette : l'image suit les doigts pendant le pincement"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Phone and tablet: the video keeps playing in a small window when you go to the home screen",
+              "Phone and tablet: the picture follows your fingers while pinching"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Telemóvel e tablet: o vídeo continua numa pequena janela ao ir para o ecrã inicial",
+              "Telemóvel e tablet: a imagem segue os dedos ao fazer zoom"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Teléfono y tableta: el vídeo sigue en una ventana pequeña al ir a la pantalla de inicio",
+              "Teléfono y tableta: la imagen sigue los dedos al pellizcar"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 65,
         "versionName": "1.0.10.43",
