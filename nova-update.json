@@ -2910,51 +2910,77 @@
     ]
   },
   "films": {
-    "versionCode": 67,
-    "versionName": "1.0.10.45",
+    "versionCode": 68,
+    "versionName": "1.0.10.46",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Plusieurs fournisseurs en même temps"
+      "Bandes-annonces dans l'app"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres, serveurs : plusieurs fournisseurs peuvent être activés en même temps, leurs listes sont réunies",
-          "Si une source coupe, l'app passe à celle d'un autre fournisseur"
+          "Les bandes-annonces se lancent directement dans l'app, en plein écran",
+          "Télécommande : OK pour la pause, gauche et droite pour 10 secondes"
         ],
-        "fixes": [
-          "Télécommande : le clavier s'ouvre seulement avec OK sur un champ de texte, et tout seul dans la recherche"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Settings, servers: several providers can be enabled at the same time, their lists are merged",
-          "If a source drops, the app switches to another provider's"
+          "Trailers now play inside the app, full screen",
+          "Remote: OK to pause, left and right for 10 seconds"
         ],
-        "fixes": [
-          "Remote: the keyboard only opens with OK on a text field, and by itself in search"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "Definições, servidores: vários fornecedores podem estar ativos ao mesmo tempo, as listas são reunidas",
-          "Se uma fonte falhar, a app passa para a de outro fornecedor"
+          "Os trailers abrem diretamente na app, em ecrã inteiro",
+          "Comando: OK para pausar, esquerda e direita para 10 segundos"
         ],
-        "fixes": [
-          "Comando: o teclado só abre com OK num campo de texto, e sozinho na pesquisa"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Ajustes, servidores: se pueden activar varios proveedores a la vez, sus listas se unen",
-          "Si una fuente falla, la app pasa a la de otro proveedor"
+          "Los tráileres se ven directamente en la app, a pantalla completa",
+          "Mando: OK para pausar, izquierda y derecha para 10 segundos"
         ],
-        "fixes": [
-          "Mando: el teclado solo se abre con OK en un campo de texto, y solo en la búsqueda se abre sin pulsar"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 68,
+        "versionName": "1.0.10.46",
+        "changes": {
+          "fr": {
+            "new": [
+              "Les bandes-annonces se lancent directement dans l'app, en plein écran",
+              "Télécommande : OK pour la pause, gauche et droite pour 10 secondes"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "Trailers now play inside the app, full screen",
+              "Remote: OK to pause, left and right for 10 seconds"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Os trailers abrem diretamente na app, em ecrã inteiro",
+              "Comando: OK para pausar, esquerda e direita para 10 segundos"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Los tráileres se ven directamente en la app, a pantalla completa",
+              "Mando: OK para pausar, izquierda y derecha para 10 segundos"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 67,
         "versionName": "1.0.10.45",
