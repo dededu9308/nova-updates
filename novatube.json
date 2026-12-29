@@ -2,6 +2,24 @@
   "package": {
     "downloadUrl": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTube.apk"
   },
+  "1.0.17": {
+    "versionCode": 2510,
+    "changelog": [
+      "Téléphone et tablette : l'image ne se fige plus quand la vidéo passe de la page au petit lecteur, ou l'inverse"
+    ],
+    "changelog_fr": [
+      "Téléphone et tablette : l'image ne se fige plus quand la vidéo passe de la page au petit lecteur, ou l'inverse"
+    ],
+    "changelog_en": [
+      "Phone and tablet: the picture no longer freezes when the video moves between the page and the mini player"
+    ],
+    "changelog_pt": [
+      "Telemóvel e tablet: a imagem já não congela quando o vídeo passa da página para o mini-leitor, ou o contrário"
+    ],
+    "changelog_es": [
+      "Teléfono y tableta: la imagen ya no se congela cuando el vídeo pasa de la página al minirreproductor, o al revés"
+    ]
+  },
   "1.0.16": {
     "versionCode": 2509,
     "changelog": [
