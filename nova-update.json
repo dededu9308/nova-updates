@@ -1,42 +1,100 @@
 {
   "tv": {
-    "versionCode": 86,
-    "versionName": "1.0.10.67",
+    "versionCode": 87,
+    "versionName": "1.0.10.68",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Pause et retour en arrière réglables séparément"
+      "Retour en arrière dès les premières secondes, avance réparée"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Deux réglages séparés pour le direct : « Mettre en pause » et « Revenir en arrière »",
-          "On peut garder la pause seule : l'enregistrement ne démarre qu'à la pause"
+          "Retour en arrière possible dès les premières secondes, même sans avoir mis en pause",
+          "Réglages de la pause et du retour en arrière plus clairs"
         ],
-        "fixes": []
+        "fixes": [
+          "Après une pause, avancer plusieurs fois ne ramène plus au direct avec une erreur",
+          "Le bouton 10 secondes en arrière ne reste plus grisé"
+        ]
       },
       "en": {
         "new": [
-          "Two separate settings for live TV: “Pause” and “Rewind”",
-          "You can keep pause only: recording starts only when you pause"
+          "Rewind available from the first seconds, even without pausing",
+          "Clearer pause and rewind settings"
         ],
-        "fixes": []
+        "fixes": [
+          "After a pause, skipping forward several times no longer jumps back to live with an error",
+          "The 10 seconds back button no longer stays greyed out"
+        ]
       },
       "pt": {
         "new": [
-          "Duas definições separadas para o direto: «Pausar» e «Voltar atrás»",
-          "É possível manter só a pausa: a gravação começa apenas ao pausar"
+          "É possível voltar atrás desde os primeiros segundos, mesmo sem pausar",
+          "Definições de pausa e de voltar atrás mais claras"
         ],
-        "fixes": []
+        "fixes": [
+          "Depois de uma pausa, avançar várias vezes já não volta ao direto com um erro",
+          "O botão de 10 segundos para trás já não fica desativado"
+        ]
       },
       "es": {
         "new": [
-          "Dos ajustes separados para el directo: «Pausar» y «Retroceder»",
-          "Se puede dejar solo la pausa: la grabación empieza únicamente al pausar"
+          "Se puede retroceder desde los primeros segundos, incluso sin pausar",
+          "Ajustes de pausa y retroceso más claros"
         ],
-        "fixes": []
+        "fixes": [
+          "Tras una pausa, avanzar varias veces ya no vuelve al directo con un error",
+          "El botón de 10 segundos atrás ya no se queda desactivado"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 87,
+        "versionName": "1.0.10.68",
+        "changes": {
+          "fr": {
+            "new": [
+              "Retour en arrière possible dès les premières secondes, même sans avoir mis en pause",
+              "Réglages de la pause et du retour en arrière plus clairs"
+            ],
+            "fixes": [
+              "Après une pause, avancer plusieurs fois ne ramène plus au direct avec une erreur",
+              "Le bouton 10 secondes en arrière ne reste plus grisé"
+            ]
+          },
+          "en": {
+            "new": [
+              "Rewind available from the first seconds, even without pausing",
+              "Clearer pause and rewind settings"
+            ],
+            "fixes": [
+              "After a pause, skipping forward several times no longer jumps back to live with an error",
+              "The 10 seconds back button no longer stays greyed out"
+            ]
+          },
+          "pt": {
+            "new": [
+              "É possível voltar atrás desde os primeiros segundos, mesmo sem pausar",
+              "Definições de pausa e de voltar atrás mais claras"
+            ],
+            "fixes": [
+              "Depois de uma pausa, avançar várias vezes já não volta ao direto com um erro",
+              "O botão de 10 segundos para trás já não fica desativado"
+            ]
+          },
+          "es": {
+            "new": [
+              "Se puede retroceder desde los primeros segundos, incluso sin pausar",
+              "Ajustes de pausa y retroceso más claros"
+            ],
+            "fixes": [
+              "Tras una pausa, avanzar varias veces ya no vuelve al directo con un error",
+              "El botón de 10 segundos atrás ya no se queda desactivado"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 86,
         "versionName": "1.0.10.67",
