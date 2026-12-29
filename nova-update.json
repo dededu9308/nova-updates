@@ -1,54 +1,76 @@
 {
   "tv": {
-    "versionCode": 87,
-    "versionName": "1.0.10.68",
+    "versionCode": 88,
+    "versionName": "1.0.10.69",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Retour en arrière dès les premières secondes, avance réparée"
+      "Nouveau réglage : retard sur le direct"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Retour en arrière possible dès les premières secondes, même sans avoir mis en pause",
-          "Réglages de la pause et du retour en arrière plus clairs"
+          "Nouveau réglage « Retard sur le direct », dans Paramètres puis Lecture",
+          "Au plus près : moins de retard. Équilibré : le réglage habituel. Plus stable : moins de coupures"
         ],
-        "fixes": [
-          "Après une pause, avancer plusieurs fois ne ramène plus au direct avec une erreur",
-          "Le bouton 10 secondes en arrière ne reste plus grisé"
-        ]
+        "fixes": []
       },
       "en": {
         "new": [
-          "Rewind available from the first seconds, even without pausing",
-          "Clearer pause and rewind settings"
+          "New “Live delay” setting, in Settings then Playback",
+          "Closest: less delay. Balanced: the usual setting. Most stable: fewer interruptions"
         ],
-        "fixes": [
-          "After a pause, skipping forward several times no longer jumps back to live with an error",
-          "The 10 seconds back button no longer stays greyed out"
-        ]
+        "fixes": []
       },
       "pt": {
         "new": [
-          "É possível voltar atrás desde os primeiros segundos, mesmo sem pausar",
-          "Definições de pausa e de voltar atrás mais claras"
+          "Nova definição de atraso do direto, em Definições e depois Reprodução",
+          "Mais perto: menos atraso. Equilibrado: o habitual. Mais estável: menos cortes"
         ],
-        "fixes": [
-          "Depois de uma pausa, avançar várias vezes já não volta ao direto com um erro",
-          "O botão de 10 segundos para trás já não fica desativado"
-        ]
+        "fixes": []
       },
       "es": {
         "new": [
-          "Se puede retroceder desde los primeros segundos, incluso sin pausar",
-          "Ajustes de pausa y retroceso más claros"
+          "Nuevo ajuste de retraso del directo, en Ajustes y luego Reproducción",
+          "Más cerca: menos retraso. Equilibrado: el habitual. Más estable: menos cortes"
         ],
-        "fixes": [
-          "Tras una pausa, avanzar varias veces ya no vuelve al directo con un error",
-          "El botón de 10 segundos atrás ya no se queda desactivado"
-        ]
+        "fixes": []
       }
     },
     "history": [
+      {
+        "versionCode": 88,
+        "versionName": "1.0.10.69",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouveau réglage « Retard sur le direct », dans Paramètres puis Lecture",
+              "Au plus près : moins de retard. Équilibré : le réglage habituel. Plus stable : moins de coupures"
+            ],
+            "fixes": []
+          },
+          "en": {
+            "new": [
+              "New “Live delay” setting, in Settings then Playback",
+              "Closest: less delay. Balanced: the usual setting. Most stable: fewer interruptions"
+            ],
+            "fixes": []
+          },
+          "pt": {
+            "new": [
+              "Nova definição de atraso do direto, em Definições e depois Reprodução",
+              "Mais perto: menos atraso. Equilibrado: o habitual. Mais estável: menos cortes"
+            ],
+            "fixes": []
+          },
+          "es": {
+            "new": [
+              "Nuevo ajuste de retraso del directo, en Ajustes y luego Reproducción",
+              "Más cerca: menos retraso. Equilibrado: el habitual. Más estable: menos cortes"
+            ],
+            "fixes": []
+          }
+        }
+      },
       {
         "versionCode": 87,
         "versionName": "1.0.10.68",
