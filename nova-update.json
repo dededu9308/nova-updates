@@ -1,42 +1,92 @@
 {
   "tv": {
-    "versionCode": 88,
-    "versionName": "1.0.10.69",
+    "versionCode": 89,
+    "versionName": "1.0.10.70",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Nouveau réglage : retard sur le direct"
+      "Bouton « Direct immédiat », paramètres plus clairs"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouveau réglage « Retard sur le direct », dans Paramètres puis Lecture",
-          "Au plus près : moins de retard. Équilibré : le réglage habituel. Plus stable : moins de coupures"
+          "Nouveau bouton « Direct immédiat » dans le lecteur : le moins de retard possible, pour la chaîne en cours",
+          "Paramètres réécrits, plus simples à comprendre"
         ],
-        "fixes": []
+        "fixes": [
+          "En quittant les paramètres, le curseur ne saute plus sur un autre onglet"
+        ]
       },
       "en": {
         "new": [
-          "New “Live delay” setting, in Settings then Playback",
-          "Closest: less delay. Balanced: the usual setting. Most stable: fewer interruptions"
+          "New “Direct immédiat” button in the player: the least delay possible, for the current channel",
+          "Settings rewritten to be easier to understand"
         ],
-        "fixes": []
+        "fixes": [
+          "When leaving settings, the cursor no longer jumps to another tab"
+        ]
       },
       "pt": {
         "new": [
-          "Nova definição de atraso do direto, em Definições e depois Reprodução",
-          "Mais perto: menos atraso. Equilibrado: o habitual. Mais estável: menos cortes"
+          "Novo botão «Direct immédiat» no leitor: o menor atraso possível, para o canal atual",
+          "Definições reescritas, mais fáceis de perceber"
         ],
-        "fixes": []
+        "fixes": [
+          "Ao sair das definições, o cursor já não salta para outro separador"
+        ]
       },
       "es": {
         "new": [
-          "Nuevo ajuste de retraso del directo, en Ajustes y luego Reproducción",
-          "Más cerca: menos retraso. Equilibrado: el habitual. Más estable: menos cortes"
+          "Nuevo botón «Direct immédiat» en el reproductor: el menor retraso posible, para el canal actual",
+          "Ajustes reescritos, más fáciles de entender"
         ],
-        "fixes": []
+        "fixes": [
+          "Al salir de los ajustes, el cursor ya no salta a otra pestaña"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 89,
+        "versionName": "1.0.10.70",
+        "changes": {
+          "fr": {
+            "new": [
+              "Nouveau bouton « Direct immédiat » dans le lecteur : le moins de retard possible, pour la chaîne en cours",
+              "Paramètres réécrits, plus simples à comprendre"
+            ],
+            "fixes": [
+              "En quittant les paramètres, le curseur ne saute plus sur un autre onglet"
+            ]
+          },
+          "en": {
+            "new": [
+              "New “Direct immédiat” button in the player: the least delay possible, for the current channel",
+              "Settings rewritten to be easier to understand"
+            ],
+            "fixes": [
+              "When leaving settings, the cursor no longer jumps to another tab"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Novo botão «Direct immédiat» no leitor: o menor atraso possível, para o canal atual",
+              "Definições reescritas, mais fáceis de perceber"
+            ],
+            "fixes": [
+              "Ao sair das definições, o cursor já não salta para outro separador"
+            ]
+          },
+          "es": {
+            "new": [
+              "Nuevo botón «Direct immédiat» en el reproductor: el menor retraso posible, para el canal actual",
+              "Ajustes reescritos, más fáciles de entender"
+            ],
+            "fixes": [
+              "Al salir de los ajustes, el cursor ya no salta a otra pestaña"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 88,
         "versionName": "1.0.10.69",
@@ -2932,43 +2982,85 @@
     ]
   },
   "films": {
-    "versionCode": 69,
-    "versionName": "1.0.10.47",
+    "versionCode": 70,
+    "versionName": "1.0.10.48",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Passage automatique au fournisseur qui répond"
+      "Paramètres plus clairs"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Paramètres réécrits, plus simples à comprendre"
+        ],
         "fixes": [
-          "Si un fournisseur ne répond pas, le film passe vite à celui de l'autre fournisseur",
-          "Avancer ou reculer plusieurs fois ne fait plus changer de source"
+          "En quittant les paramètres, le curseur ne saute plus sur un autre onglet"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "Settings rewritten to be easier to understand"
+        ],
         "fixes": [
-          "If a provider does not respond, the movie quickly switches to the other provider",
-          "Skipping forward or back several times no longer changes the source"
+          "When leaving settings, the cursor no longer jumps to another tab"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Definições reescritas, mais fáceis de perceber"
+        ],
         "fixes": [
-          "Se um fornecedor não responder, o filme passa rapidamente para o outro fornecedor",
-          "Avançar ou recuar várias vezes já não muda de fonte"
+          "Ao sair das definições, o cursor já não salta para outro separador"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Ajustes reescritos, más fáciles de entender"
+        ],
         "fixes": [
-          "Si un proveedor no responde, la película pasa rápido al otro proveedor",
-          "Avanzar o retroceder varias veces ya no cambia de fuente"
+          "Al salir de los ajustes, el cursor ya no salta a otra pestaña"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 70,
+        "versionName": "1.0.10.48",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres réécrits, plus simples à comprendre"
+            ],
+            "fixes": [
+              "En quittant les paramètres, le curseur ne saute plus sur un autre onglet"
+            ]
+          },
+          "en": {
+            "new": [
+              "Settings rewritten to be easier to understand"
+            ],
+            "fixes": [
+              "When leaving settings, the cursor no longer jumps to another tab"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Definições reescritas, mais fáceis de perceber"
+            ],
+            "fixes": [
+              "Ao sair das definições, o cursor já não salta para outro separador"
+            ]
+          },
+          "es": {
+            "new": [
+              "Ajustes reescritos, más fáciles de entender"
+            ],
+            "fixes": [
+              "Al salir de los ajustes, el cursor ya no salta a otra pestaña"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 69,
         "versionName": "1.0.10.47",
