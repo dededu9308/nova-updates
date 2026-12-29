@@ -1,68 +1,54 @@
 {
   "tv": {
-    "versionCode": 91,
-    "versionName": "1.0.10.72",
+    "versionCode": 90,
+    "versionName": "1.0.10.71",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Matchs : BTV ouvre bien la chaîne portugaise de Benfica"
+      "« Réduire le retard » dans les sources, lecteur plus simple à la télécommande, choix du pays remis au propre"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "« Direct immédiat » devient « Réduire le retard », tout en haut du choix des sources",
+          "Télécommande : une fois l'interface ouverte avec OK, les flèches vont d'un bouton à l'autre et déplacent le point de la ligne de temps"
+        ],
         "fixes": [
-          "Matchs : « BTV » ou « Benfica TV » ouvre bien la chaîne portugaise, et plus une chaîne d'un autre pays qui porte le même nom"
+          "Choix du pays : cases bien alignées, l'écran ne bouge plus en naviguant",
+          "Matchs : football classique seulement, sans futsal"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "\"Instant live\" is now \"Réduire le retard\" (reduce the delay), at the top of the source list",
+          "Remote: once the controls are open with OK, the arrows move between buttons and drag the timeline point"
+        ],
         "fixes": [
-          "Matches: \"BTV\" or \"Benfica TV\" now opens the Portuguese channel, no longer a channel from another country with the same name"
+          "Country screen: tiles aligned, the screen no longer jumps",
+          "Matches: regular football only, no futsal"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "« Direto imediato » passa a « Réduire le retard » (reduzir o atraso), no topo da escolha das fontes",
+          "Comando: com a interface aberta (OK), as setas passam de um botão para outro e movem o ponto da linha do tempo"
+        ],
         "fixes": [
-          "Jogos: « BTV » ou « Benfica TV » abre o canal português, e já não um canal de outro país com o mesmo nome"
+          "Escolha do país: quadros alinhados, o ecrã já não salta",
+          "Jogos: só futebol clássico, sem futsal"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "« Directo inmediato » pasa a « Réduire le retard » (reducir el retraso), arriba en la lista de fuentes",
+          "Mando: con la interfaz abierta (OK), las flechas pasan de un botón a otro y mueven el punto de la línea de tiempo"
+        ],
         "fixes": [
-          "Partidos: «BTV» o «Benfica TV» abre el canal portugués, y ya no un canal de otro país con el mismo nombre"
+          "Elección del país: casillas alineadas, la pantalla ya no salta",
+          "Partidos: solo fútbol clásico, sin fútbol sala"
         ]
       }
     },
     "history": [
-      {
-        "versionCode": 91,
-        "versionName": "1.0.10.72",
-        "changes": {
-          "fr": {
-            "new": [],
-            "fixes": [
-              "Matchs : « BTV » ou « Benfica TV » ouvre bien la chaîne portugaise, et plus une chaîne d'un autre pays qui porte le même nom"
-            ]
-          },
-          "en": {
-            "new": [],
-            "fixes": [
-              "Matches: \"BTV\" or \"Benfica TV\" now opens the Portuguese channel, no longer a channel from another country with the same name"
-            ]
-          },
-          "pt": {
-            "new": [],
-            "fixes": [
-              "Jogos: « BTV » ou « Benfica TV » abre o canal português, e já não um canal de outro país com o mesmo nome"
-            ]
-          },
-          "es": {
-            "new": [],
-            "fixes": [
-              "Partidos: «BTV» o «Benfica TV» abre el canal portugués, y ya no un canal de otro país con el mismo nombre"
-            ]
-          }
-        }
-      },
       {
         "versionCode": 90,
         "versionName": "1.0.10.71",
