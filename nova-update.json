@@ -2932,43 +2932,77 @@
     ]
   },
   "films": {
-    "versionCode": 68,
-    "versionName": "1.0.10.46",
+    "versionCode": 69,
+    "versionName": "1.0.10.47",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Bandes-annonces dans l'app"
+      "Passage automatique au fournisseur qui répond"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Les bandes-annonces se lancent directement dans l'app, en plein écran",
-          "Télécommande : OK pour la pause, gauche et droite pour 10 secondes"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Si un fournisseur ne répond pas, le film passe vite à celui de l'autre fournisseur",
+          "Avancer ou reculer plusieurs fois ne fait plus changer de source"
+        ]
       },
       "en": {
-        "new": [
-          "Trailers now play inside the app, full screen",
-          "Remote: OK to pause, left and right for 10 seconds"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "If a provider does not respond, the movie quickly switches to the other provider",
+          "Skipping forward or back several times no longer changes the source"
+        ]
       },
       "pt": {
-        "new": [
-          "Os trailers abrem diretamente na app, em ecrã inteiro",
-          "Comando: OK para pausar, esquerda e direita para 10 segundos"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Se um fornecedor não responder, o filme passa rapidamente para o outro fornecedor",
+          "Avançar ou recuar várias vezes já não muda de fonte"
+        ]
       },
       "es": {
-        "new": [
-          "Los tráileres se ven directamente en la app, a pantalla completa",
-          "Mando: OK para pausar, izquierda y derecha para 10 segundos"
-        ],
-        "fixes": []
+        "new": [],
+        "fixes": [
+          "Si un proveedor no responde, la película pasa rápido al otro proveedor",
+          "Avanzar o retroceder varias veces ya no cambia de fuente"
+        ]
       }
     },
     "history": [
+      {
+        "versionCode": 69,
+        "versionName": "1.0.10.47",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Si un fournisseur ne répond pas, le film passe vite à celui de l'autre fournisseur",
+              "Avancer ou reculer plusieurs fois ne fait plus changer de source"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "If a provider does not respond, the movie quickly switches to the other provider",
+              "Skipping forward or back several times no longer changes the source"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Se um fornecedor não responder, o filme passa rapidamente para o outro fornecedor",
+              "Avançar ou recuar várias vezes já não muda de fonte"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Si un proveedor no responde, la película pasa rápido al otro proveedor",
+              "Avanzar o retroceder varias veces ya no cambia de fuente"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 68,
         "versionName": "1.0.10.46",
