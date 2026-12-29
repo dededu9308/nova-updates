@@ -1,50 +1,100 @@
 {
   "tv": {
-    "versionCode": 89,
-    "versionName": "1.0.10.70",
+    "versionCode": 90,
+    "versionName": "1.0.10.71",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Bouton « Direct immédiat », paramètres plus clairs"
+      "« Réduire le retard » dans les sources, lecteur plus simple à la télécommande, choix du pays remis au propre"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Nouveau bouton « Direct immédiat » dans le lecteur : le moins de retard possible, pour la chaîne en cours",
-          "Paramètres réécrits, plus simples à comprendre"
+          "« Direct immédiat » devient « Réduire le retard », tout en haut du choix des sources",
+          "Télécommande : une fois l'interface ouverte avec OK, les flèches vont d'un bouton à l'autre et déplacent le point de la ligne de temps"
         ],
         "fixes": [
-          "En quittant les paramètres, le curseur ne saute plus sur un autre onglet"
+          "Choix du pays : cases bien alignées, l'écran ne bouge plus en naviguant",
+          "Matchs : football classique seulement, sans futsal"
         ]
       },
       "en": {
         "new": [
-          "New “Direct immédiat” button in the player: the least delay possible, for the current channel",
-          "Settings rewritten to be easier to understand"
+          "\"Instant live\" is now \"Réduire le retard\" (reduce the delay), at the top of the source list",
+          "Remote: once the controls are open with OK, the arrows move between buttons and drag the timeline point"
         ],
         "fixes": [
-          "When leaving settings, the cursor no longer jumps to another tab"
+          "Country screen: tiles aligned, the screen no longer jumps",
+          "Matches: regular football only, no futsal"
         ]
       },
       "pt": {
         "new": [
-          "Novo botão «Direct immédiat» no leitor: o menor atraso possível, para o canal atual",
-          "Definições reescritas, mais fáceis de perceber"
+          "« Direto imediato » passa a « Réduire le retard » (reduzir o atraso), no topo da escolha das fontes",
+          "Comando: com a interface aberta (OK), as setas passam de um botão para outro e movem o ponto da linha do tempo"
         ],
         "fixes": [
-          "Ao sair das definições, o cursor já não salta para outro separador"
+          "Escolha do país: quadros alinhados, o ecrã já não salta",
+          "Jogos: só futebol clássico, sem futsal"
         ]
       },
       "es": {
         "new": [
-          "Nuevo botón «Direct immédiat» en el reproductor: el menor retraso posible, para el canal actual",
-          "Ajustes reescritos, más fáciles de entender"
+          "« Directo inmediato » pasa a « Réduire le retard » (reducir el retraso), arriba en la lista de fuentes",
+          "Mando: con la interfaz abierta (OK), las flechas pasan de un botón a otro y mueven el punto de la línea de tiempo"
         ],
         "fixes": [
-          "Al salir de los ajustes, el cursor ya no salta a otra pestaña"
+          "Elección del país: casillas alineadas, la pantalla ya no salta",
+          "Partidos: solo fútbol clásico, sin fútbol sala"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 90,
+        "versionName": "1.0.10.71",
+        "changes": {
+          "fr": {
+            "new": [
+              "« Direct immédiat » devient « Réduire le retard », tout en haut du choix des sources",
+              "Télécommande : une fois l'interface ouverte avec OK, les flèches vont d'un bouton à l'autre et déplacent le point de la ligne de temps"
+            ],
+            "fixes": [
+              "Choix du pays : cases bien alignées, l'écran ne bouge plus en naviguant",
+              "Matchs : football classique seulement, sans futsal"
+            ]
+          },
+          "en": {
+            "new": [
+              "\"Instant live\" is now \"Réduire le retard\" (reduce the delay), at the top of the source list",
+              "Remote: once the controls are open with OK, the arrows move between buttons and drag the timeline point"
+            ],
+            "fixes": [
+              "Country screen: tiles aligned, the screen no longer jumps",
+              "Matches: regular football only, no futsal"
+            ]
+          },
+          "pt": {
+            "new": [
+              "« Direto imediato » passa a « Réduire le retard » (reduzir o atraso), no topo da escolha das fontes",
+              "Comando: com a interface aberta (OK), as setas passam de um botão para outro e movem o ponto da linha do tempo"
+            ],
+            "fixes": [
+              "Escolha do país: quadros alinhados, o ecrã já não salta",
+              "Jogos: só futebol clássico, sem futsal"
+            ]
+          },
+          "es": {
+            "new": [
+              "« Directo inmediato » pasa a « Réduire le retard » (reducir el retraso), arriba en la lista de fuentes",
+              "Mando: con la interfaz abierta (OK), las flechas pasan de un botón a otro y mueven el punto de la línea de tiempo"
+            ],
+            "fixes": [
+              "Elección del país: casillas alineadas, la pantalla ya no salta",
+              "Partidos: solo fútbol clásico, sin fútbol sala"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 89,
         "versionName": "1.0.10.70",
@@ -2982,47 +3032,85 @@
     ]
   },
   "films": {
-    "versionCode": 70,
-    "versionName": "1.0.10.48",
+    "versionCode": 71,
+    "versionName": "1.0.10.49",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaFilms.apk",
     "notes": [
-      "Paramètres plus clairs"
+      "Titres plus propres, sans les marques de langue ou de pays"
     ],
     "changes": {
       "fr": {
         "new": [
-          "Paramètres réécrits, plus simples à comprendre"
+          "Titres plus propres : « PL- », « SE- », « EN- », « UFR- », « (US) »… ne s'affichent plus"
         ],
         "fixes": [
-          "En quittant les paramètres, le curseur ne saute plus sur un autre onglet"
+          "Sous-titres intégrés éteints dès le début de la lecture"
         ]
       },
       "en": {
         "new": [
-          "Settings rewritten to be easier to understand"
+          "Cleaner titles: \"PL-\", \"SE-\", \"EN-\", \"UFR-\", \"(US)\"… no longer shown"
         ],
         "fixes": [
-          "When leaving settings, the cursor no longer jumps to another tab"
+          "Embedded subtitles are off from the start"
         ]
       },
       "pt": {
         "new": [
-          "Definições reescritas, mais fáceis de perceber"
+          "Títulos mais limpos: « PL- », « SE- », « EN- », « UFR- », « (US) »… já não aparecem"
         ],
         "fixes": [
-          "Ao sair das definições, o cursor já não salta para outro separador"
+          "Legendas integradas desligadas desde o início"
         ]
       },
       "es": {
         "new": [
-          "Ajustes reescritos, más fáciles de entender"
+          "Títulos más limpios: « PL- », « SE- », « EN- », « UFR- », « (US) »… ya no aparecen"
         ],
         "fixes": [
-          "Al salir de los ajustes, el cursor ya no salta a otra pestaña"
+          "Subtítulos integrados apagados desde el principio"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 71,
+        "versionName": "1.0.10.49",
+        "changes": {
+          "fr": {
+            "new": [
+              "Titres plus propres : « PL- », « SE- », « EN- », « UFR- », « (US) »… ne s'affichent plus"
+            ],
+            "fixes": [
+              "Sous-titres intégrés éteints dès le début de la lecture"
+            ]
+          },
+          "en": {
+            "new": [
+              "Cleaner titles: \"PL-\", \"SE-\", \"EN-\", \"UFR-\", \"(US)\"… no longer shown"
+            ],
+            "fixes": [
+              "Embedded subtitles are off from the start"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Títulos mais limpos: « PL- », « SE- », « EN- », « UFR- », « (US) »… já não aparecem"
+            ],
+            "fixes": [
+              "Legendas integradas desligadas desde o início"
+            ]
+          },
+          "es": {
+            "new": [
+              "Títulos más limpios: « PL- », « SE- », « EN- », « UFR- », « (US) »… ya no aparecen"
+            ],
+            "fixes": [
+              "Subtítulos integrados apagados desde el principio"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 70,
         "versionName": "1.0.10.48",
