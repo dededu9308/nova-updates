@@ -1,38 +1,100 @@
 {
   "tv": {
-    "versionCode": 92,
-    "versionName": "1.0.10.73",
+    "versionCode": 93,
+    "versionName": "1.0.10.74",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Matchs : BTV ouvre bien la chaîne portugaise de Benfica"
+      "Chaînes regroupées par vrai pays, source la plus stable choisie toute seule, pop-up de mise à jour en option"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Source automatique : la meilleure qualité qui tient ; si elle coupe, l'app passe à une plus stable et s'en souvient",
+          "Pop-up de mise à jour, à activer dans Paramètres > À propos"
+        ],
         "fixes": [
-          "Matchs : « BTV » ou « Benfica TV » ouvre bien la chaîne portugaise, et plus une chaîne d'un autre pays qui porte le même nom"
+          "beIN et les autres chaînes ne sont plus mélangées entre pays",
+          "Après une coupure, la chaîne reprend tout de suite"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "Automatic source: the best quality that stays stable; if it cuts out, the app moves to a steadier one and remembers it",
+          "Update pop-up, to turn on in Settings > About"
+        ],
         "fixes": [
-          "Matches: \"BTV\" or \"Benfica TV\" now opens the Portuguese channel, no longer a channel from another country with the same name"
+          "beIN and other channels are no longer mixed between countries",
+          "After a cut, the channel resumes right away"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Fonte automática: a melhor qualidade que se aguenta; se falhar, a app passa para uma mais estável e lembra-se dela",
+          "Janela de atualização, a ativar em Definições > Sobre"
+        ],
         "fixes": [
-          "Jogos: « BTV » ou « Benfica TV » abre o canal português, e já não um canal de outro país com o mesmo nome"
+          "beIN e outros canais já não se misturam entre países",
+          "Depois de um corte, o canal volta logo"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Fuente automática: la mejor calidad que aguanta; si se corta, la app pasa a una más estable y la recuerda",
+          "Ventana de actualización, se activa en Ajustes > Acerca de"
+        ],
         "fixes": [
-          "Partidos: «BTV» o «Benfica TV» abre el canal portugués, y ya no un canal de otro país con el mismo nombre"
+          "beIN y otros canales ya no se mezclan entre países",
+          "Tras un corte, el canal vuelve enseguida"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 93,
+        "versionName": "1.0.10.74",
+        "changes": {
+          "fr": {
+            "new": [
+              "Source automatique : la meilleure qualité qui tient ; si elle coupe, l'app passe à une plus stable et s'en souvient",
+              "Pop-up de mise à jour, à activer dans Paramètres > À propos"
+            ],
+            "fixes": [
+              "beIN et les autres chaînes ne sont plus mélangées entre pays",
+              "Après une coupure, la chaîne reprend tout de suite"
+            ]
+          },
+          "en": {
+            "new": [
+              "Automatic source: the best quality that stays stable; if it cuts out, the app moves to a steadier one and remembers it",
+              "Update pop-up, to turn on in Settings > About"
+            ],
+            "fixes": [
+              "beIN and other channels are no longer mixed between countries",
+              "After a cut, the channel resumes right away"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Fonte automática: a melhor qualidade que se aguenta; se falhar, a app passa para uma mais estável e lembra-se dela",
+              "Janela de atualização, a ativar em Definições > Sobre"
+            ],
+            "fixes": [
+              "beIN e outros canais já não se misturam entre países",
+              "Depois de um corte, o canal volta logo"
+            ]
+          },
+          "es": {
+            "new": [
+              "Fuente automática: la mejor calidad que aguanta; si se corta, la app pasa a una más estable y la recuerda",
+              "Ventana de actualización, se activa en Ajustes > Acerca de"
+            ],
+            "fixes": [
+              "beIN y otros canales ya no se mezclan entre países",
+              "Tras un corte, el canal vuelve enseguida"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 92,
         "versionName": "1.0.10.73",
