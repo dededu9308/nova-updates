@@ -1,54 +1,76 @@
 {
   "tv": {
-    "versionCode": 93,
-    "versionName": "1.0.10.74",
+    "versionCode": 94,
+    "versionName": "1.0.10.75",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Chaînes regroupées par vrai pays, source la plus stable choisie toute seule, pop-up de mise à jour en option"
+      "Plusieurs fournisseurs : une seule ligne par chaîne, sans « |PT| » ni « |FR| » devant le nom"
     ],
     "changes": {
       "fr": {
-        "new": [
-          "Source automatique : la meilleure qualité qui tient ; si elle coupe, l'app passe à une plus stable et s'en souvient",
-          "Pop-up de mise à jour, à activer dans Paramètres > À propos"
-        ],
+        "new": [],
         "fixes": [
-          "beIN et les autres chaînes ne sont plus mélangées entre pays",
-          "Après une coupure, la chaîne reprend tout de suite"
+          "Plusieurs fournisseurs : la même chaîne d'un même pays ne fait plus qu'une ligne, avec toutes ses sources",
+          "Noms plus propres : « |PT| », « |FR| »… ne s'affichent plus"
         ]
       },
       "en": {
-        "new": [
-          "Automatic source: the best quality that stays stable; if it cuts out, the app moves to a steadier one and remembers it",
-          "Update pop-up, to turn on in Settings > About"
-        ],
+        "new": [],
         "fixes": [
-          "beIN and other channels are no longer mixed between countries",
-          "After a cut, the channel resumes right away"
+          "Several providers: the same channel from the same country is now a single line with all its sources",
+          "Cleaner names: \"|PT|\", \"|FR|\"… no longer shown"
         ]
       },
       "pt": {
-        "new": [
-          "Fonte automática: a melhor qualidade que se aguenta; se falhar, a app passa para uma mais estável e lembra-se dela",
-          "Janela de atualização, a ativar em Definições > Sobre"
-        ],
+        "new": [],
         "fixes": [
-          "beIN e outros canais já não se misturam entre países",
-          "Depois de um corte, o canal volta logo"
+          "Vários fornecedores: o mesmo canal do mesmo país fica numa só linha, com todas as fontes",
+          "Nomes mais limpos: « |PT| », « |FR| »… já não aparecem"
         ]
       },
       "es": {
-        "new": [
-          "Fuente automática: la mejor calidad que aguanta; si se corta, la app pasa a una más estable y la recuerda",
-          "Ventana de actualización, se activa en Ajustes > Acerca de"
-        ],
+        "new": [],
         "fixes": [
-          "beIN y otros canales ya no se mezclan entre países",
-          "Tras un corte, el canal vuelve enseguida"
+          "Varios proveedores: el mismo canal del mismo país queda en una sola línea, con todas sus fuentes",
+          "Nombres más limpios: « |PT| », « |FR| »… ya no aparecen"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 94,
+        "versionName": "1.0.10.75",
+        "changes": {
+          "fr": {
+            "new": [],
+            "fixes": [
+              "Plusieurs fournisseurs : la même chaîne d'un même pays ne fait plus qu'une ligne, avec toutes ses sources",
+              "Noms plus propres : « |PT| », « |FR| »… ne s'affichent plus"
+            ]
+          },
+          "en": {
+            "new": [],
+            "fixes": [
+              "Several providers: the same channel from the same country is now a single line with all its sources",
+              "Cleaner names: \"|PT|\", \"|FR|\"… no longer shown"
+            ]
+          },
+          "pt": {
+            "new": [],
+            "fixes": [
+              "Vários fornecedores: o mesmo canal do mesmo país fica numa só linha, com todas as fontes",
+              "Nomes mais limpos: « |PT| », « |FR| »… já não aparecem"
+            ]
+          },
+          "es": {
+            "new": [],
+            "fixes": [
+              "Varios proveedores: el mismo canal del mismo país queda en una sola línea, con todas sus fuentes",
+              "Nombres más limpios: « |PT| », « |FR| »… ya no aparecen"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 93,
         "versionName": "1.0.10.74",
