@@ -1,42 +1,100 @@
 {
   "tv": {
-    "versionCode": 94,
-    "versionName": "1.0.10.75",
+    "versionCode": 95,
+    "versionName": "1.0.10.76",
     "url": "https://raw.githubusercontent.com/dededu9308/nova-updates/main/NovaTV.apk",
     "notes": [
-      "Plusieurs fournisseurs : une seule ligne par chaîne, sans « |PT| » ni « |FR| » devant le nom"
+      "Chaînes et catégories à personnaliser : désactiver, renommer, fusionner. Noms des chaînes plus propres"
     ],
     "changes": {
       "fr": {
-        "new": [],
+        "new": [
+          "Paramètres > Chaînes et catégories : désactiver ou renommer une catégorie ou une chaîne, et fusionner deux chaînes",
+          "« Mes changements » pour tout revoir et revenir en arrière"
+        ],
         "fixes": [
-          "Plusieurs fournisseurs : la même chaîne d'un même pays ne fait plus qu'une ligne, avec toutes ses sources",
-          "Noms plus propres : « |PT| », « |FR| »… ne s'affichent plus"
+          "Noms plus propres : « SPORT TV1 FHD H265 » devient « Sport TV 1 »",
+          "Numéros qui se suivent, même quand une chaîne a plusieurs sources"
         ]
       },
       "en": {
-        "new": [],
+        "new": [
+          "Settings > Chaînes et catégories: turn off or rename a category or a channel, and merge two channels",
+          "\"Mes changements\" to review everything and undo it"
+        ],
         "fixes": [
-          "Several providers: the same channel from the same country is now a single line with all its sources",
-          "Cleaner names: \"|PT|\", \"|FR|\"… no longer shown"
+          "Cleaner names: \"SPORT TV1 FHD H265\" becomes \"Sport TV 1\"",
+          "Consecutive numbers, even when a channel has several sources"
         ]
       },
       "pt": {
-        "new": [],
+        "new": [
+          "Definições > Chaînes et catégories: desativar ou mudar o nome de uma categoria ou de um canal, e juntar dois canais",
+          "« Mes changements » para rever tudo e voltar atrás"
+        ],
         "fixes": [
-          "Vários fornecedores: o mesmo canal do mesmo país fica numa só linha, com todas as fontes",
-          "Nomes mais limpos: « |PT| », « |FR| »… já não aparecem"
+          "Nomes mais limpos: « SPORT TV1 FHD H265 » passa a « Sport TV 1 »",
+          "Números seguidos, mesmo quando um canal tem várias fontes"
         ]
       },
       "es": {
-        "new": [],
+        "new": [
+          "Ajustes > Chaînes et catégories: desactivar o renombrar una categoría o un canal, y fusionar dos canales",
+          "« Mes changements » para revisarlo todo y deshacerlo"
+        ],
         "fixes": [
-          "Varios proveedores: el mismo canal del mismo país queda en una sola línea, con todas sus fuentes",
-          "Nombres más limpios: « |PT| », « |FR| »… ya no aparecen"
+          "Nombres más limpios: « SPORT TV1 FHD H265 » pasa a « Sport TV 1 »",
+          "Números seguidos, aunque un canal tenga varias fuentes"
         ]
       }
     },
     "history": [
+      {
+        "versionCode": 95,
+        "versionName": "1.0.10.76",
+        "changes": {
+          "fr": {
+            "new": [
+              "Paramètres > Chaînes et catégories : désactiver ou renommer une catégorie ou une chaîne, et fusionner deux chaînes",
+              "« Mes changements » pour tout revoir et revenir en arrière"
+            ],
+            "fixes": [
+              "Noms plus propres : « SPORT TV1 FHD H265 » devient « Sport TV 1 »",
+              "Numéros qui se suivent, même quand une chaîne a plusieurs sources"
+            ]
+          },
+          "en": {
+            "new": [
+              "Settings > Chaînes et catégories: turn off or rename a category or a channel, and merge two channels",
+              "\"Mes changements\" to review everything and undo it"
+            ],
+            "fixes": [
+              "Cleaner names: \"SPORT TV1 FHD H265\" becomes \"Sport TV 1\"",
+              "Consecutive numbers, even when a channel has several sources"
+            ]
+          },
+          "pt": {
+            "new": [
+              "Definições > Chaînes et catégories: desativar ou mudar o nome de uma categoria ou de um canal, e juntar dois canais",
+              "« Mes changements » para rever tudo e voltar atrás"
+            ],
+            "fixes": [
+              "Nomes mais limpos: « SPORT TV1 FHD H265 » passa a « Sport TV 1 »",
+              "Números seguidos, mesmo quando um canal tem várias fontes"
+            ]
+          },
+          "es": {
+            "new": [
+              "Ajustes > Chaînes et catégories: desactivar o renombrar una categoría o un canal, y fusionar dos canales",
+              "« Mes changements » para revisarlo todo y deshacerlo"
+            ],
+            "fixes": [
+              "Nombres más limpios: « SPORT TV1 FHD H265 » pasa a « Sport TV 1 »",
+              "Números seguidos, aunque un canal tenga varias fuentes"
+            ]
+          }
+        }
+      },
       {
         "versionCode": 94,
         "versionName": "1.0.10.75",
